@@ -1,6 +1,6 @@
 # Sports Schedules
 
-_Last updated: 2026-11-30 18:23 EST_
+_Last updated: 2026-12-02 03:32 EST_
 
 ## College Football — Upcoming Week
 2026-11-30 to 2026-12-06  
@@ -23,44 +23,45 @@ _All times ET_
 | 12/5/2026 | Wake Forest | Miami | 12:00 PM | ABC | Bank of America Stadium, Charlotte, NC | Home 84 / 80; Away 82 / 80 |  |  |
 | 12/5/2026 | Toledo | Buffalo | 12:00 PM | ESPN | Ford Field, Detroit, MI | Away 261 |  |  |
 | 12/5/2026 | Texas | Georgia | 4:00 PM | ABC | Mercedes-Benz Stadium, Atlanta, GA | Home 81 / 84; Away 228 / 84 |  |  |
-| 12/5/2026 | **Indiana** | UCLA | 8:00 PM | Fox | Lucas Oil Stadium, Indianapolis, IN | Home 83 / 84; Away 82 / 84 |  |  |
+| 12/5/2026 | UCLA | **Indiana** | 8:00 PM | Fox | Lucas Oil Stadium, Indianapolis, IN |  |  |  |
 | 12/5/2026 | North Texas | UTSA | 8:00 PM | ABC | Alamodome, San Antonio, TX | Home 80; Away 81 / 80 |  |  |
 
 ## NFL — Upcoming Week
-2026-11-25 to 2026-12-01  
+2026-12-02 to 2026-12-08  
 _All times ET_  
 
-### Monday November 30th
+### Thursday December 3rd
 
 | Date | Away | Home | Kick (ET) | TV | Venue | SiriusXM | Spread | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 11/30/2026 | Carolina Panthers | Tampa Bay Buccaneers | 8:15 PM | ESPN | Raymond James Stadium, Tampa, FL | Home 192 / 88; Away 193 / 88 |  |  |
+| 12/3/2026 | Kansas City Chiefs | Los Angeles Rams | 8:15 PM | Prime Video | SoFi Stadium, Inglewood, CA | Home 192 / 88; Away 193 / 88 |  |  |
+
+### Sunday December 6th
+
+| Date | Away | Home | Kick (ET) | TV | Venue | SiriusXM | Spread | Total |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 12/6/2026 | Detroit Lions | Atlanta Falcons | 1:00 PM | CBS | Mercedes-Benz Stadium, Atlanta, GA | Home 192; Away 261 |  |  |
+| 12/6/2026 | Jacksonville Jaguars | Chicago Bears | 1:00 PM | Fox | Soldier Field, Chicago, IL | Home 195; Away 264 |  |  |
+| 12/6/2026 | Cincinnati Bengals | Cleveland Browns | 1:00 PM | CBS | Huntington Bank Field, Cleveland, OH | Home 193; Away 262 |  |  |
+| 12/6/2026 | Washington Commanders | Tennessee Titans | 1:00 PM | CBS | Nissan Stadium, Nashville, TN | Home 198; Away 267 |  |  |
+| 12/6/2026 | Green Bay Packers | New Orleans Saints | 1:00 PM | Fox | Caesars Superdome, New Orleans, LA | Home 194; Away 263 |  |  |
+| 12/6/2026 | San Francisco 49ers | New York Giants | 1:00 PM | Fox | MetLife Stadium, East Rutherford, NJ | Home 196; Away 265 |  |  |
+| 12/6/2026 | Los Angeles Chargers | Tampa Bay Buccaneers | 1:00 PM | CBS | Raymond James Stadium, Tampa, FL | Home 197; Away 266 |  |  |
+| 12/6/2026 | Miami Dolphins | Denver Broncos | 4:05 PM | Fox | Empower Field at Mile High, Denver, CO | Home 200; Away 269 |  |  |
+| 12/6/2026 | Philadelphia Eagles | Arizona Cardinals | 4:05 PM | Fox | State Farm Stadium, Glendale, AZ | Home 199; Away 268 |  |  |
+| 12/6/2026 | Carolina Panthers | Minnesota Vikings | 4:25 PM | CBS | U.S. Bank Stadium, Minneapolis, MN | Home 192; Away 261 |  |  |
+| 12/6/2026 | Buffalo Bills | New England Patriots | 4:25 PM | CBS | Gillette Stadium, Foxborough, MA | Home 193; Away 262 |  |  |
+| 12/6/2026 | Houston Texans | Pittsburgh Steelers | 8:20 PM | NBC | Acrisure Stadium, Pittsburgh, PA | Home 192 / 88; Away 193 / 88 |  |  |
+
+### Monday December 7th
+
+| Date | Away | Home | Kick (ET) | TV | Venue | SiriusXM | Spread | Total |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 12/7/2026 | Dallas Cowboys | Seattle Seahawks | 8:15 PM | ABC, ESPN, ESPN/ABC | Lumen Field, Seattle, WA | Home 192 / 88; Away 193 / 88 |  |  |
 
 ## College Basketball — Upcoming Week
-2026-11-30 to 2026-12-06  
+2026-12-02 to 2026-12-08  
 _All times ET_  
-
-### Monday November 30th
-
-| Date | Away | Home | Tip (ET) | TV | Venue | SiriusXM | Spread | Total |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 11/30/2026 | Rider | UConn | 6:30 PM | FS1 | M&T Bank Center at Gampel Pavilion, Storrs, CT | Home 84 |  |  |
-
-### Tuesday December 1st
-
-| Date | Away | Home | Tip (ET) | TV | Venue | SiriusXM | Spread | Total |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 12/1/2026 | Columbia | St. John's | 6:30 PM | ESPN+ | Carnesecca Arena, Queens, NY | Home 248 |  |  |
-| 12/1/2026 | Florida State | Tennessee | 7:00 PM | ESPN2 | Food City Center, Knoxville, TN | Home 83; Away 167 |  |  |
-| 12/1/2026 | Pittsburgh | Missouri | 7:00 PM | SEC Network | Mizzou Arena, Columbia, MO | Home 229; Away 262 |  |  |
-| 12/1/2026 | Northern Iowa | Kansas | 8:00 PM | ESPN+ | Allen Fieldhouse, Lawrence, KS | Home 238 |  |  |
-| 12/1/2026 | Rutgers | **Indiana** | 8:00 PM | FS1 | Simon Skjodt Assembly Hall, Bloomington, IN | Home 233 |  |  |
-| 12/1/2026 | Texas | Louisville | 9:00 PM | ESPN2 | KFC Yum! Center, Louisville, KY | Home 83; Away 228 |  |  |
-| 12/1/2026 | LSU New Orleans | Arizona | 9:00 PM | ESPN+ | McKale Center at ALKEME Arena, Tucson, AZ | Home 248 |  |  |
-| 12/1/2026 | Wake Forest | LSU | 9:00 PM | SEC Network | Pete Maravich Assembly Center, Baton Rouge, LA | Home 229; Away 261 |  |  |
-| 12/1/2026 | Ole Miss | Virginia Tech | 9:00 PM | ACC Network | Cassell Coliseum, Blacksburg, VA | Home 258; Away 256 |  |  |
-| 12/1/2026 | Duke | Florida | 9:30 PM | ESPN | Tower Hill Arena, Gainesville, FL | Home 84 |  |  |
-| 12/1/2026 | Oregon | UCLA | 10:00 PM | FS1 | Pauley Pavilion, Los Angeles, CA | Home 85; Away 233 |  |  |
 
 ### Wednesday December 2nd
 
@@ -112,34 +113,31 @@ _All times ET_
 | 12/6/2026 | NC State | Tennessee | 7:00 PM | ESPN | Bridgestone Arena, Nashville, TN | Home 228; Away 271 |  |  |
 | 12/6/2026 | Vanderbilt | California | 8:00 PM | ACC Network | Haas Pavilion, Berkeley, CA | Away 230 |  |  |
 
+### Monday December 7th
+
+| Date | Away | Home | Tip (ET) | TV | Venue | SiriusXM | Spread | Total |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 12/7/2026 | **Indiana** | Iowa | 7:00 PM | FS1 | Carver-Hawkeye Arena, Iowa City, IA | Home 84; Away 257 |  |  |
+| 12/7/2026 | William & Mary | Ole Miss | 8:00 PM | SECN+ | The Sandy and John Black Pavilion at Ole Miss, Oxford, MS | Home 256 |  |  |
+
+### Tuesday December 8th
+
+| Date | Away | Home | Tip (ET) | TV | Venue | SiriusXM | Spread | Total |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 12/8/2026 | Alabama | Houston | 6:30 PM | ESPN | Madison Square Garden, New York, NY |  |  |  |
+| 12/8/2026 | Wagner | St. John's | 6:30 PM | ESPN+ | Carnesecca Arena, Queens, NY |  |  |  |
+| 12/8/2026 | Bethune-Cookman | Virginia | 7:00 PM | ACC Network | John Paul Jones Arena, Charlottesville, VA |  |  |  |
+| 12/8/2026 | **Illinois** | Minnesota | 7:00 PM | Peacock | The Barn by Blue Cross and Blue Shield of Minnesota, Minneapolis, MN |  |  |  |
+| 12/8/2026 | Mississippi Valley State | UConn | 7:00 PM | truTV | M&T Bank Center at Gampel Pavilion, Storrs, CT |  |  |  |
+| 12/8/2026 | Omaha | Texas Tech | 7:30 PM | ESPN+ | United Supermarkets Arena, Lubbock, TX |  |  |  |
+| 12/8/2026 | Jackson State | Texas | 8:00 PM | SECN+ | Moody Center, Austin, TX |  |  |  |
+| 12/8/2026 | Nebraska | Penn State | 8:00 PM | BTN | Bryce Jordan Center, University Park, PA |  |  |  |
+| 12/8/2026 | Georgia | Duke | 9:00 PM | ESPN | Madison Square Garden, New York, NY |  |  |  |
+| 12/8/2026 | USC | San Diego | 9:30 PM | ESPN2 | Jenny Craig Pavilion, San Diego, CA |  |  |  |
+
 ## NBA — Upcoming Week
-2026-11-30 to 2026-12-06  
+2026-12-02 to 2026-12-08  
 _All times ET_  
-
-### Monday November 30th
-
-| Date | Away | Home | Tip (ET) | TV | Venue | SiriusXM | Spread | Total |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 11/30/2026 | Washington Wizards | Charlotte Hornets | 7:00 PM | MNMT | Spectrum Center, Charlotte, NC | Home 217; Away ONLINE |  |  |
-| 11/30/2026 | Denver Nuggets | Detroit Pistons | 7:00 PM |  | Little Caesars Arena, Detroit, MI | Home 219; Away ONLINE |  |  |
-| 11/30/2026 | Oklahoma City Thunder | Brooklyn Nets | 7:30 PM | DAZN (YES), KSBI, Thunder App | Barclays Center, Brooklyn, NY | Home 218; Away ONLINE |  |  |
-| 11/30/2026 | Los Angeles Lakers | Houston Rockets | 7:30 PM | NBCSN | Toyota Center (Houston), Houston, TX | Home 86; Away 95 |  |  |
-| 11/30/2026 | Boston Celtics | Dallas Mavericks | 8:00 PM | KFAA-TV, MavsTV | American Airlines Center, Dallas, TX | Home 220; Away ONLINE |  |  |
-| 11/30/2026 | San Antonio Spurs | Milwaukee Bucks | 8:00 PM | Bucks App, DAZN SAS, MyMi | Fiserv Forum, Milwaukee, WI | Home 221; Away ONLINE |  |  |
-| 11/30/2026 | New Orleans Pelicans | Sacramento Kings | 10:00 PM | GCSEN, Pelicans.com | Golden 1 Center, Sacramento, CA | Home 86; Away ONLINE |  |  |
-
-### Tuesday December 1st
-
-| Date | Away | Home | Tip (ET) | TV | Venue | SiriusXM | Spread | Total |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 12/1/2026 | **Indiana Pacers** | Cleveland Cavaliers | 7:00 PM | DAZN CLE, DAZN IND | Rocket Arena, Cleveland, OH | Home 219; Away ONLINE |  |  |
-| 12/1/2026 | Memphis Grizzlies | Philadelphia 76ers | 7:00 PM | DAZN MEM | Xfinity Mobile Arena, Philadelphia, PA | Home 217; Away ONLINE |  |  |
-| 12/1/2026 | Atlanta Hawks | Miami Heat | 7:30 PM |  | Kaseya Center, Miami, FL | Home 218; Away ONLINE |  |  |
-| 12/1/2026 | New York Knicks | Chicago Bulls | 8:00 PM | NBC | United Center, Chicago, IL | Home 86; Away ONLINE |  |  |
-| 12/1/2026 | Toronto Raptors | Houston Rockets | 8:30 PM |  | Toyota Center (Houston), Houston, TX | Home 160; Away ONLINE |  |  |
-| 12/1/2026 | LA Clippers | Phoenix Suns | 9:00 PM | Arizona's Family 3TV, ClipperVision, Suns Live | Mortgage Matchup Center, Phoenix, AZ | Home 220 |  |  |
-| 12/1/2026 | Utah Jazz | Golden State Warriors | 10:00 PM | Jazz+, KJZZ-TV | Chase Center, San Francisco, CA | Home 217; Away ONLINE |  |  |
-| 12/1/2026 | Minnesota Timberwolves | Portland Trail Blazers | 11:00 PM | BlazerVision, DAZN MIN, KUNP 16, NBC | Moda Center, Portland, OR | Home 86; Away ONLINE |  |  |
 
 ### Wednesday December 2nd
 
@@ -184,15 +182,31 @@ _All times ET_
 | Date | Away | Home | Tip (ET) | TV | Venue | SiriusXM | Spread | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 12/6/2026 | Phoenix Suns | Houston Rockets | 3:30 PM | Arizona's Family 3TV, Suns Live | Toyota Center (Houston), Houston, TX |  |  |  |
-| 12/6/2026 | Milwaukee Bucks | Utah Jazz | 5:00 PM | Jazz+, KJZZ-TV | Delta Center, Salt Lake City, UT |  |  |  |
+| 12/6/2026 | Milwaukee Bucks | Utah Jazz | 5:00 PM | Bucks App, Jazz+, KJZZ-TV, MyMi | Delta Center, Salt Lake City, UT |  |  |  |
 | 12/6/2026 | Orlando Magic | Cleveland Cavaliers | 6:00 PM | DAZN CLE | Rocket Arena, Cleveland, OH |  |  |  |
 | 12/6/2026 | Washington Wizards | New York Knicks | 6:00 PM | MNMT | Madison Square Garden, New York, NY |  |  |  |
-| 12/6/2026 | LA Clippers | Minnesota Timberwolves | 7:00 PM | DAZN MIN | Target Center, Minneapolis, MN |  |  |  |
+| 12/6/2026 | LA Clippers | Minnesota Timberwolves | 7:00 PM | ClipperVision, DAZN MIN | Target Center, Minneapolis, MN |  |  |  |
 | 12/6/2026 | Los Angeles Lakers | Oklahoma City Thunder | 7:00 PM | KSBI, Spectrum Sports Net, Spectrum Sports Net +, Thunder App | Paycom Center, Oklahoma City, OK |  |  |  |
 | 12/6/2026 | Sacramento Kings | Denver Nuggets | 9:00 PM |  | Ball Arena, Denver, CO |  |  |  |
 
+### Monday December 7th
+
+| Date | Away | Home | Tip (ET) | TV | Venue | SiriusXM | Spread | Total |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 12/7/2026 | Miami Heat | **Indiana Pacers** | 7:00 PM | DAZN IND, NBCSN, Peacock, Peacock/NBCSN | Gainbridge Fieldhouse, Indianapolis, IN |  |  |  |
+| 12/7/2026 | Charlotte Hornets | Toronto Raptors | 7:30 PM |  | Scotiabank Arena, Toronto, ON |  |  |  |
+| 12/7/2026 | Brooklyn Nets | Chicago Bulls | 8:00 PM | DAZN (YES) | United Center, Chicago, IL |  |  |  |
+| 12/7/2026 | Golden State Warriors | New Orleans Pelicans | 8:00 PM | GCSEN, Pelicans.com | Smoothie King Center, New Orleans, LA |  |  |  |
+
+### Tuesday December 8th
+
+| Date | Away | Home | Tip (ET) | TV | Venue | SiriusXM | Spread | Total |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 12/8/2026 | TBD | TBD | 12:00 AM | Prime Video |  |  |  |  |
+| 12/8/2026 | TBD | TBD | 12:00 AM | Prime Video |  |  |  |  |
+
 ## MLS — Upcoming Week
-2026-11-30 to 2026-12-06  
+2026-12-02 to 2026-12-08  
 _All times ET_  
 
 ### Wednesday December 2nd
@@ -200,23 +214,31 @@ _All times ET_
 | Date | Away | Home | Match Time (ET) | TV | Venue | SiriusXM | Spread | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 12/2/2026 | Philadelphia Union | New England Revolution | 7:00 PM | Apple TV | Gillette Stadium, Foxborough, Massachusetts | Home 188 |  |  |
-| 12/2/2026 | Columbus Crew | Inter Miami CF | 7:30 PM | Apple TV | Nu Stadium, Miami, Florida |  |  |  |
+| 12/2/2026 | Columbus Crew | Inter Miami CF | 7:30 PM |  | Nu Stadium, Miami, Florida |  |  |  |
 | 12/2/2026 | Charlotte FC | Chicago Fire FC | 8:00 PM |  | SeatGeek Stadium, Bridgeview, Illinois |  |  |  |
 | 12/2/2026 | Portland Timbers | FC Dallas | 8:00 PM |  | Toyota Stadium, Toyota Stadium |  |  |  |
 | 12/2/2026 | FC Cincinnati | Nashville SC | 8:00 PM |  | GEODIS Park, Nashville, Tennessee |  |  |  |
-| 12/2/2026 | LAFC | St. Louis CITY SC | 8:30 PM | Apple TV | Energizer Park, St. Louis, Missouri | Away 273 |  |  |
-| 12/2/2026 | Real Salt Lake | Vancouver Whitecaps | 9:00 PM | Apple TV | BC Place, Vancouver |  |  |  |
+| 12/2/2026 | LAFC | St. Louis CITY SC | 8:30 PM | Apple TV | Energizer Park, St. Louis, Missouri | Home 273 |  |  |
+| 12/2/2026 | Real Salt Lake | Vancouver Whitecaps | 9:00 PM |  | BC Place, Vancouver |  |  |  |
 | 12/2/2026 | Houston Dynamo FC | San Jose Earthquakes | 10:00 PM | Apple TV | PayPal Park, San Jose, California | Home 188 |  |  |
 
-## Premier League — Upcoming Week
-2026-11-30 to 2026-12-06  
-_All times ET_  
-
-### Tuesday December 1st
+### Saturday December 5th
 
 | Date | Away | Home | Match Time (ET) | TV | Venue | SiriusXM | Spread | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 12/1/2026 | Ipswich Town | Coventry City | 3:00 PM | USA Net, Universo | Coventry Building Society Arena, Coventry | Home 188; Away 188 |  |  |
+| 12/5/2026 | Columbus Crew | TBD Home | 7:30 PM | Apple TV |  |  |  |  |
+
+### Sunday December 6th
+
+| Date | Away | Home | Match Time (ET) | TV | Venue | SiriusXM | Spread | Total |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 12/6/2026 | FC Cincinnati | Charlotte FC | 12:00 PM | Apple TV | Bank of America Stadium, Charlotte, North Carolina | Home 247 |  |  |
+| 12/6/2026 | TBD Away | FC Dallas | 3:30 PM | Apple TV, FS1 | Toyota Stadium, Toyota Stadium |  |  |  |
+| 12/6/2026 | TBD Away | Vancouver Whitecaps | 6:30 PM | Apple TV | BC Place, Vancouver |  |  |  |
+
+## Premier League — Upcoming Week
+2026-12-02 to 2026-12-08  
+_All times ET_  
 
 ### Wednesday December 2nd
 
@@ -258,7 +280,7 @@ _All times ET_
 | 12/6/2026 | Arsenal | Tottenham Hotspur | 11:30 AM |  | Tottenham Hotspur Stadium, London | Home 188 |  |  |
 
 ## FIFA International Friendlies — Upcoming Week
-2026-11-30 to 2026-12-06  
+2026-12-02 to 2026-12-08  
 _All times ET_  
 
 ### Saturday December 5th
