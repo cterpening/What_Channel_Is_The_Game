@@ -1,6 +1,6 @@
 {
   "schema_version": 3,
-  "generated_at": "2026-12-02T08:32:04Z",
+  "generated_at": "2026-12-03T13:09:35Z",
   "sports": {
     "cfb": {
       "games": 10,
@@ -14,22 +14,21 @@
       "odds_games": 0
     },
     "epl": {
-      "games": 19,
+      "games": 11,
       "games_by_date": {
-        "2026-12-02": 8,
         "2026-12-03": 1,
         "2026-12-05": 7,
         "2026-12-06": 3
       },
-      "sxm_games": 12,
-      "tv_games": 9,
-      "venue_games": 19,
+      "sxm_games": 7,
+      "tv_games": 11,
+      "venue_games": 11,
       "odds_games": 0
     },
     "fifa_friendly": {
       "games": 1,
       "games_by_date": {
-        "2026-12-05": 1
+        "2026-12-09": 1
       },
       "sxm_games": 0,
       "tv_games": 0,
@@ -53,21 +52,19 @@
       "odds_games": 0
     },
     "mls": {
-      "games": 12,
+      "games": 4,
       "games_by_date": {
-        "2026-12-02": 8,
         "2026-12-05": 1,
         "2026-12-06": 3
       },
-      "sxm_games": 4,
-      "tv_games": 7,
-      "venue_games": 11,
+      "sxm_games": 1,
+      "tv_games": 4,
+      "venue_games": 4,
       "odds_games": 0
     },
     "nba": {
-      "games": 31,
+      "games": 20,
       "games_by_date": {
-        "2026-12-02": 11,
         "2026-12-03": 3,
         "2026-12-04": 2,
         "2026-12-05": 2,
@@ -75,25 +72,25 @@
         "2026-12-07": 4,
         "2026-12-08": 2
       },
-      "sxm_games": 12,
-      "tv_games": 26,
-      "venue_games": 29,
+      "sxm_games": 3,
+      "tv_games": 18,
+      "venue_games": 18,
       "odds_games": 0
     },
     "ncaab": {
-      "games": 37,
+      "games": 33,
       "games_by_date": {
-        "2026-12-02": 7,
         "2026-12-03": 1,
         "2026-12-04": 2,
         "2026-12-05": 11,
         "2026-12-06": 4,
         "2026-12-07": 2,
-        "2026-12-08": 10
+        "2026-12-08": 10,
+        "2026-12-09": 3
       },
-      "sxm_games": 26,
-      "tv_games": 37,
-      "venue_games": 37,
+      "sxm_games": 19,
+      "tv_games": 33,
+      "venue_games": 33,
       "odds_games": 0
     },
     "nfl": {
@@ -109,5 +106,5 @@
       "odds_games": 0
     }
   },
-  "total_games": 124
+  "total_games": 93
 }
