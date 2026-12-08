@@ -1,30 +1,4 @@
 ﻿sport,from,suggested_to,score
-ncaab,Florida Gators,Florida,0.500
-ncaab,Vermont Catamounts,Vermont,0.500
-ncaab,Ohio State Buckeyes,,0.000
-ncaab,Maryland Terrapins,Maryland,0.500
-ncaab,South Carolina Gamecocks,,0.000
-ncaab,UT Martin Skyhawks,,0.000
-ncaab,UCF Knights,UCF,0.500
-ncaab,American University Eagles,,0.000
-ncaab,Clemson Tigers,,0.000
-ncaab,Le Moyne Dolphins,,0.000
-ncaab,UMass Minutemen,,0.000
-ncaab,Wake Forest Demon Decons,,0.000
-ncaab,Air Force Falcons,Air Force,0.667
-ncaab,Navy Midshipmen,,0.000
-ncaab,North Carolina Tar Heels,,0.000
-ncaab,Butler Bulldogs,,0.000
-ncaab,Auburn Tigers,,0.000
-ncaab,Eastern Kentucky Colonels,,0.000
-ncaab,Georgia Tech Yellow Jackets,Georgia Tech,0.500
-ncaab,Murray State Racers,,0.000
-ncaab,Missouri Tigers,Missouri,0.500
-ncaab,Kansas Jayhawks,Kansas,0.500
-ncaab,Tennessee Volunteers,Tennessee,0.500
-ncaab,NC State Wolfpack,NC State,0.667
-ncaab,California Golden Bears,,0.000
-ncaab,Vanderbilt Commodores,Vanderbilt,0.500
 ncaab,Mississippi State Bulldogs,Mississippi Valley State,0.500
 ncaab,Alabama A&M Bulldogs,,0.000
 ncaab,Iowa Hawkeyes,Iowa,0.500
@@ -49,6 +23,7 @@ ncaab,Notre Dame Fighting Irish,,0.000
 ncaab,LIU Sharks,,0.000
 ncaab,Syracuse Orange,,0.000
 ncaab,Colgate Raiders,,0.000
+ncaab,Wake Forest Demon Decons,,0.000
 ncaab,Hampton Pirates,,0.000
 ncaab,Virginia Cavaliers,Virginia,0.500
 ncaab,Bethune-Cookman Wildcats,Bethune-Cookman,0.667
@@ -77,6 +52,8 @@ ncaab,Duke Blue Devils,,0.000
 ncaab,Georgia Bulldogs,Georgia,0.500
 ncaab,San Diego Toreros,San Diego,0.667
 ncaab,USC Trojans,USC,0.500
+ncaab,Washington Huskies,Washington,0.500
+ncaab,Southern Utah Thunderbirds,,0.000
 ncaab,Arizona State Sun Devils,,0.000
 ncaab,Mercer Bears,,0.000
 ncaab,Weber State Wildcats,,0.000
@@ -87,12 +64,14 @@ ncaab,Georgetown Hoyas,,0.000
 ncaab,Rider Broncs,,0.000
 ncaab,Rutgers Scarlet Knights,,0.000
 ncaab,Michigan Wolverines,,0.000
+ncaab,Georgia Tech Yellow Jackets,Georgia Tech,0.500
 ncaab,The Citadel Bulldogs,,0.000
 ncaab,Xavier Musketeers,,0.000
 ncaab,Purdue Fort Wayne Mastodons,,0.000
 ncaab,Marquette Golden Eagles,,0.000
 ncaab,New Hampshire Wildcats,,0.000
 ncaab,Baylor Bears,,0.000
+ncaab,Maryland Terrapins,Maryland,0.500
 ncaab,Michigan State Spartans,Michigan State,0.667
 ncaab,Boston College Eagles,,0.000
 ncaab,Northeastern Huskies,,0.000
@@ -106,24 +85,33 @@ ncaab,Iowa State Cyclones,Iowa State,0.667
 ncaab,Virginia Tech Hokies,Virginia Tech,0.667
 ncaab,Maryland Eastern Shore Hawks,Maryland Eastern Shore,0.750
 ncaab,Austin Peay Governors,Austin Peay,0.667
-ncaab,Washington Huskies,,0.000
+ncaab,Air Force Falcons,Air Force,0.667
 ncaab,Southern Jaguars,,0.000
+ncaab,California Golden Bears,,0.000
 ncaab,SE Louisiana Lions,SE Louisiana,0.667
+ncaab,NC State Wolfpack,,0.000
 ncaab,UNCG Spartans,,0.000
 ncaab,Wyoming Cowboys,,0.000
+ncaab,Tennessee Volunteers,Tennessee,0.500
 ncaab,Wichita State Shockers,,0.000
 ncaab,Oregon State Beavers,,0.000
 ncaab,Lamar Cardinals,Lamar,0.500
 ncaab,San Diego State Aztecs,San Diego,0.500
 ncaab,Montana State Bobcats,,0.000
-ncaab,UCLA Bruins,,0.000
+ncaab,UCLA Bruins,UCLA,0.500
 ncaab,Cal State Bakersfield Roadrunners,Cal State Fullerton,0.400
 ncaab,George Washington  Revolutionaries,,0.000
+ncaab,North Carolina Tar Heels,,0.000
 ncaab,Villanova Wildcats,,0.000
+ncaab,UCF Knights,UCF,0.500
+ncaab,Florida Gators,Florida,0.500
+ncaab,Butler Bulldogs,,0.000
 ncaab,UL Monroe Warhawks,UL Monroe,0.667
+ncaab,Vanderbilt Commodores,Vanderbilt,0.500
 ncaab,West Georgia Wolves,West Georgia,0.667
 ncaab,Merrimack Warriors,Merrimack,0.500
 ncaab,Oklahoma State Cowboys,,0.000
+ncaab,Ohio State Buckeyes,,0.000
 ncaab,Arizona Wildcats,Arizona,0.500
 ncaab,Tennessee Tech Golden Eagles,Tennessee Tech,0.500
 ncaab,Boise State Broncos,,0.000
@@ -132,6 +120,7 @@ ncaab,UC Riverside Highlanders,,0.000
 ncaab,Texas A&M Aggies,,0.000
 ncaab,Florida State Seminoles,,0.000
 ncaab,UNLV Runnin' Rebels,,0.000
+ncaab,South Carolina Gamecocks,,0.000
 ncaab,Youngstown State Penguins,,0.000
 ncaab,Louisville Cardinals,Louisville,0.500
 ncaab,Cal State Fullerton Titans,Cal State Fullerton,0.750
@@ -140,15 +129,18 @@ ncaab,Mercyhurst Lakers,,0.000
 ncaab,Miami Hurricanes,Miami,0.500
 ncaab,FIU Panthers,,0.000
 ncaab,Saint Louis Billikens,,0.000
+ncaab,Missouri Tigers,Missouri,0.500
+ncaab,Kansas Jayhawks,Kansas,0.500
 ncaab,Colorado Buffaloes,,0.000
 ncaab,Central Arkansas Bears,,0.000
-ncaab,Winthrop Eagles,,0.000
+ncaab,Winthrop Eagles,Winthrop,0.500
 ncaab,Creighton Bluejays,,0.000
-ncaab,Western Carolina Catamounts,,0.000
+ncaab,Western Carolina Catamounts,Western Carolina,0.667
 ncaab,Radford Highlanders,,0.000
 ncaab,Coppin State Eagles,Coppin State,0.667
 ncaab,Abilene Christian Wildats,,0.000
-ncaab,LSU Tigers,,0.000
+ncaab,LSU Tigers,LSU,0.500
+ncaab,Auburn Tigers,,0.000
 ncaab,UT Arlington Mavericks,,0.000
 ncaab,Western Illinois Leathernecks,,0.000
 ncaab,North Carolina Central Eagles,,0.000

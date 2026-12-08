@@ -3,13 +3,7 @@
     "url": "https://www.siriusxm.com/sports/college-football",
     "status": 200,
     "content_type": "text/html; charset=utf-8",
-    "length": 236416
-  },
-  {
-    "url": "https://cdn.cookielaw.org/scripttemplates/otSDKStub.js",
-    "status": 200,
-    "content_type": "application/javascript",
-    "length": 27863
+    "length": 236442
   },
   {
     "url": "https://www.siriusxm.com/_next/static/chunks/2-du3jgiigrlo.css",
@@ -30,18 +24,6 @@
     "length": 107608
   },
   {
-    "url": "https://www.siriusxm.com/_next/static/chunks/3xsq2ldt5wve2.css",
-    "status": 200,
-    "content_type": "text/css; charset=UTF-8",
-    "length": 4713
-  },
-  {
-    "url": "https://www.siriusxm.com/_next/static/chunks/2fqt_eyeuso66.css",
-    "status": 200,
-    "content_type": "text/css; charset=UTF-8",
-    "length": 690
-  },
-  {
     "url": "https://www.siriusxm.com/_next/static/chunks/2ueldnzrwxe_7.css",
     "status": 200,
     "content_type": "text/css; charset=UTF-8",
@@ -52,6 +34,18 @@
     "status": 200,
     "content_type": "text/css; charset=UTF-8",
     "length": 116675
+  },
+  {
+    "url": "https://www.siriusxm.com/_next/static/chunks/3xsq2ldt5wve2.css",
+    "status": 200,
+    "content_type": "text/css; charset=UTF-8",
+    "length": 4713
+  },
+  {
+    "url": "https://www.siriusxm.com/_next/static/chunks/2fqt_eyeuso66.css",
+    "status": 200,
+    "content_type": "text/css; charset=UTF-8",
+    "length": 690
   },
   {
     "url": "https://www.siriusxm.com/_next/static/chunks/19z-rvzkj94cj.css",
@@ -72,16 +66,16 @@
     "length": 1433
   },
   {
-    "url": "https://www.siriusxm.com/_next/static/chunks/19rpu1bb7_0pt.css",
-    "status": 200,
-    "content_type": "text/css; charset=UTF-8",
-    "length": 1087
-  },
-  {
     "url": "https://www.siriusxm.com/_next/static/chunks/1u6rbvufkk-r9.css",
     "status": 200,
     "content_type": "text/css; charset=UTF-8",
     "length": 359
+  },
+  {
+    "url": "https://www.siriusxm.com/_next/static/chunks/19rpu1bb7_0pt.css",
+    "status": 200,
+    "content_type": "text/css; charset=UTF-8",
+    "length": 1087
   },
   {
     "url": "https://www.siriusxm.com/_next/static/chunks/1myrfg9vds5zl.css",
@@ -96,31 +90,19 @@
     "length": 2683
   },
   {
-    "url": "https://www.siriusxm.com/ns/optimizations/ot/OneTrustCookieConsolidator.v1.0.min.js",
-    "status": 200,
-    "content_type": "application/x-javascript",
-    "length": 1596
-  },
-  {
     "url": "https://www.siriusxm.com/app-download/fonts/geist/Geist-Regular.woff2",
     "status": 200,
     "content_type": "font/woff2",
     "length": 0
   },
   {
-    "url": "https://www.siriusxm.com/app-download/fonts/geist/Geist-SemiBold.woff2",
+    "url": "https://www.siriusxm.com/app-download/fonts/geist/Geist-Bold.woff2",
     "status": 200,
     "content_type": "font/woff2",
     "length": 0
   },
   {
-    "url": "https://www.siriusxm.com/content/dam/sxm-com/hero-background/sports/GenreHeros-BG-NFL.jpg",
-    "status": 200,
-    "content_type": "image/jpeg",
-    "length": 0
-  },
-  {
-    "url": "https://www.siriusxm.com/app-download/fonts/geist/Geist-Bold.woff2",
+    "url": "https://www.siriusxm.com/app-download/fonts/geist/Geist-SemiBold.woff2",
     "status": 200,
     "content_type": "font/woff2",
     "length": 0
@@ -138,16 +120,22 @@
     "length": 1793
   },
   {
-    "url": "https://assets.adobedtm.com/98980a4572ae/f15a11e17c97/launch-fa4d8a34177c.min.js",
+    "url": "https://www.siriusxm.com/ns/optimizations/ot/OneTrustCookieConsolidator.v1.0.min.js",
     "status": 200,
     "content_type": "application/x-javascript",
-    "length": 448878
+    "length": 1596
   },
   {
-    "url": "https://www.siriusxm.com/_next/static/chunks/29uttfmx10cvu.js",
+    "url": "https://www.siriusxm.com/content/dam/sxm-com/hero-background/sports/GenreHeros-BG-NFL.jpg",
     "status": 200,
-    "content_type": "application/javascript; charset=UTF-8",
-    "length": 7877
+    "content_type": "image/jpeg",
+    "length": 0
+  },
+  {
+    "url": "https://cdn.cookielaw.org/scripttemplates/otSDKStub.js",
+    "status": 200,
+    "content_type": "application/javascript",
+    "length": 27863
   },
   {
     "url": "https://www.datadoghq-browser-agent.com/us1/v5/datadog-rum.js",
@@ -156,82 +144,16 @@
     "length": 165701
   },
   {
-    "url": "https://www.siriusxm.com/_next/static/chunks/1l3rlva27kok-.js",
+    "url": "https://www.siriusxm.com/resources/js/sxm.js",
     "status": 200,
     "content_type": "application/javascript; charset=UTF-8",
-    "length": 41391
+    "length": 1447
   },
   {
-    "url": "https://www.siriusxm.com/_next/static/chunks/1n8ds7-ftu4lk.js",
+    "url": "https://www.siriusxm.com/_next/static/chunks/29uttfmx10cvu.js",
     "status": 200,
     "content_type": "application/javascript; charset=UTF-8",
-    "length": 150300
-  },
-  {
-    "url": "https://www.siriusxm.com/_next/static/chunks/13p2f-9_mhnt7.js",
-    "status": 200,
-    "content_type": "application/javascript; charset=UTF-8",
-    "length": 29676
-  },
-  {
-    "url": "https://www.siriusxm.com/_next/static/chunks/3ddti4-plmpx3.js",
-    "status": 200,
-    "content_type": "application/javascript; charset=UTF-8",
-    "length": 44232
-  },
-  {
-    "url": "https://www.siriusxm.com/_next/static/chunks/0z8bjs0vnv5oa.js",
-    "status": 200,
-    "content_type": "application/javascript; charset=UTF-8",
-    "length": 32607
-  },
-  {
-    "url": "https://www.siriusxm.com/_next/static/chunks/3ttnro6_mreir.js",
-    "status": 200,
-    "content_type": "application/javascript; charset=UTF-8",
-    "length": 228679
-  },
-  {
-    "url": "https://www.siriusxm.com/_next/static/chunks/10s2hz9hl_gwr.js",
-    "status": 200,
-    "content_type": "application/javascript; charset=UTF-8",
-    "length": 76547
-  },
-  {
-    "url": "https://www.siriusxm.com/_next/static/chunks/2d6od2_bqxwse.js",
-    "status": 200,
-    "content_type": "application/javascript; charset=UTF-8",
-    "length": 79126
-  },
-  {
-    "url": "https://www.siriusxm.com/_next/static/chunks/44_8k1x300l2k.js",
-    "status": 200,
-    "content_type": "application/javascript; charset=UTF-8",
-    "length": 39396
-  },
-  {
-    "url": "https://www.siriusxm.com/_next/static/chunks/2lyhdgjytere_.js",
-    "status": 200,
-    "content_type": "application/javascript; charset=UTF-8",
-    "length": 165899
-  },
-  {
-    "url": "https://www.siriusxm.com/_next/static/chunks/1vau8d1iy6s79.js",
-    "status": 200,
-    "content_type": "application/javascript; charset=UTF-8",
-    "length": 70187
-  },
-  {
-    "url": "https://www.siriusxm.com/_next/static/chunks/2zaq5mlbicn12.js",
-    "status": 200,
-    "content_type": "application/javascript; charset=UTF-8",
-    "length": 49145
-  },
-  {
-    "url": "https://www.siriusxm.com/_next/static/chunks/414co70o53-ht.js",
-    "status": 200,
-    "content_type": "application/javascript; charset=UTF-8",
-    "length": 38221
+    "length": 7877
   },
   {
     "url": "https://www.siriusxm.com/_next/static/chunks/turbopack-0hk-bigsin20q.js",
@@ -240,73 +162,19 @@
     "length": 10073
   },
   {
-    "url": "https://www.siriusxm.com/_next/static/chunks/0yw3qr5uo9pmj.js",
-    "status": 200,
-    "content_type": "application/javascript; charset=UTF-8",
-    "length": 30005
-  },
-  {
     "url": "https://www.siriusxm.com/_next/static/chunks/1jdlrzk8nof7u.js",
     "status": 200,
     "content_type": "application/javascript; charset=UTF-8",
     "length": 19721
   },
   {
-    "url": "https://www.siriusxm.com/resources/js/sxm.js",
+    "url": "https://assets.adobedtm.com/98980a4572ae/f15a11e17c97/launch-fa4d8a34177c.min.js",
     "status": 200,
-    "content_type": "application/javascript; charset=UTF-8",
-    "length": 1447
-  },
-  {
-    "url": "https://www.siriusxm.com/_next/static/chunks/2cxyu_xwcy7x8.js",
-    "status": 200,
-    "content_type": "application/javascript; charset=UTF-8",
-    "length": 41209
-  },
-  {
-    "url": "https://www.siriusxm.com/_next/static/chunks/28_vy8c4jfd3h.js",
-    "status": 200,
-    "content_type": "application/javascript; charset=UTF-8",
-    "length": 26868
+    "content_type": "application/x-javascript",
+    "length": 448878
   },
   {
     "url": "https://www.siriusxm.com/imgo/eyJrZXkiOiJhZW0vMGMvMGMzZjM0ZjgyZDdlYzk5MGM1ZGVkZDE1MGM1OWIzNmRfMTcxOTUwMzE2OS5qcGVnIiwiZWRpdHMiOlt7InJlc2l6ZSI6eyJ3aWR0aCI6MTEyLCJoZWlnaHQiOjExMn19LHsiZm9ybWF0Ijp7InR5cGUiOiJhdmlmIn19XX0=",
-    "status": 200,
-    "content_type": "image/avif",
-    "length": 0
-  },
-  {
-    "url": "https://www.siriusxm.com/content/dam/sxm-com/icons/sports/AddtoCalendar.svg",
-    "status": 200,
-    "content_type": "image/svg+xml",
-    "length": 1096
-  },
-  {
-    "url": "https://www.siriusxm.com/imgo/eyJrZXkiOiJhZW0vYTYvYTYwMzI3MDFjNzU3MzRlYzYxOGIyZTY2MjVjMjNiMzhfMTY5OTM3NTc5Mi5qcGVnIiwiZWRpdHMiOlt7InJlc2l6ZSI6eyJ3aWR0aCI6MTEyLCJoZWlnaHQiOjExMn19LHsiZm9ybWF0Ijp7InR5cGUiOiJhdmlmIn19XX0=",
-    "status": 200,
-    "content_type": "image/avif",
-    "length": 0
-  },
-  {
-    "url": "https://www.siriusxm.com/imgo/eyJrZXkiOiJjb250ZW50L2RhbS9zeG0tY29tL3Byb2dyYW1taW5nLWNvbnRlbnQvc3BvcnRzL3Nwb3J0cy10YWxrL21hZC1kb2ctcmFkaW8vTWFkLURvZy0xNng5LmpwZyIsImVkaXRzIjpbeyJyZXNpemUiOnsid2lkdGgiOjQwMCwiaGVpZ2h0IjoyMjV9fSx7ImZvcm1hdCI6eyJ0eXBlIjoiYXZpZiJ9fV19",
-    "status": 200,
-    "content_type": "image/avif",
-    "length": 0
-  },
-  {
-    "url": "https://www.siriusxm.com/imgo/eyJrZXkiOiJhZW0vMjUvMjVjOWM5YmQ1YzIxNWMwZTUwMzg4YTdlZTJhNmU5ZTZfMTczODk1MjAxMS5qcGVnIiwiZWRpdHMiOlt7InJlc2l6ZSI6eyJ3aWR0aCI6MTEyLCJoZWlnaHQiOjExMn19LHsiZm9ybWF0Ijp7InR5cGUiOiJhdmlmIn19XX0=",
-    "status": 200,
-    "content_type": "image/avif",
-    "length": 0
-  },
-  {
-    "url": "https://www.siriusxm.com/imgo/eyJrZXkiOiJhZW0vNDYvNDY4NTQ5OWE0MDJmMmY2NzNhNzA4ZDMxZGVhNWJiZDFfMTcxMjg2MTUyNS5qcGVnIiwiZWRpdHMiOlt7InJlc2l6ZSI6eyJ3aWR0aCI6MTEyLCJoZWlnaHQiOjExMn19LHsiZm9ybWF0Ijp7InR5cGUiOiJhdmlmIn19XX0=",
-    "status": 200,
-    "content_type": "image/avif",
-    "length": 0
-  },
-  {
-    "url": "https://www.siriusxm.com/imgo/eyJrZXkiOiJjb250ZW50L2RhbS9zeG0tY29tL3Byb2dyYW1taW5nLWNvbnRlbnQvc3BvcnRzL3Nwb3J0cy10YWxrL2ZhbnRhc3ktc3BvcnRzLXJhZGlvL0ZhbnRhc3lTcG9ydHNSYWRpby0xNng5LmpwZyIsImVkaXRzIjpbeyJyZXNpemUiOnsid2lkdGgiOjQwMCwiaGVpZ2h0IjoyMjV9fSx7ImZvcm1hdCI6eyJ0eXBlIjoiYXZpZiJ9fV19",
     "status": 200,
     "content_type": "image/avif",
     "length": 0
@@ -318,10 +186,40 @@
     "length": 0
   },
   {
+    "url": "https://www.siriusxm.com/imgo/eyJrZXkiOiJhZW0vMjUvMjVjOWM5YmQ1YzIxNWMwZTUwMzg4YTdlZTJhNmU5ZTZfMTczODk1MjAxMS5qcGVnIiwiZWRpdHMiOlt7InJlc2l6ZSI6eyJ3aWR0aCI6MTEyLCJoZWlnaHQiOjExMn19LHsiZm9ybWF0Ijp7InR5cGUiOiJhdmlmIn19XX0=",
+    "status": 200,
+    "content_type": "image/avif",
+    "length": 0
+  },
+  {
     "url": "https://www.siriusxm.com/content/dam/sxm-com/logos/sports/ncaa/Army.svg",
     "status": 200,
     "content_type": "image/svg+xml",
     "length": 11056
+  },
+  {
+    "url": "https://www.siriusxm.com/content/dam/sxm-com/icons/sports/AddtoCalendar.svg",
+    "status": 200,
+    "content_type": "image/svg+xml",
+    "length": 1096
+  },
+  {
+    "url": "https://www.siriusxm.com/imgo/eyJrZXkiOiJjb250ZW50L2RhbS9zeG0tY29tL3Byb2dyYW1taW5nLWNvbnRlbnQvc3BvcnRzL2NvbGxlZ2UtZm9vdGJhbGwvQ29sbGVnZUZvb3RiYWxsLTE2eDktTVgtMzE5NS12MS5qcGciLCJlZGl0cyI6W3sicmVzaXplIjp7IndpZHRoIjo0MDAsImhlaWdodCI6MjI1fX0seyJmb3JtYXQiOnsidHlwZSI6ImF2aWYifX1dfQ==",
+    "status": 200,
+    "content_type": "image/avif",
+    "length": 0
+  },
+  {
+    "url": "https://www.siriusxm.com/imgo/eyJrZXkiOiJjb250ZW50L2RhbS9zeG0tY29tL3Byb2dyYW1taW5nLWNvbnRlbnQvc3BvcnRzL3Nwb3J0cy10YWxrL2ZhbnRhc3ktc3BvcnRzLXJhZGlvL0ZhbnRhc3lTcG9ydHNSYWRpby0xNng5LmpwZyIsImVkaXRzIjpbeyJyZXNpemUiOnsid2lkdGgiOjQwMCwiaGVpZ2h0IjoyMjV9fSx7ImZvcm1hdCI6eyJ0eXBlIjoiYXZpZiJ9fV19",
+    "status": 200,
+    "content_type": "image/avif",
+    "length": 0
+  },
+  {
+    "url": "https://www.siriusxm.com/imgo/eyJrZXkiOiJjb250ZW50L2RhbS9zeG0tY29tL3Byb2dyYW1taW5nLWNvbnRlbnQvc3BvcnRzL3Nwb3J0cy10YWxrL21hZC1kb2ctcmFkaW8vTWFkLURvZy0xNng5LmpwZyIsImVkaXRzIjpbeyJyZXNpemUiOnsid2lkdGgiOjQwMCwiaGVpZ2h0IjoyMjV9fSx7ImZvcm1hdCI6eyJ0eXBlIjoiYXZpZiJ9fV19",
+    "status": 200,
+    "content_type": "image/avif",
+    "length": 0
   },
   {
     "url": "https://www.siriusxm.com/imgo/eyJrZXkiOiJhZW0vMDYvMDZiYWNiOGZiZTJmMTQxNTRkODllNGZjMjU4YzU3YzlfMTcxMjg2MTUxNC5qcGVnIiwiZWRpdHMiOlt7InJlc2l6ZSI6eyJ3aWR0aCI6MTEyLCJoZWlnaHQiOjExMn19LHsiZm9ybWF0Ijp7InR5cGUiOiJhdmlmIn19XX0=",
@@ -330,7 +228,19 @@
     "length": 0
   },
   {
-    "url": "https://www.siriusxm.com/imgo/eyJrZXkiOiJjb250ZW50L2RhbS9zeG0tY29tL3Byb2dyYW1taW5nLWNvbnRlbnQvc3BvcnRzL2NvbGxlZ2UtZm9vdGJhbGwvQ29sbGVnZUZvb3RiYWxsLTE2eDktTVgtMzE5NS12MS5qcGciLCJlZGl0cyI6W3sicmVzaXplIjp7IndpZHRoIjo0MDAsImhlaWdodCI6MjI1fX0seyJmb3JtYXQiOnsidHlwZSI6ImF2aWYifX1dfQ==",
+    "url": "https://www.siriusxm.com/content/dam/sxm-com/logos/sports/ncaa/Navy1.svg",
+    "status": 200,
+    "content_type": "image/svg+xml",
+    "length": 2148
+  },
+  {
+    "url": "https://www.siriusxm.com/imgo/eyJrZXkiOiJhZW0vNDYvNDY4NTQ5OWE0MDJmMmY2NzNhNzA4ZDMxZGVhNWJiZDFfMTcxMjg2MTUyNS5qcGVnIiwiZWRpdHMiOlt7InJlc2l6ZSI6eyJ3aWR0aCI6MTEyLCJoZWlnaHQiOjExMn19LHsiZm9ybWF0Ijp7InR5cGUiOiJhdmlmIn19XX0=",
+    "status": 200,
+    "content_type": "image/avif",
+    "length": 0
+  },
+  {
+    "url": "https://www.siriusxm.com/imgo/eyJrZXkiOiJhZW0vYTYvYTYwMzI3MDFjNzU3MzRlYzYxOGIyZTY2MjVjMjNiMzhfMTY5OTM3NTc5Mi5qcGVnIiwiZWRpdHMiOlt7InJlc2l6ZSI6eyJ3aWR0aCI6MTEyLCJoZWlnaHQiOjExMn19LHsiZm9ybWF0Ijp7InR5cGUiOiJhdmlmIn19XX0=",
     "status": 200,
     "content_type": "image/avif",
     "length": 0
@@ -342,25 +252,127 @@
     "length": 19319
   },
   {
-    "url": "https://www.siriusxm.com/content/dam/sxm-com/logos/sports/ncaa/Navy1.svg",
+    "url": "https://www.siriusxm.com/_next/static/chunks/2lyhdgjytere_.js",
     "status": 200,
-    "content_type": "image/svg+xml",
-    "length": 2148
+    "content_type": "application/javascript; charset=UTF-8",
+    "length": 165899
   },
   {
-    "url": "https://imgsrv-sxm-prod-device.streaming.siriusxm.com/eyJrZXkiOiJhZW0vYTQvYTRhMmM5MjBjMDg1ZmEwYjA0YzI0YTRhYmU1MGU3ODJfMTc0MjMwNDg5NC5wbmciLCJlZGl0cyI6W3siZm9ybWF0Ijp7InR5cGUiOiJqcGVnIn19LHsicmVzaXplIjp7IndpZHRoIjozMTksImhlaWdodCI6MzE5fX1dfQ==",
+    "url": "https://www.siriusxm.com/_next/static/chunks/0z8bjs0vnv5oa.js",
+    "status": 200,
+    "content_type": "application/javascript; charset=UTF-8",
+    "length": 32607
+  },
+  {
+    "url": "https://www.siriusxm.com/_next/static/chunks/44_8k1x300l2k.js",
+    "status": 200,
+    "content_type": "application/javascript; charset=UTF-8",
+    "length": 39396
+  },
+  {
+    "url": "https://www.siriusxm.com/_next/static/chunks/2zaq5mlbicn12.js",
+    "status": 200,
+    "content_type": "application/javascript; charset=UTF-8",
+    "length": 49145
+  },
+  {
+    "url": "https://www.siriusxm.com/_next/static/chunks/2cxyu_xwcy7x8.js",
+    "status": 200,
+    "content_type": "application/javascript; charset=UTF-8",
+    "length": 41209
+  },
+  {
+    "url": "https://www.siriusxm.com/_next/static/chunks/3ttnro6_mreir.js",
+    "status": 200,
+    "content_type": "application/javascript; charset=UTF-8",
+    "length": 228679
+  },
+  {
+    "url": "https://www.siriusxm.com/_next/static/chunks/3ddti4-plmpx3.js",
+    "status": 200,
+    "content_type": "application/javascript; charset=UTF-8",
+    "length": 44232
+  },
+  {
+    "url": "https://www.siriusxm.com/_next/static/chunks/2d6od2_bqxwse.js",
+    "status": 200,
+    "content_type": "application/javascript; charset=UTF-8",
+    "length": 79126
+  },
+  {
+    "url": "https://www.siriusxm.com/_next/static/chunks/1n8ds7-ftu4lk.js",
+    "status": 200,
+    "content_type": "application/javascript; charset=UTF-8",
+    "length": 150300
+  },
+  {
+    "url": "https://www.siriusxm.com/_next/static/chunks/1vau8d1iy6s79.js",
+    "status": 200,
+    "content_type": "application/javascript; charset=UTF-8",
+    "length": 70187
+  },
+  {
+    "url": "https://www.siriusxm.com/_next/static/chunks/2bxcdr8epy8mx.js",
+    "status": 200,
+    "content_type": "application/javascript; charset=UTF-8",
+    "length": 79063
+  },
+  {
+    "url": "https://www.siriusxm.com/_next/static/chunks/13p2f-9_mhnt7.js",
+    "status": 200,
+    "content_type": "application/javascript; charset=UTF-8",
+    "length": 29676
+  },
+  {
+    "url": "https://www.siriusxm.com/_next/static/chunks/28_vy8c4jfd3h.js",
+    "status": 200,
+    "content_type": "application/javascript; charset=UTF-8",
+    "length": 26868
+  },
+  {
+    "url": "https://www.siriusxm.com/_next/static/chunks/10s2hz9hl_gwr.js",
+    "status": 200,
+    "content_type": "application/javascript; charset=UTF-8",
+    "length": 76547
+  },
+  {
+    "url": "https://www.siriusxm.com/_next/static/chunks/0yw3qr5uo9pmj.js",
+    "status": 200,
+    "content_type": "application/javascript; charset=UTF-8",
+    "length": 30005
+  },
+  {
+    "url": "https://www.siriusxm.com/_next/static/chunks/414co70o53-ht.js",
+    "status": 200,
+    "content_type": "application/javascript; charset=UTF-8",
+    "length": 38221
+  },
+  {
+    "url": "https://www.siriusxm.com/_next/static/chunks/1l3rlva27kok-.js",
+    "status": 200,
+    "content_type": "application/javascript; charset=UTF-8",
+    "length": 41391
+  },
+  {
+    "url": "https://imgsrv-sxm-prod-device.streaming.siriusxm.com/eyJrZXkiOiJhZW0vYjMvYjM1MjZkYzVhMTIyMzczOGRiYTcwNmZlNGJjZjc5OTRfMTcwMDE2NjI0Ni5wbmciLCJlZGl0cyI6W3siZm9ybWF0Ijp7InR5cGUiOiJqcGVnIn19LHsicmVzaXplIjp7IndpZHRoIjozMTksImhlaWdodCI6MzE5fX1dfQ==",
     "status": 200,
     "content_type": "image/jpeg",
     "length": 0
   },
   {
-    "url": "https://imgsrv-sxm-prod-device.streaming.siriusxm.com/eyJrZXkiOiJhZW0vMmEvMmEzMGEzZmJjNTVlNDc4ODU3MWY2NmI5Mjc3NWIyNjVfMTc5NjIyOTkzNi5qcGVnIiwiZWRpdHMiOlt7ImZvcm1hdCI6eyJ0eXBlIjoianBlZyJ9fSx7InJlc2l6ZSI6eyJ3aWR0aCI6MzE5LCJoZWlnaHQiOjMxOX19XX0=",
+    "url": "https://imgsrv-sxm-prod-device.streaming.siriusxm.com/eyJrZXkiOiJhZW0vOTkvOTk1NmRmNWIxNjYzOGNkNzgwMjk5MDBhMjhjNDJkMWRfMTY5OTkxNDI4My5wbmciLCJlZGl0cyI6W3siZm9ybWF0Ijp7InR5cGUiOiJqcGVnIn19LHsicmVzaXplIjp7IndpZHRoIjozMTksImhlaWdodCI6MzE5fX1dfQ==",
     "status": 200,
     "content_type": "image/jpeg",
     "length": 0
   },
   {
-    "url": "https://imgsrv-sxm-prod-device.streaming.siriusxm.com/eyJrZXkiOiJhZW0vZjcvZjc1NzJhODI2ZWJiOWFhNDIxNTM3MjEzMWIyYjgwOGRfMTczNzEyNDE4Ny5qcGVnIiwiZWRpdHMiOlt7ImZvcm1hdCI6eyJ0eXBlIjoianBlZyJ9fSx7InJlc2l6ZSI6eyJ3aWR0aCI6MzE5LCJoZWlnaHQiOjMxOX19XX0=",
+    "url": "https://imgsrv-sxm-prod-device.streaming.siriusxm.com/eyJrZXkiOiJhZW0vZTIvZTJlZTkzNDk5NmVmZmRmYWEwOWU5MDIxODM1YTVkMTZfMTc1OTk1ODkwMi5qcGVnIiwiZWRpdHMiOlt7ImZvcm1hdCI6eyJ0eXBlIjoianBlZyJ9fSx7InJlc2l6ZSI6eyJ3aWR0aCI6MzE5LCJoZWlnaHQiOjMxOX19XX0=",
+    "status": 200,
+    "content_type": "image/jpeg",
+    "length": 0
+  },
+  {
+    "url": "https://imgsrv-sxm-prod-device.streaming.siriusxm.com/eyJrZXkiOiJhZW0vMzAvMzAzNzQzOTk3MmIwZGI2NWZjZDQyMTJjMWQ0YWVhYzFfMTcyNzc5NTg2OC5wbmciLCJlZGl0cyI6W3siZm9ybWF0Ijp7InR5cGUiOiJqcGVnIn19LHsicmVzaXplIjp7IndpZHRoIjozMTksImhlaWdodCI6MzE5fX1dfQ==",
     "status": 200,
     "content_type": "image/jpeg",
     "length": 0
@@ -372,19 +384,25 @@
     "length": 0
   },
   {
-    "url": "https://imgsrv-sxm-prod-device.streaming.siriusxm.com/eyJrZXkiOiJhZW0vNDkvNDliZTU0N2VlNTVmNjY1ZmIxYWFjOTMxMTg4MWIwMzdfMTcxMDQzMTc1OC5wbmciLCJlZGl0cyI6W3siZm9ybWF0Ijp7InR5cGUiOiJqcGVnIn19LHsicmVzaXplIjp7IndpZHRoIjozMTksImhlaWdodCI6MzE5fX1dfQ==",
+    "url": "https://imgsrv-sxm-prod-device.streaming.siriusxm.com/eyJrZXkiOiJhZW0vNzAvNzA0M2E3NWJjZjI4OGRlOTgyZWU1M2RkZTBlMWIwYjVfMTcxNjIxMjExMy5qcGVnIiwiZWRpdHMiOlt7ImZvcm1hdCI6eyJ0eXBlIjoianBlZyJ9fSx7InJlc2l6ZSI6eyJ3aWR0aCI6MzE5LCJoZWlnaHQiOjMxOX19XX0=",
     "status": 200,
     "content_type": "image/jpeg",
     "length": 0
   },
   {
-    "url": "https://www.siriusxm.com/_next/static/chunks/2bxcdr8epy8mx.js",
+    "url": "https://www.siriusxm.com/content/dam/sxm-com/logos/banners/Google_Play_Store_badge_EN.svg",
     "status": 200,
-    "content_type": "application/javascript; charset=UTF-8",
-    "length": 79063
+    "content_type": "image/svg+xml",
+    "length": 7145
   },
   {
     "url": "https://www.siriusxm.com/imgo/eyJrZXkiOiJpZi8xZi8xZjI2Zjg2MDU2ODgzNDg1Yjc1OGU3NzNkYTE0NjM1Y18xNzkyOTAwNzgxLnBuZyIsImVkaXRzIjpbeyJyZXNpemUiOnsid2lkdGgiOjEyOCwiaGVpZ2h0IjoxMjh9fSx7ImZvcm1hdCI6eyJ0eXBlIjoiYXZpZiJ9fV19",
+    "status": 200,
+    "content_type": "image/avif",
+    "length": 0
+  },
+  {
+    "url": "https://www.siriusxm.com/imgo/eyJrZXkiOiJpZi8yNC8yNDdkNzJjZWNhNDUzMmYwODM4YTExOTViNGQxMjEzOF8xNzU0MDM1NDUzLmpwZyIsImVkaXRzIjpbeyJyZXNpemUiOnsid2lkdGgiOjEyOCwiaGVpZ2h0IjoxMjh9fSx7ImZvcm1hdCI6eyJ0eXBlIjoiYXZpZiJ9fV19",
     "status": 200,
     "content_type": "image/avif",
     "length": 0
@@ -402,31 +420,13 @@
     "length": 0
   },
   {
+    "url": "https://www.siriusxm.com/imgo/eyJrZXkiOiJhZW0vOTcvOTc4M2EwY2Q3MzkzOWNmYzcyOWIwMTMyYmY3NWVkZmNfMTY5OTM3NjA4MC5qcGVnIiwiZWRpdHMiOlt7InJlc2l6ZSI6eyJ3aWR0aCI6MTI4LCJoZWlnaHQiOjEyOH19LHsiZm9ybWF0Ijp7InR5cGUiOiJhdmlmIn19XX0=",
+    "status": 200,
+    "content_type": "image/avif",
+    "length": 0
+  },
+  {
     "url": "https://www.siriusxm.com/imgo/eyJrZXkiOiJhZW0vMGMvMGMzZjM0ZjgyZDdlYzk5MGM1ZGVkZDE1MGM1OWIzNmRfMTcxOTUwMzE2OS5qcGVnIiwiZWRpdHMiOlt7InJlc2l6ZSI6eyJ3aWR0aCI6MTI4LCJoZWlnaHQiOjEyOH19LHsiZm9ybWF0Ijp7InR5cGUiOiJhdmlmIn19XX0=",
-    "status": 200,
-    "content_type": "image/avif",
-    "length": 0
-  },
-  {
-    "url": "https://www.siriusxm.com/imgo/eyJrZXkiOiJpZi8yNC8yNDdkNzJjZWNhNDUzMmYwODM4YTExOTViNGQxMjEzOF8xNzU0MDM1NDUzLmpwZyIsImVkaXRzIjpbeyJyZXNpemUiOnsid2lkdGgiOjEyOCwiaGVpZ2h0IjoxMjh9fSx7ImZvcm1hdCI6eyJ0eXBlIjoiYXZpZiJ9fV19",
-    "status": 200,
-    "content_type": "image/avif",
-    "length": 0
-  },
-  {
-    "url": "https://www.siriusxm.com/imgo/eyJrZXkiOiJhZW0vMTUvMTU0MzY0ZWEwOWM0NWU5ODBkYmQ0M2RkYjU5NWIyMzlfMTY5OTM2NjY4MC5qcGVnIiwiZWRpdHMiOlt7InJlc2l6ZSI6eyJ3aWR0aCI6MTI4LCJoZWlnaHQiOjEyOH19LHsiZm9ybWF0Ijp7InR5cGUiOiJhdmlmIn19XX0=",
-    "status": 200,
-    "content_type": "image/avif",
-    "length": 0
-  },
-  {
-    "url": "https://www.siriusxm.com/imgo/eyJrZXkiOiJpZi83Yi83YjJmOTMzZjQ4NjMzOWU3YjViNjY4MjM0MjFlODRkZV8xNzgyMTg2NTU2LnBuZyIsImVkaXRzIjpbeyJyZXNpemUiOnsid2lkdGgiOjEyOCwiaGVpZ2h0IjoxMjh9fSx7ImZvcm1hdCI6eyJ0eXBlIjoiYXZpZiJ9fV19",
-    "status": 200,
-    "content_type": "image/avif",
-    "length": 0
-  },
-  {
-    "url": "https://www.siriusxm.com/imgo/eyJrZXkiOiJpZi82Ni82NjliNjZmNzM0MWIzYzYyYTI2MDk1YTk3ZmQ5OGI2MV8xNzgzMTEyNzI4LmpwZyIsImVkaXRzIjpbeyJyZXNpemUiOnsid2lkdGgiOjEyOCwiaGVpZ2h0IjoxMjh9fSx7ImZvcm1hdCI6eyJ0eXBlIjoiYXZpZiJ9fV19",
     "status": 200,
     "content_type": "image/avif",
     "length": 0
@@ -438,31 +438,13 @@
     "length": 0
   },
   {
-    "url": "https://www.siriusxm.com/imgo/eyJrZXkiOiJjb250ZW50L2RhbS9zeG0tY29tL3Byb2dyYW1taW5nLWNvbnRlbnQvcG9kY2FzdC9jYWxsLWhlci1kYWRkeS9DYWxsSGVyRGFkeVBvZGNhc3RGUE8uanBlZyIsImVkaXRzIjpbeyJyZXNpemUiOnsid2lkdGgiOjEyOCwiaGVpZ2h0IjoxMjh9fSx7ImZvcm1hdCI6eyJ0eXBlIjoiYXZpZiJ9fV19",
+    "url": "https://www.siriusxm.com/imgo/eyJrZXkiOiJhZW0vNWMvNWM2MmFjNDFmNDg2Yzc0OGE2YzU1MmI1Yzk0ZmQxMjFfMTczOTIwMzIxNy5wbmciLCJlZGl0cyI6W3sicmVzaXplIjp7IndpZHRoIjoxMjgsImhlaWdodCI6MTI4fX0seyJmb3JtYXQiOnsidHlwZSI6ImF2aWYifX1dfQ==",
     "status": 200,
     "content_type": "image/avif",
     "length": 0
   },
   {
-    "url": "https://www.siriusxm.com/imgo/eyJrZXkiOiJhZW0vNGUvNGU2YjViNDQ0NmU1YjBhZTRhOTI5NTQ4MjYyMTk1MDVfMTcyNDg4MTg1MS5qcGVnIiwiZWRpdHMiOlt7InJlc2l6ZSI6eyJ3aWR0aCI6MTI4LCJoZWlnaHQiOjEyOH19LHsiZm9ybWF0Ijp7InR5cGUiOiJhdmlmIn19XX0=",
-    "status": 200,
-    "content_type": "image/avif",
-    "length": 0
-  },
-  {
-    "url": "https://www.siriusxm.com/imgo/eyJrZXkiOiJjb250ZW50L2RhbS9zeG0tY29tL3Byb2dyYW1taW5nLWNvbnRlbnQvcG9kY2FzdC9yb3R0ZW4vcm90dGVuLmpwZyIsImVkaXRzIjpbeyJyZXNpemUiOnsid2lkdGgiOjEyOCwiaGVpZ2h0IjoxMjh9fSx7ImZvcm1hdCI6eyJ0eXBlIjoiYXZpZiJ9fV19",
-    "status": 200,
-    "content_type": "image/avif",
-    "length": 0
-  },
-  {
-    "url": "https://www.siriusxm.com/imgo/eyJrZXkiOiJhZW0vY2YvY2Y5MGVhZGRjNGVkMDc0Zjk5OWYyYmE4OGQyZGIyMTdfMTcwMTM2MTI5Ny5qcGVnIiwiZWRpdHMiOlt7InJlc2l6ZSI6eyJ3aWR0aCI6MTI4LCJoZWlnaHQiOjEyOH19LHsiZm9ybWF0Ijp7InR5cGUiOiJhdmlmIn19XX0=",
-    "status": 200,
-    "content_type": "image/avif",
-    "length": 0
-  },
-  {
-    "url": "https://www.siriusxm.com/imgo/eyJrZXkiOiJhZW0vOTcvOTc4M2EwY2Q3MzkzOWNmYzcyOWIwMTMyYmY3NWVkZmNfMTY5OTM3NjA4MC5qcGVnIiwiZWRpdHMiOlt7InJlc2l6ZSI6eyJ3aWR0aCI6MTI4LCJoZWlnaHQiOjEyOH19LHsiZm9ybWF0Ijp7InR5cGUiOiJhdmlmIn19XX0=",
+    "url": "https://www.siriusxm.com/imgo/eyJrZXkiOiJpZi82Ni82NjliNjZmNzM0MWIzYzYyYTI2MDk1YTk3ZmQ5OGI2MV8xNzgzMTEyNzI4LmpwZyIsImVkaXRzIjpbeyJyZXNpemUiOnsid2lkdGgiOjEyOCwiaGVpZ2h0IjoxMjh9fSx7ImZvcm1hdCI6eyJ0eXBlIjoiYXZpZiJ9fV19",
     "status": 200,
     "content_type": "image/avif",
     "length": 0
@@ -474,7 +456,43 @@
     "length": 0
   },
   {
-    "url": "https://www.siriusxm.com/imgo/eyJrZXkiOiJhZW0vNWMvNWM2MmFjNDFmNDg2Yzc0OGE2YzU1MmI1Yzk0ZmQxMjFfMTczOTIwMzIxNy5wbmciLCJlZGl0cyI6W3sicmVzaXplIjp7IndpZHRoIjoxMjgsImhlaWdodCI6MTI4fX0seyJmb3JtYXQiOnsidHlwZSI6ImF2aWYifX1dfQ==",
+    "url": "https://www.siriusxm.com/imgo/eyJrZXkiOiJjb250ZW50L2RhbS9zeG0tY29tL3Byb2dyYW1taW5nLWNvbnRlbnQvcG9kY2FzdC9yb3R0ZW4vcm90dGVuLmpwZyIsImVkaXRzIjpbeyJyZXNpemUiOnsid2lkdGgiOjEyOCwiaGVpZ2h0IjoxMjh9fSx7ImZvcm1hdCI6eyJ0eXBlIjoiYXZpZiJ9fV19",
+    "status": 200,
+    "content_type": "image/avif",
+    "length": 0
+  },
+  {
+    "url": "https://www.siriusxm.com/imgo/eyJrZXkiOiJhZW0vNGUvNGU2YjViNDQ0NmU1YjBhZTRhOTI5NTQ4MjYyMTk1MDVfMTcyNDg4MTg1MS5qcGVnIiwiZWRpdHMiOlt7InJlc2l6ZSI6eyJ3aWR0aCI6MTI4LCJoZWlnaHQiOjEyOH19LHsiZm9ybWF0Ijp7InR5cGUiOiJhdmlmIn19XX0=",
+    "status": 200,
+    "content_type": "image/avif",
+    "length": 0
+  },
+  {
+    "url": "https://www.siriusxm.com/content/dam/sxm-com/logos/banners/Download_on_the_App_Store_Badge.svg",
+    "status": 200,
+    "content_type": "image/svg+xml",
+    "length": 12353
+  },
+  {
+    "url": "https://www.siriusxm.com/imgo/eyJrZXkiOiJhZW0vMTUvMTU0MzY0ZWEwOWM0NWU5ODBkYmQ0M2RkYjU5NWIyMzlfMTY5OTM2NjY4MC5qcGVnIiwiZWRpdHMiOlt7InJlc2l6ZSI6eyJ3aWR0aCI6MTI4LCJoZWlnaHQiOjEyOH19LHsiZm9ybWF0Ijp7InR5cGUiOiJhdmlmIn19XX0=",
+    "status": 200,
+    "content_type": "image/avif",
+    "length": 0
+  },
+  {
+    "url": "https://www.siriusxm.com/imgo/eyJrZXkiOiJhZW0vY2YvY2Y5MGVhZGRjNGVkMDc0Zjk5OWYyYmE4OGQyZGIyMTdfMTcwMTM2MTI5Ny5qcGVnIiwiZWRpdHMiOlt7InJlc2l6ZSI6eyJ3aWR0aCI6MTI4LCJoZWlnaHQiOjEyOH19LHsiZm9ybWF0Ijp7InR5cGUiOiJhdmlmIn19XX0=",
+    "status": 200,
+    "content_type": "image/avif",
+    "length": 0
+  },
+  {
+    "url": "https://www.siriusxm.com/imgo/eyJrZXkiOiJpZi83Yi83YjJmOTMzZjQ4NjMzOWU3YjViNjY4MjM0MjFlODRkZV8xNzgyMTg2NTU2LnBuZyIsImVkaXRzIjpbeyJyZXNpemUiOnsid2lkdGgiOjEyOCwiaGVpZ2h0IjoxMjh9fSx7ImZvcm1hdCI6eyJ0eXBlIjoiYXZpZiJ9fV19",
+    "status": 200,
+    "content_type": "image/avif",
+    "length": 0
+  },
+  {
+    "url": "https://www.siriusxm.com/imgo/eyJrZXkiOiJjb250ZW50L2RhbS9zeG0tY29tL3Byb2dyYW1taW5nLWNvbnRlbnQvcG9kY2FzdC9jYWxsLWhlci1kYWRkeS9DYWxsSGVyRGFkeVBvZGNhc3RGUE8uanBlZyIsImVkaXRzIjpbeyJyZXNpemUiOnsid2lkdGgiOjEyOCwiaGVpZ2h0IjoxMjh9fSx7ImZvcm1hdCI6eyJ0eXBlIjoiYXZpZiJ9fV19",
     "status": 200,
     "content_type": "image/avif",
     "length": 0
@@ -486,10 +504,10 @@
     "length": 499128
   },
   {
-    "url": "https://dpm.demdex.net/id?d_visid_ver=5.5.0&d_fieldgroup=MC&d_rtbd=json&d_ver=2&d_orgid=AA6F3BC75245B3970A490D4D%40AdobeOrg&d_nsid=0&d_coppa=true&ts=1796583849489",
+    "url": "https://assets.adobedtm.com/extensions/EP31dbb9c60e404ba1aa6e746d49be6f29/AppMeasurement_Module_ActivityMap.min.js",
     "status": 200,
-    "content_type": "application/json;charset=utf-8",
-    "length": 185
+    "content_type": "application/x-javascript",
+    "length": 3284
   },
   {
     "url": "https://assets.adobedtm.com/extensions/EP31dbb9c60e404ba1aa6e746d49be6f29/AppMeasurement.min.js",
@@ -498,22 +516,10 @@
     "length": 36178
   },
   {
-    "url": "https://assets.adobedtm.com/extensions/EP31dbb9c60e404ba1aa6e746d49be6f29/AppMeasurement_Module_ActivityMap.min.js",
-    "status": 200,
-    "content_type": "application/x-javascript",
-    "length": 3284
-  },
-  {
     "url": "https://assets.adobedtm.com/98980a4572ae/f15a11e17c97/ef079846def4/RCa49be69f0b79440d86fc2095dac20537-source.min.js",
     "status": 200,
     "content_type": "application/x-javascript",
     "length": 1047
-  },
-  {
-    "url": "https://sierra.chat/agent/nulaz9wBijgxP-EBkS6Nez8dnG3Z2ycudo9sHsEgwGA/sxm",
-    "status": 200,
-    "content_type": "application/javascript",
-    "length": 12097
   },
   {
     "url": "https://www.siriusxm.com/api/mountain/3vJ0XztHyNwda4ckpGBhue",
@@ -522,22 +528,10 @@
     "length": 288
   },
   {
-    "url": "https://www.siriusxm.com/resources/js/analytics.js",
-    "status": 200,
-    "content_type": "application/javascript; charset=UTF-8",
-    "length": 7994
-  },
-  {
-    "url": "https://cdn.evgnet.com/beacon/siriusxmradioinc/prod_us/scripts/evergage.min.js",
+    "url": "https://static.ads-twitter.com/uwt.js",
     "status": 200,
     "content_type": "application/javascript; charset=utf-8",
-    "length": 274570
-  },
-  {
-    "url": "https://cdn.cookielaw.org/consent/a94ca794-e01f-45f7-a5c0-0cae5107e46e/a94ca794-e01f-45f7-a5c0-0cae5107e46e.json",
-    "status": 200,
-    "content_type": "application/json",
-    "length": 5194
+    "length": 62052
   },
   {
     "url": "https://js.adsrvr.org/up_loader.1.1.0.js",
@@ -546,40 +540,58 @@
     "length": 47728
   },
   {
-    "url": "https://static.ads-twitter.com/uwt.js",
+    "url": "https://sierra.chat/agent/nulaz9wBijgxP-EBkS6Nez8dnG3Z2ycudo9sHsEgwGA/sxm",
     "status": 200,
-    "content_type": "application/javascript; charset=utf-8",
-    "length": 62052
+    "content_type": "application/javascript",
+    "length": 12097
+  },
+  {
+    "url": "https://cdn.cookielaw.org/consent/a94ca794-e01f-45f7-a5c0-0cae5107e46e/a94ca794-e01f-45f7-a5c0-0cae5107e46e.json",
+    "status": 200,
+    "content_type": "application/json",
+    "length": 5194
   },
   {
     "url": "https://cdn.quantummetric.com/qscripts/quantum-siriusxm.js",
     "status": 200,
     "content_type": "text/javascript",
-    "length": 371493
+    "length": 371483
+  },
+  {
+    "url": "https://cdn.evgnet.com/beacon/siriusxmradioinc/prod_us/scripts/evergage.min.js",
+    "status": 200,
+    "content_type": "application/javascript; charset=utf-8",
+    "length": 274570
+  },
+  {
+    "url": "https://dpm.demdex.net/id?d_visid_ver=5.5.0&d_fieldgroup=MC&d_rtbd=json&d_ver=2&d_orgid=AA6F3BC75245B3970A490D4D%40AdobeOrg&d_nsid=0&d_coppa=true&ts=1796689246047",
+    "status": 200,
+    "content_type": "application/json;charset=utf-8",
+    "length": 185
   },
   {
     "url": "https://www.googletagmanager.com/gtag/js?id=G-Q5DE4FXP41&l=dataLayer",
     "status": 200,
     "content_type": "application/javascript; charset=UTF-8",
-    "length": 534450
+    "length": 536945
   },
   {
-    "url": "https://sierra.chat/-/cdn/IwCww8bkjPWKRBj0zeMOCtSwD2g.js",
+    "url": "https://www.siriusxm.com/resources/js/analytics.js",
+    "status": 200,
+    "content_type": "application/javascript; charset=UTF-8",
+    "length": 7994
+  },
+  {
+    "url": "https://analytics.twitter.com/1/i/adsct?bci=4&dv=UTC%26en-US%26Google%20Inc.%26Linux%20x86_64%26255%261280%26720%262%2624%261280%26720%260%26na%261&eci=3&event=%7B%7D&event_id=03b5667b-378b-4f44-848e-966ad23295a7&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=0daaba88-ede7-4871-ba6d-8c55c48fffcf&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_ch_pv=10.0&tw_document_href=https%3A%2F%2Fwww.siriusxm.com%2Fsports%2Fcollege-football&tw_engaged_ms=2&tw_iframe_status=0&tw_pid_src=1&tw_session_count=1&tw_session_id=1796689246366-47461991&tw_session_start=1&twpid=tw.1796689246366.103472172545563901&txn_id=o37dn&type=javascript&version=2.4.12",
+    "status": 200,
+    "content_type": "image/gif;charset=utf-8",
+    "length": 0
+  },
+  {
+    "url": "https://sierra.chat/-/cdn/JKJHf1qdqmAxGJZ6efM_XOtdJOI.js",
     "status": 200,
     "content_type": "application/javascript",
     "length": 17616
-  },
-  {
-    "url": "https://sierra.chat/-/cdn/4IXryPrmLfnqVFIdlxchaKfGX78.js",
-    "status": 200,
-    "content_type": "application/javascript",
-    "length": 14248
-  },
-  {
-    "url": "https://sierra.chat/-/cdn/mnb08xKeaJ3bQPgIOErhwanv2cY.js",
-    "status": 200,
-    "content_type": "application/javascript",
-    "length": 20514
   },
   {
     "url": "https://sierra.chat/-/cdn/f-YdNnYtcFKmG59YxbAuKafXV_Q.js",
@@ -588,28 +600,22 @@
     "length": 77
   },
   {
-    "url": "https://sierra.chat/-/cdn/zM7XArYPNfAf3XqHbPxupqJjA3g.js",
-    "status": 200,
-    "content_type": "application/javascript",
-    "length": 733
-  },
-  {
     "url": "https://sierra.chat/-/cdn/H88we0Az0Wy0Fot87kHhE2KkCUg.js",
     "status": 200,
     "content_type": "application/javascript",
     "length": 859
   },
   {
-    "url": "https://sierra.chat/-/cdn/qipUbZ5nU-ZgkVr9P9Pkgd5lAcc.js",
+    "url": "https://sierra.chat/-/cdn/IAw4Am7SL8cMOkL45iip11AOwDQ.js",
     "status": 200,
     "content_type": "application/javascript",
-    "length": 9877
+    "length": 733
   },
   {
-    "url": "https://sierra.chat/-/cdn/kxZ7xASi9d3wP_Vg5C6cbYLd0ik.js",
+    "url": "https://sierra.chat/-/cdn/XCgZu2cOEDcINeMCMEAw-pe0lxg.js",
     "status": 200,
     "content_type": "application/javascript",
-    "length": 37066
+    "length": 20514
   },
   {
     "url": "https://sierra.chat/-/cdn/xZmAchyFmr4Q7vx3OVv-6fT-Mx0.js",
@@ -618,34 +624,94 @@
     "length": 16483
   },
   {
-    "url": "https://sierra.chat/-/cdn/j1PnkJYePeuriG7SSMnAG7ctHoA.js",
+    "url": "https://sierra.chat/-/cdn/gi3FjY-l0CQBuvBCZ7pKyC5EvWs.js",
     "status": 200,
     "content_type": "application/javascript",
-    "length": 46646
+    "length": 14248
   },
   {
     "url": "https://geolocation.onetrust.com/cookieconsentpub/v1/geo/location",
     "status": 200,
     "content_type": "application/json",
-    "length": 69
+    "length": 68
   },
   {
-    "url": "https://sierra.chat/-/cdn/F7v4aCi-R37b4l17o7dEn8_ZuNI.js",
+    "url": "https://t.co/1/i/adsct?bci=4&dv=UTC%26en-US%26Google%20Inc.%26Linux%20x86_64%26255%261280%26720%262%2624%261280%26720%260%26na%261&eci=3&event=%7B%7D&event_id=03b5667b-378b-4f44-848e-966ad23295a7&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=0daaba88-ede7-4871-ba6d-8c55c48fffcf&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_ch_pv=10.0&tw_document_href=https%3A%2F%2Fwww.siriusxm.com%2Fsports%2Fcollege-football&tw_engaged_ms=2&tw_iframe_status=0&tw_pid_src=1&tw_session_count=1&tw_session_id=1796689246366-47461991&tw_session_start=1&twpid=tw.1796689246366.103472172545563901&txn_id=o37dn&type=javascript&version=2.4.12",
+    "status": 200,
+    "content_type": "image/gif;charset=utf-8",
+    "length": 0
+  },
+  {
+    "url": "https://sierra.chat/-/cdn/EtsGd3gZ-MDWuU6B2P2tqOW3Kwo.js",
+    "status": 200,
+    "content_type": "application/javascript",
+    "length": 9877
+  },
+  {
+    "url": "https://sierra.chat/-/cdn/dNT8elsXEso6E5d67g3Q8OEOubc.js",
+    "status": 200,
+    "content_type": "application/javascript",
+    "length": 46646
+  },
+  {
+    "url": "https://sierra.chat/-/cdn/kxZ7xASi9d3wP_Vg5C6cbYLd0ik.js",
+    "status": 200,
+    "content_type": "application/javascript",
+    "length": 37066
+  },
+  {
+    "url": "https://sierra.chat/-/cdn/ZXmRIgsq_lJclE5tSbY0RK3dg4c.js",
     "status": 200,
     "content_type": "application/javascript",
     "length": 408389
   },
   {
-    "url": "https://www.siriusxm.com/content/dam/sxm-com/logos/banners/Download_on_the_App_Store_Badge.svg",
+    "url": "https://assets.adobedtm.com/98980a4572ae/f15a11e17c97/ef079846def4/RC7401b0f0a1614681bae0c0cff51ba0b7-source.min.js",
     "status": 200,
-    "content_type": "image/svg+xml",
-    "length": 12353
+    "content_type": "application/x-javascript",
+    "length": 530
   },
   {
-    "url": "https://www.siriusxm.com/content/dam/sxm-com/logos/banners/Google_Play_Store_badge_EN.svg",
+    "url": "https://sierra.chat/-/cdn/69toxoKKcSaLyLGMa7T0LxC_Dsw.js",
     "status": 200,
-    "content_type": "image/svg+xml",
-    "length": 7145
+    "content_type": "application/javascript",
+    "length": 156491
+  },
+  {
+    "url": "https://sierra.chat/-/cdn/Nspq5puCi7PyhXnikRFB_NiU7aA.js",
+    "status": 200,
+    "content_type": "application/javascript",
+    "length": 627577
+  },
+  {
+    "url": "https://ingest.quantummetric.com/horizon/d",
+    "status": 200,
+    "content_type": null,
+    "length": 0
+  },
+  {
+    "url": "https://sierra.chat/-/cdn/LpRNYVslRFb68H7iQ_vsRFtwW5I.js",
+    "status": 200,
+    "content_type": "application/javascript",
+    "length": 846120
+  },
+  {
+    "url": "https://cdn.cookielaw.org/scripttemplates/202508.2.0/otBannerSdk.js",
+    "status": 200,
+    "content_type": "application/javascript",
+    "length": 511525
+  },
+  {
+    "url": "https://insight.adsrvr.org/track/cei?advertiser_id=hf70aa0&cookie_sync=1&upv=3.0.0&upid=wabf9tv&ref=https%3A%2F%2Fwww.siriusxm.com%2Fsports%2Fcollege-football",
+    "status": 302,
+    "content_type": "text/html",
+    "length": 0
+  },
+  {
+    "url": "https://api.edge-gateway.siriusxm.com/time/v1/metronome",
+    "status": 200,
+    "content_type": "application/json; charset=utf-8",
+    "length": 22
   },
   {
     "url": "https://api.edge-gateway.siriusxm.com/device/v1/devices",
@@ -660,34 +726,16 @@
     "length": 22
   },
   {
-    "url": "https://sierra.chat/-/cdn/69toxoKKcSaLyLGMa7T0LxC_Dsw.js",
+    "url": "https://match.adsrvr.org/track/cei?advertiser_id=hf70aa0&cookie_sync=1&upv=3.0.0&upid=wabf9tv&ref=https%3a%2f%2fwww.siriusxm.com&redirect=1",
     "status": 200,
-    "content_type": "application/javascript",
-    "length": 156491
+    "content_type": "text/html",
+    "length": 1253
   },
   {
-    "url": "https://sierra.chat/-/cdn/01P2YJl2b3upzwCC2OFIMsUeP04.js",
+    "url": "https://js.adsrvr.org/universal_pixel.js",
     "status": 200,
-    "content_type": "application/javascript",
-    "length": 627577
-  },
-  {
-    "url": "https://cdn.cookielaw.org/scripttemplates/202508.2.0/otBannerSdk.js",
-    "status": 200,
-    "content_type": "application/javascript",
-    "length": 511525
-  },
-  {
-    "url": "https://sierra.chat/-/cdn/nMqZf85izCtlGb5PEFxyvQNkSg4.js",
-    "status": 200,
-    "content_type": "application/javascript",
-    "length": 845888
-  },
-  {
-    "url": "https://api.edge-gateway.siriusxm.com/time/v1/metronome",
-    "status": 200,
-    "content_type": "application/json; charset=utf-8",
-    "length": 22
+    "content_type": "text/javascript",
+    "length": 482
   },
   {
     "url": "https://api.edge-gateway.siriusxm.com/time/v1/metronome",
@@ -699,114 +747,60 @@
     "url": "https://api.edge-gateway.siriusxm.com/session/v1/sessions/anonymous",
     "status": 200,
     "content_type": "application/json",
-    "length": 1224
+    "length": 1259
   },
   {
-    "url": "https://assets.adobedtm.com/98980a4572ae/f15a11e17c97/ef079846def4/RC7401b0f0a1614681bae0c0cff51ba0b7-source.min.js",
+    "url": "https://assets.adobedtm.com/98980a4572ae/f15a11e17c97/ef079846def4/RCd14bbfe5793148748e8a012912e7e0ea-source.min.js",
     "status": 200,
     "content_type": "application/x-javascript",
-    "length": 530
+    "length": 767
   },
   {
-    "url": "https://insight.adsrvr.org/track/cei?advertiser_id=hf70aa0&cookie_sync=1&upv=3.0.0&upid=wabf9tv&ref=https%3A%2F%2Fwww.siriusxm.com%2Fsports%2Fcollege-football",
-    "status": 302,
-    "content_type": "text/html",
-    "length": 0
-  },
-  {
-    "url": "https://analytics.twitter.com/1/i/adsct?bci=4&dv=UTC%26en-US%26Google%20Inc.%26Linux%20x86_64%26255%261280%26720%262%2624%261280%26720%260%26na%261&eci=3&event=%7B%7D&event_id=2ff4daff-557e-4d80-9537-6a382ece3771&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=b5dc5350-cda0-4539-ad7e-4a203b109a15&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_ch_pv=10.0&tw_document_href=https%3A%2F%2Fwww.siriusxm.com%2Fsports%2Fcollege-football&tw_engaged_ms=2&tw_iframe_status=0&tw_pid_src=1&tw_session_count=1&tw_session_id=1796583850187-374942154&tw_session_start=1&twpid=tw.1796583850187.359209476228705538&txn_id=o37dn&type=javascript&version=2.4.12",
-    "status": 200,
-    "content_type": "image/gif;charset=utf-8",
-    "length": 0
-  },
-  {
-    "url": "https://match.adsrvr.org/track/cei?advertiser_id=hf70aa0&cookie_sync=1&upv=3.0.0&upid=wabf9tv&ref=https%3a%2f%2fwww.siriusxm.com&redirect=1",
-    "status": 200,
-    "content_type": "text/html",
-    "length": 1364
-  },
-  {
-    "url": "https://dpm.demdex.net/ibs:dpid=903&dpuuid=73aed6e5-581e-48e8-9826-01d518fca87c&gdpr=0&gdpr_consent=&redir=https%3A%2F%2Fmatch.adsrvr.org%2Ftrack%2Fcmf%2Fgeneric%3Fttd_pid%3Daam",
-    "status": 302,
-    "content_type": null,
-    "length": 0
-  },
-  {
-    "url": "https://dpm.demdex.net/demconf.jpg?et:ibs%7cdata:dpid=903&dpuuid=73aed6e5-581e-48e8-9826-01d518fca87c&gdpr=0&gdpr_consent=&redir=https%3A%2F%2Fmatch.adsrvr.org%2Ftrack%2Fcmf%2Fgeneric%3Fttd_pid%3Daam",
-    "status": 302,
-    "content_type": null,
-    "length": 0
-  },
-  {
-    "url": "https://cm.g.doubleclick.net/pixel?google_nid=TheTradeDesk&google_cm&google_sc&google_hm=NzNhZWQ2ZTUtNTgxZS00OGU4LTk4MjYtMDFkNTE4ZmNhODdj&gdpr=0&gdpr_consent=&ttd_tdid=73aed6e5-581e-48e8-9826-01d518fca87c",
-    "status": 302,
-    "content_type": "text/html; charset=UTF-8",
-    "length": 0
-  },
-  {
-    "url": "https://cm.g.doubleclick.net/pixel?google_nid=TheTradeDesk&google_cm=&google_sc=&google_hm=NzNhZWQ2ZTUtNTgxZS00OGU4LTk4MjYtMDFkNTE4ZmNhODdj&gdpr=0&gdpr_consent=&ttd_tdid=73aed6e5-581e-48e8-9826-01d518fca87c&google_tc=",
-    "status": 302,
-    "content_type": "text/html; charset=UTF-8",
-    "length": 0
-  },
-  {
-    "url": "https://care.siriusxm.com/services/utility/env-info",
-    "status": 200,
-    "content_type": "application/json;charset=utf-8",
-    "length": 409
-  },
-  {
-    "url": "https://js.adsrvr.org/universal_pixel.js",
-    "status": 200,
-    "content_type": "text/javascript",
-    "length": 482
-  },
-  {
-    "url": "https://ib.adnxs.com/getuid?https%3a%2f%2fmatch.adsrvr.org%2ftrack%2fcmf%2fappnexus%3fttd%3d1%26anid%3d%24UID&ttd_tdid=73aed6e5-581e-48e8-9826-01d518fca87c",
+    "url": "https://ib.adnxs.com/getuid?https%3a%2f%2fmatch.adsrvr.org%2ftrack%2fcmf%2fappnexus%3fttd%3d1%26anid%3d%24UID&ttd_tdid=0942fbb9-e506-442d-bd7e-a9b686a9509d",
     "status": 307,
     "content_type": "text/html; charset=utf-8",
     "length": 0
   },
   {
-    "url": "https://t.co/1/i/adsct?bci=4&dv=UTC%26en-US%26Google%20Inc.%26Linux%20x86_64%26255%261280%26720%262%2624%261280%26720%260%26na%261&eci=3&event=%7B%7D&event_id=2ff4daff-557e-4d80-9537-6a382ece3771&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=b5dc5350-cda0-4539-ad7e-4a203b109a15&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_ch_pv=10.0&tw_document_href=https%3A%2F%2Fwww.siriusxm.com%2Fsports%2Fcollege-football&tw_engaged_ms=2&tw_iframe_status=0&tw_pid_src=1&tw_session_count=1&tw_session_id=1796583850187-374942154&tw_session_start=1&twpid=tw.1796583850187.359209476228705538&txn_id=o37dn&type=javascript&version=2.4.12",
-    "status": 200,
-    "content_type": "image/gif;charset=utf-8",
+    "url": "https://ib.adnxs.com/bounce?%2Fgetuid%3Fhttps%253a%252f%252fmatch.adsrvr.org%252ftrack%252fcmf%252fappnexus%253fttd%253d1%2526anid%253d%2524UID%26ttd_tdid%3D0942fbb9-e506-442d-bd7e-a9b686a9509d",
+    "status": 302,
+    "content_type": "text/html; charset=utf-8",
     "length": 0
   },
   {
-    "url": "https://siriusxmradioinc.us-6.evergage.com/api2/event/prod_us?event=eyJzb3VyY2UiOnsicGFnZVR5cGUiOiJMZWFndWUgUGFnZSIsInVybCI6Imh0dHBzOi8vd3d3LnNpcml1c3htLmNvbS9zcG9ydHMvY29sbGVnZS1mb290YmFsbCIsInVybFJlZmVycmVyIjoiIiwiY2hhbm5lbCI6IldlYiIsImJlYWNvblZlcnNpb24iOjE2LCJjb25maWdWZXJzaW9uIjoiNDAwIiwiY29udGVudFpvbmVzIjpbImNhX2luZm9iYXJfdG9wX29mX3BhZ2UiLCJjYV9pbmZvYmFyX2FjY291bnRjZW50ZXJfbG9naW4iLCJUYWIgTGlzdCIsIkdsb2JhbCBOYXYgVGVzdCIsIlByaW1hcnkgUGFja2FnZSBDYXJkIE9mZmVyIl19LCJ1c2VyIjp7ImFub255bW91c0lkIjoiZWVhZDlkYjdmNzFmOTY5NiIsImlkZW50aXRpZXMiOnt9LCJhdHRyaWJ1dGVzIjp7fX0sImludGVyYWN0aW9uIjp7Im5hbWUiOiJWaWV3IENhdGFsb2cgT2JqZWN0IiwiY2F0YWxvZ09iamVjdCI6eyJ0eXBlIjoiTGVhZ3VlIiwiaWQiOiJDb2xsZWdlIEZvb3RiYWxsIiwiYXR0cmlidXRlcyI6eyJuYW1lIjoiQ29sbGVnZSBGb290YmFsbCIsInVybCI6Imh0dHBzOi8vd3d3LnNpcml1c3htLmNvbS9zcG9ydHMvY29sbGVnZS1mb290YmFsbCIsImltYWdlVXJsIjoiaHR0cHM6Ly93d3cuc2lyaXVzeG0uY29taHR0cHM6Ly93d3cuc2lyaXVzeG0uY29tL2NvbnRlbnQvZGFtL3N4bS1jb20vbG9nb3Mvc3htL1NYTUdlbmVyaWMtT3BlbkdyYXBoLXYxLmpwZyIsImRlc2NyaXB0aW9uIjoiQ29sbGVnZSBmb290YmFsbCBpcyBvbiBTaXJpdXNYTS4gSGVhciBsaXZlIGdhbWVzIGZyb20gdGhlIHRvcCBjb25mZXJlbmNlcyBhY3Jvc3MgdGhlIGNvdW50cnkuIn19fSwicGFnZVZpZXciOnRydWUsImNvbnNlbnRzIjpbXSwiYWNjb3VudCI6e30sIl90b29sc0V2ZW50TGlua0lkIjoiMzMwOTYyMzAyNDMxMjMzNyIsImV4cGxhaW4iOnRydWV9",
+    "url": "https://i.liadm.com/s/35759?bidder_id=44489&bidder_uuid=0942fbb9-e506-442d-bd7e-a9b686a9509d&cb=https%3A%2F%2Fmatch.adsrvr.org%2Ftrack%2Fcmf%2Fgeneric%3Fttd_pid%3Dliveintent",
+    "status": 303,
+    "content_type": null,
+    "length": 0
+  },
+  {
+    "url": "https://secure-gl.imrworldwide.com/cgi-bin/m?ci=tradedesk&cg=0942fbb9-e506-442d-bd7e-a9b686a9509d",
+    "status": 200,
+    "content_type": "image/gif",
+    "length": 0
+  },
+  {
+    "url": "https://siriusxmradioinc.us-6.evergage.com/api2/event/prod_us?event=eyJzb3VyY2UiOnsicGFnZVR5cGUiOiJMZWFndWUgUGFnZSIsInVybCI6Imh0dHBzOi8vd3d3LnNpcml1c3htLmNvbS9zcG9ydHMvY29sbGVnZS1mb290YmFsbCIsInVybFJlZmVycmVyIjoiIiwiY2hhbm5lbCI6IldlYiIsImJlYWNvblZlcnNpb24iOjE2LCJjb25maWdWZXJzaW9uIjoiNDAwIiwiY29udGVudFpvbmVzIjpbImNhX2luZm9iYXJfdG9wX29mX3BhZ2UiLCJjYV9pbmZvYmFyX2FjY291bnRjZW50ZXJfbG9naW4iLCJUYWIgTGlzdCIsIkdsb2JhbCBOYXYgVGVzdCIsIlByaW1hcnkgUGFja2FnZSBDYXJkIE9mZmVyIl19LCJ1c2VyIjp7ImFub255bW91c0lkIjoiNjVhMmMyNjVjMWY2NzNjNyIsImlkZW50aXRpZXMiOnt9LCJhdHRyaWJ1dGVzIjp7fX0sImludGVyYWN0aW9uIjp7Im5hbWUiOiJWaWV3IENhdGFsb2cgT2JqZWN0IiwiY2F0YWxvZ09iamVjdCI6eyJ0eXBlIjoiTGVhZ3VlIiwiaWQiOiJDb2xsZWdlIEZvb3RiYWxsIiwiYXR0cmlidXRlcyI6eyJuYW1lIjoiQ29sbGVnZSBGb290YmFsbCIsInVybCI6Imh0dHBzOi8vd3d3LnNpcml1c3htLmNvbS9zcG9ydHMvY29sbGVnZS1mb290YmFsbCIsImltYWdlVXJsIjoiaHR0cHM6Ly93d3cuc2lyaXVzeG0uY29taHR0cHM6Ly93d3cuc2lyaXVzeG0uY29tL2NvbnRlbnQvZGFtL3N4bS1jb20vbG9nb3Mvc3htL1NYTUdlbmVyaWMtT3BlbkdyYXBoLXYxLmpwZyIsImRlc2NyaXB0aW9uIjoiQ29sbGVnZSBmb290YmFsbCBpcyBvbiBTaXJpdXNYTS4gSGVhciBsaXZlIGdhbWVzIGZyb20gdGhlIHRvcCBjb25mZXJlbmNlcyBhY3Jvc3MgdGhlIGNvdW50cnkuIn19fSwicGFnZVZpZXciOnRydWUsImNvbnNlbnRzIjpbXSwiYWNjb3VudCI6e30sIl90b29sc0V2ZW50TGlua0lkIjoiNjQwNDIzNjU4OTE2MzgyOCIsImV4cGxhaW4iOnRydWV9",
     "status": 200,
     "content_type": "application/json;charset=UTF-8",
     "length": 137
   },
   {
-    "url": "https://ingest.quantummetric.com/horizon/d",
+    "url": "https://www.googletagmanager.com/gtag/js?id=DC-9170879&cx=c&gtm=4e6c70h2",
     "status": 200,
+    "content_type": "application/javascript; charset=UTF-8",
+    "length": 431260
+  },
+  {
+    "url": "https://www.googletagmanager.com/gtag/js?id=AW-1066622487&cx=c&gtm=4e6c70h2",
+    "status": 200,
+    "content_type": "application/javascript; charset=UTF-8",
+    "length": 602644
+  },
+  {
+    "url": "https://i.liadm.com/s/35759?bidder_id=44489&bidder_uuid=0942fbb9-e506-442d-bd7e-a9b686a9509d&cb=https://match.adsrvr.org/track/cmf/generic?ttd_pid%3Dliveintent&_li_chk=true&previous_uuid=0c3e463501284554b08494d0ec2809e3",
+    "status": 303,
     "content_type": null,
-    "length": 0
-  },
-  {
-    "url": "https://siriusxmradioinc.us-6.evergage.com/pr?.top=197&item=%7B%22type%22%3A%22League%22%2C%22_id%22%3A%22College%20Football%22%7D&action=View%20Catalog%20Object&.tt=132&.ttdns=105&.dt=291&.lt=649&.btdns=7&.bv=16&_ak=siriusxmradioinc&_ds=prod_us&.scv=400&channel=Web&_r=372356&.anonId=eead9db7f71f9696&_anon=true",
-    "status": 204,
-    "content_type": null,
-    "length": 0
-  },
-  {
-    "url": "https://match.adsrvr.org/track/cmf/generic?ttd_pid=aam",
-    "status": 200,
-    "content_type": "image/gif",
-    "length": 0
-  },
-  {
-    "url": "https://match.adsrvr.org/track/cmf/google?g_uuid=&gdpr=0&gdpr_consent=&ttd_tdid=73aed6e5-581e-48e8-9826-01d518fca87c&google_gid=CAESEMmGeHn6xEUtLwyAUrJMy0U&google_cver=1",
-    "status": 200,
-    "content_type": "image/gif",
-    "length": 0
-  },
-  {
-    "url": "https://ib.adnxs.com/bounce?%2Fgetuid%3Fhttps%253a%252f%252fmatch.adsrvr.org%252ftrack%252fcmf%252fappnexus%253fttd%253d1%2526anid%253d%2524UID%26ttd_tdid%3D73aed6e5-581e-48e8-9826-01d518fca87c",
-    "status": 302,
-    "content_type": "text/html; charset=utf-8",
     "length": 0
   },
   {
@@ -816,28 +810,22 @@
     "length": 140538
   },
   {
-    "url": "https://assets.adobedtm.com/98980a4572ae/f15a11e17c97/ef079846def4/RCd14bbfe5793148748e8a012912e7e0ea-source.min.js",
-    "status": 200,
-    "content_type": "application/x-javascript",
-    "length": 767
+    "url": "https://siriusxmradioinc.us-6.evergage.com/pr?.top=232&item=%7B%22type%22%3A%22League%22%2C%22_id%22%3A%22College%20Football%22%7D&action=View%20Catalog%20Object&.tt=207&.ttdns=52&.dt=644&.lt=831&.btdns=39&.bv=16&_ak=siriusxmradioinc&_ds=prod_us&.scv=400&channel=Web&_r=092653&.anonId=65a2c265c1f673c7&_anon=true",
+    "status": 204,
+    "content_type": null,
+    "length": 0
   },
   {
-    "url": "https://match.adsrvr.org/track/cmf/appnexus?ttd=1&anid=1232376262513304356&ttd_tdid=73aed6e5-581e-48e8-9826-01d518fca87c",
+    "url": "https://match.adsrvr.org/track/cmf/appnexus?ttd=1&anid=8292290685209328944&ttd_tdid=0942fbb9-e506-442d-bd7e-a9b686a9509d",
     "status": 200,
     "content_type": "image/gif",
     "length": 0
   },
   {
-    "url": "https://www.googletagmanager.com/gtag/js?id=DC-9170879&cx=c&gtm=4e6c21",
+    "url": "https://ingest.quantummetric.com/horizon/siriusxm?T=B&u=https%3A%2F%2Fwww.siriusxm.com%2Fsports%2Fcollege-football&t=1796689246594&v=1796689246599&P=0&N=0&S=0&b=1379&z=1",
     "status": 200,
-    "content_type": "application/javascript; charset=UTF-8",
-    "length": 430472
-  },
-  {
-    "url": "https://www.googletagmanager.com/gtag/js?id=AW-1066622487&cx=c&gtm=4e6c21",
-    "status": 200,
-    "content_type": "application/javascript; charset=UTF-8",
-    "length": 597069
+    "content_type": "application/json",
+    "length": 90
   },
   {
     "url": "https://cdn.cookielaw.org/scripttemplates/202508.2.0/assets/v2/otPcPanel.json",
@@ -876,16 +864,16 @@
     "length": 0
   },
   {
-    "url": "https://browser-intake-datadoghq.com/api/v2/rum?ddsource=browser&ddtags=sdk_version%3A5.35.1%2Capi%3Afetch%2Cenv%3Aproddelv%2Cservice%3Asxm-cecm-web-www%2Cversion%3Arelease%2FMX_6800&dd-api-key=pub2efebd86de973d3161e20023ac07e68a&dd-evp-origin-version=5.35.1&dd-evp-origin=browser&dd-request-id=a563acc4-af87-4169-9a7a-792eaec28c79&batch_time=1796583850459",
-    "status": 202,
+    "url": "https://ingest.quantummetric.com/horizon/siriusxm?T=B&u=https%3A%2F%2Fwww.siriusxm.com%2Fsports%2Fcollege-football&t=1796689246594&v=1796689246679&H=5f4d176b3485f610300cfbf3&s=9cf3138333a747049dea9f9efe0fe54b&U=eb486a40be81969baeb3c1468d82cdc4&N=0&Q=2&S=0&b=765&z=1",
+    "status": 200,
     "content_type": "application/json",
-    "length": 53
+    "length": 0
   },
   {
-    "url": "https://browser-intake-datadoghq.com/api/v2/rum?ddsource=browser&ddtags=sdk_version%3A5.35.1%2Capi%3Afetch%2Cenv%3Aproddelv%2Cservice%3Asxm-cecm-web-www%2Cversion%3Arelease%2FMX_6800&dd-api-key=pub2efebd86de973d3161e20023ac07e68a&dd-evp-origin-version=5.35.1&dd-evp-origin=browser&dd-request-id=afbd55a4-abc3-4329-ae85-9a8316217723&batch_time=1796583850448",
-    "status": 202,
+    "url": "https://ingest.quantummetric.com/horizon/siriusxm?T=B&u=https%3A%2F%2Fwww.siriusxm.com%2Fsports%2Fcollege-football&t=1796689246594&v=1796689246692&H=5f4d176b3485f610300cfbf3&s=9cf3138333a747049dea9f9efe0fe54b&P=1&N=1&S=0&b=850&z=1",
+    "status": 200,
     "content_type": "application/json",
-    "length": 53
+    "length": 0
   },
   {
     "url": "https://cdn.cookielaw.org/logos/static/ot_guard_logo.svg",
@@ -894,88 +882,112 @@
     "length": 497
   },
   {
+    "url": "https://ingest.quantummetric.com/horizon/siriusxm?T=B&u=https%3A%2F%2Fwww.siriusxm.com%2Fsports%2Fcollege-football&t=1796689246594&v=1796689246682&H=5f4d176b3485f610300cfbf3&s=9cf3138333a747049dea9f9efe0fe54b&U=eb486a40be81969baeb3c1468d82cdc4&Q=1&Y=1&X=2ef4271bd501432d972103dcdc033123&S=0&b=223406&z=1",
+    "status": 200,
+    "content_type": "application/json",
+    "length": 0
+  },
+  {
     "url": "https://assets.adobedtm.com/98980a4572ae/f15a11e17c97/ef079846def4/RCd09af1cb32ab407f9e9820e0dbf0c629-source.min.js",
     "status": 200,
     "content_type": "application/x-javascript",
     "length": 2844
   },
   {
-    "url": "https://ingest.quantummetric.com/horizon/siriusxm?T=B&u=https%3A%2F%2Fwww.siriusxm.com%2Fsports%2Fcollege-football&t=1796583850408&v=1796583850413&P=0&N=0&S=0&b=1424&z=1",
-    "status": 200,
-    "content_type": "application/json",
-    "length": 90
-  },
-  {
-    "url": "https://www.googletagmanager.com/gtag/js?id=AW-808791726&cx=c&gtm=4e6c21",
+    "url": "https://www.googletagmanager.com/gtag/js?id=AW-808791726&cx=c&gtm=4e6c70h2",
     "status": 200,
     "content_type": "application/javascript; charset=UTF-8",
-    "length": 516084
+    "length": 521246
   },
   {
-    "url": "https://ad.doubleclick.net/ccm/s/collect?auid=815173437.1796583851&gtm=45fe6c21v9181637395za208zb869737875zd869737875xecxf1&fmt=8",
+    "url": "https://ingest.quantummetric.com/horizon/siriusxm?T=B&u=https%3A%2F%2Fwww.siriusxm.com%2Fsports%2Fcollege-football&t=1796689246594&v=1796689246804&H=5f4d176b3485f610300cfbf3&s=9cf3138333a747049dea9f9efe0fe54b&N=1&Q=2&S=765&b=967&z=1",
+    "status": 200,
+    "content_type": "application/json",
+    "length": 0
+  },
+  {
+    "url": "https://care.siriusxm.com/services/utility/env-info",
+    "status": 200,
+    "content_type": "application/json;charset=utf-8",
+    "length": 409
+  },
+  {
+    "url": "https://www.google.com/ccm/collect?rcb=0&frm=0&apvc=1&auid=1406658113.1796689247&dt=Today%27s%20College%20Football%20Games%3A%20Listen%20Live%20on%20SiriusXM&tid=DC-9170879&en=page_view&dl=https%3A%2F%2Fwww.siriusxm.com%2Fsports%2Fcollege-football&scrsrc=www.googletagmanager.com&rnd=1184130409.1796689247&navt=n&npa=0&gtm=45fe6c70h2v9181637395za208zb869737875zd869737875xecxf1&gcd=13l3l3l3l1l1&dma=0&tag_exp=115938466~115938468~117776795~118131809~120213116~120385422~123322203~124324574~124324582&tft=1796689247412&tfd=2427&_gsid=CdYj8d-GiQnEx53BADlgSauHIDQN3U9wmg&tids=DC-9170879&fmt=8",
+    "status": 200,
+    "content_type": null,
+    "length": 0
+  },
+  {
+    "url": "https://ad.doubleclick.net/ccm/s/collect?_gsid=CdYj8d-GiQnEx53BADlgSauHIDQN3U9wmg&auid=1406658113.1796689247&gtm=45fe6c70h2v9181637395za208zb869737875zd869737875xecxf1&fmt=8",
     "status": 204,
     "content_type": null,
     "length": 0
   },
   {
-    "url": "https://www.google.com/ccm/collect?rcb=2&frm=0&apvc=1&auid=815173437.1796583851&dt=Today%27s%20College%20Football%20Games%3A%20Listen%20Live%20on%20SiriusXM&tid=DC-9170879&en=page_view&dl=https%3A%2F%2Fwww.siriusxm.com%2Fsports%2Fcollege-football&scrsrc=www.googletagmanager.com&rnd=1918314168.1796583851&navt=n&npa=0&gtm=45fe6c21v9181637395za208zb869737875zd869737875xecxf1&gcd=13l3l3l3l1l1&dma=0&tag_exp=115938465~115938468~120213116~120385423~121284210~123322203~123785233~124324574~124324582~124760742&tft=1796583850819&tfd=2200&tids=DC-9170879&fmt=8",
-    "status": 200,
-    "content_type": null,
-    "length": 0
-  },
-  {
-    "url": "https://ingest.quantummetric.com/horizon/siriusxm?T=B&u=https%3A%2F%2Fwww.siriusxm.com%2Fsports%2Fcollege-football&t=1796583850408&v=1796583850547&H=aab1156b4d297ab206cc7ba2&s=73f7b5bd291a4dda83ff186774edb7c1&U=360e6e8c1b410489bd59550e90574fd8&Q=1&Y=1&X=9b9137fcadab4257a2de28b01b5f56de&S=0&b=247526&z=1",
-    "status": 200,
+    "url": "https://browser-intake-datadoghq.com/api/v2/rum?ddsource=browser&ddtags=sdk_version%3A5.35.1%2Capi%3Axhr%2Cenv%3Aproddelv%2Cservice%3Asxm-cecm-web-www%2Cversion%3Arelease%2FMX_6800&dd-api-key=pub2efebd86de973d3161e20023ac07e68a&dd-evp-origin-version=5.35.1&dd-evp-origin=browser&dd-request-id=d05cbfe7-eb76-4825-9f50-a515fd06512f&batch_time=1796689247292",
+    "status": 202,
     "content_type": "application/json",
-    "length": 0
+    "length": 53
   },
   {
-    "url": "https://ingest.quantummetric.com/horizon/siriusxm?T=B&u=https%3A%2F%2Fwww.siriusxm.com%2Fsports%2Fcollege-football&t=1796583850408&v=1796583850539&H=aab1156b4d297ab206cc7ba2&s=73f7b5bd291a4dda83ff186774edb7c1&U=360e6e8c1b410489bd59550e90574fd8&N=0&Q=2&S=0&b=765&z=1",
-    "status": 200,
+    "url": "https://browser-intake-datadoghq.com/api/v2/rum?ddsource=browser&ddtags=sdk_version%3A5.35.1%2Capi%3Afetch%2Cenv%3Aproddelv%2Cservice%3Asxm-cecm-web-www%2Cversion%3Arelease%2FMX_6800&dd-api-key=pub2efebd86de973d3161e20023ac07e68a&dd-evp-origin-version=5.35.1&dd-evp-origin=browser&dd-request-id=c3d93fcf-6f69-4594-946f-021e5081590a&batch_time=1796689247273",
+    "status": 202,
     "content_type": "application/json",
-    "length": 0
+    "length": 53
   },
   {
-    "url": "https://ingest.quantummetric.com/horizon/siriusxm?T=B&u=https%3A%2F%2Fwww.siriusxm.com%2Fsports%2Fcollege-football&t=1796583850408&v=1796583850559&H=aab1156b4d297ab206cc7ba2&s=73f7b5bd291a4dda83ff186774edb7c1&P=1&N=1&S=0&b=1889&z=1",
-    "status": 200,
+    "url": "https://browser-intake-datadoghq.com/api/v2/rum?ddsource=browser&ddtags=sdk_version%3A5.35.1%2Capi%3Afetch%2Cenv%3Aproddelv%2Cservice%3Asxm-cecm-web-www%2Cversion%3Arelease%2FMX_6800&dd-api-key=pub2efebd86de973d3161e20023ac07e68a&dd-evp-origin-version=5.35.1&dd-evp-origin=browser&dd-request-id=57c6da62-e479-4218-b92e-446662cd739b&batch_time=1796689247274",
+    "status": 202,
     "content_type": "application/json",
+    "length": 53
+  },
+  {
+    "url": "https://browser-intake-datadoghq.com/api/v2/rum?ddsource=browser&ddtags=sdk_version%3A5.35.1%2Capi%3Afetch%2Cenv%3Aproddelv%2Cservice%3Asxm-cecm-web-www%2Cversion%3Arelease%2FMX_6800&dd-api-key=pub2efebd86de973d3161e20023ac07e68a&dd-evp-origin-version=5.35.1&dd-evp-origin=browser&dd-request-id=d8593faa-9e7c-4d29-b6a7-45037cca254e&batch_time=1796689247271",
+    "status": 202,
+    "content_type": "application/json",
+    "length": 53
+  },
+  {
+    "url": "https://browser-intake-datadoghq.com/api/v2/rum?ddsource=browser&ddtags=sdk_version%3A5.35.1%2Capi%3Afetch%2Cenv%3Aproddelv%2Cservice%3Asxm-cecm-web-www%2Cversion%3Arelease%2FMX_6800&dd-api-key=pub2efebd86de973d3161e20023ac07e68a&dd-evp-origin-version=5.35.1&dd-evp-origin=browser&dd-request-id=d8e5d2ab-b516-4f50-aa43-5419f518b343&batch_time=1796689247268",
+    "status": 202,
+    "content_type": "application/json",
+    "length": 53
+  },
+  {
+    "url": "https://i6.liadm.com/s/35759?cb=https://match.adsrvr.org/track/cmf/generic?ttd_pid%3Dliveintent&bidder_id=44489&bidder_uuid=0942fbb9-e506-442d-bd7e-a9b686a9509d&gdpr=0",
+    "status": 200,
+    "content_type": "image/gif",
     "length": 0
   },
   {
-    "url": "https://googleads.g.doubleclick.net/pagead/viewthroughconversion/1066622487/?random=1796583850988&cv=11&fst=1796583850988&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6c21v873651601za208zb869737875zd869737875xecxf1&gcd=13l3l3l3l1l1&dma=0&tag_exp=115938465~115938468~118012008~120213116~120385422~123322203~124324574~124324582~124689246~124706730~124706738&u_w=1280&u_h=720&url=https%3A%2F%2Fwww.siriusxm.com%2Fsports%2Fcollege-football&rcb=14&frm=0&tiba=Today%27s%20College%20Football%20Games%3A%20Listen%20Live%20on%20SiriusXM&did=dYWJhMj&gdid=dYWJhMj&hn=www.googleadservices.com&rdp=0&npa=0&pscdl=noapi&auid=815173437.1796583851&uaa=x86&uab=64&uafvl=HeadlessChrome%3B153.0.8010.12%7CNot_A%2520Brand%3B8.0.0.0%7CChromium%3B153.0.8010.12&uamb=0&uam=&uap=Windows&uapv=10.0&uaw=0&_tu=AAI&data=event%3Dgtag.config&ept=9&rfmt=3&fmt=4",
-    "status": 200,
-    "content_type": "text/javascript; charset=UTF-8",
-    "length": 6723
-  },
-  {
-    "url": "https://www.google.com/rmkt/collect/1066622487/?random=1796583850988&cv=11&fst=1796583850988&fmt=8&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6c21v873651601za208zb869737875zd869737875xecxf1&gcd=13l3l3l3l1l1&dma=0&tag_exp=115938465~115938468~118012008~120213116~120385422~123322203~124324574~124324582~124689246~124706730~124706738&u_w=1280&u_h=720&url=https%3A%2F%2Fwww.siriusxm.com%2Fsports%2Fcollege-football&rcb=14&frm=0&tiba=Today%27s%20College%20Football%20Games%3A%20Listen%20Live%20on%20SiriusXM&did=dYWJhMj&gdid=dYWJhMj&hn=www.googleadservices.com&rdp=0&npa=0&pscdl=noapi&auid=815173437.1796583851&uaa=x86&uab=64&uafvl=HeadlessChrome%3B153.0.8010.12%7CNot_A%2520Brand%3B8.0.0.0%7CChromium%3B153.0.8010.12&uamb=0&uam=&uap=Windows&uapv=10.0&uaw=0&_tu=AAI&data=event%3Dgtag.config&ept=68&gcp=5",
+    "url": "https://www.google.com/rmkt/collect/1066622487/?random=1796689247559&cv=11&fst=1796689247559&fmt=8&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6c70h2v873651601za208zb869737875zd869737875xecxf1&gcd=13l3l3l3l1l1&dma=0&tag_exp=115938466~115938468~117776795~118131809~120213116~120385423~123322203~124324574~124324582&u_w=1280&u_h=720&url=https%3A%2F%2Fwww.siriusxm.com%2Fsports%2Fcollege-football&rcb=19&frm=0&tiba=Today%27s%20College%20Football%20Games%3A%20Listen%20Live%20on%20SiriusXM&did=dYWJhMj&gdid=dYWJhMj&hn=www.googleadservices.com&rdp=0&npa=0&pscdl=noapi&auid=1406658113.1796689247&uaa=x86&uab=64&uafvl=HeadlessChrome%3B153.0.8010.12%7CNot_A%2520Brand%3B8.0.0.0%7CChromium%3B153.0.8010.12&uamb=0&uam=&uap=Windows&uapv=10.0&uaw=0&_tu=AAI&data=event%3Dgtag.config&ept=68&gcp=5",
     "status": 200,
     "content_type": null,
     "length": 0
   },
   {
-    "url": "https://www.google.com/ccm/collect?rcb=14&frm=0&apvc=0&auid=815173437.1796583851&dt=Today%27s%20College%20Football%20Games%3A%20Listen%20Live%20on%20SiriusXM&tid=AW-1066622487&en=page_view&dl=https%3A%2F%2Fwww.siriusxm.com%2Fsports%2Fcollege-football&scrsrc=www.googletagmanager.com&rnd=1918314168.1796583851&navt=n&npa=0&gtm=45be6c21v873651601za208zb869737875zd869737875xecxf1&gcd=13l3l3l3l1l1&dma=0&tag_exp=115938465~115938468~118012008~120213116~120385422~123322203~124324574~124324582~124689246~124706730~124706738&tft=1796583851021&tfd=2403&tids=AW-1066622487&fmt=8",
+    "url": "https://www.google.com/ccm/collect?rcb=19&frm=0&apvc=0&auid=1406658113.1796689247&dt=Today%27s%20College%20Football%20Games%3A%20Listen%20Live%20on%20SiriusXM&tid=AW-1066622487&en=page_view&dl=https%3A%2F%2Fwww.siriusxm.com%2Fsports%2Fcollege-football&scrsrc=www.googletagmanager.com&rnd=1184130409.1796689247&navt=n&npa=0&gtm=45be6c70h2v873651601za208zb869737875zd869737875xecxf1&gcd=13l3l3l3l1l1&dma=0&tag_exp=115938466~115938468~117776795~118131809~120213116~120385423~123322203~124324574~124324582&tft=1796689247586&tfd=2601&_gsid=CdYj8d-GiQnEx53BADlgSauHIDQN3U9wmg&tids=AW-1066622487&fmt=8",
     "status": 200,
     "content_type": null,
     "length": 0
   },
   {
-    "url": "https://www.google.com/ccm/collect?rcb=14&frm=0&apvc=0&auid=815173437.1796583851&dt=Today%27s%20College%20Football%20Games%3A%20Listen%20Live%20on%20SiriusXM&tid=AW-1066622487&en=page_view&dl=https%3A%2F%2Fwww.siriusxm.com%2Fsports%2Fcollege-football&scrsrc=www.googletagmanager.com&rnd=1918314168.1796583851&navt=n&npa=0&did=dYWJhMj&gdid=dYWJhMj&_tu=AAI&gtm=45be6c21v873651601za208zb869737875zd869737875xecxf1&gcd=13l3l3l3l1l1&dma=0&tag_exp=115938465~115938468~118012008~120213116~120385422~123322203~124324574~124324582~124689246~124706730~124706738&tft=1796583851022&tfd=2403&tids=AW-1066622487&fmt=8",
+    "url": "https://www.google.com/ccm/collect?rcb=19&frm=0&apvc=0&auid=1406658113.1796689247&dt=Today%27s%20College%20Football%20Games%3A%20Listen%20Live%20on%20SiriusXM&tid=AW-1066622487&en=page_view&dl=https%3A%2F%2Fwww.siriusxm.com%2Fsports%2Fcollege-football&scrsrc=www.googletagmanager.com&rnd=1184130409.1796689247&navt=n&npa=0&did=dYWJhMj&gdid=dYWJhMj&_tu=AAI&gtm=45be6c70h2v873651601za208zb869737875zd869737875xecxf1&gcd=13l3l3l3l1l1&dma=0&tag_exp=115938466~115938468~117776795~118131809~120213116~120385423~123322203~124324574~124324582&tft=1796689247587&tfd=2602&_gsid=CdYj8d-GiQnEx53BADlgSauHIDQN3U9wmg&tids=AW-1066622487&fmt=8",
     "status": 200,
     "content_type": null,
     "length": 0
   },
   {
-    "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-GCXHT89C8T&gtm=45be6c21v873651601za208zb869737875zd869737875xf1&_p=1796583849513&gcd=13l3l3l3l1l1&npa=0&dma=0&gdid=dYWJhMj&cid=869293336.1796583851&frm=0&ngs=1&pscdl=noapi&rcb=14&sr=1280x720&uaa=x86&uab=64&uafvl=HeadlessChrome%3B153.0.8010.12%7CNot_A%2520Brand%3B8.0.0.0%7CChromium%3B153.0.8010.12&uam=&uamb=0&uap=Windows&uapv=10.0&uaw=0&ul=en-us&_s=1&tag_exp=115938465~115938468~118012008~120213116~120385422~123322203~124324574~124324582~124689246~124706730~124706738&sid=1796583851&sct=1&seg=0&dl=https%3A%2F%2Fwww.siriusxm.com%2Fsports%2Fcollege-football&dt=Today%27s%20College%20Football%20Games%3A%20Listen%20Live%20on%20SiriusXM&_tu=AAI&en=page_view&_fv=1&_nsi=1&_ss=1&_ee=1&tfd=2397",
+    "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-GCXHT89C8T&gtm=45be6c70h2v873651601za208zb869737875zd869737875xf1&_p=1796689246082&gcd=13l3l3l3l1l1&npa=0&dma=0&gdid=dYWJhMj&cid=2106605531.1796689248&frm=0&ngs=1&pscdl=noapi&rcb=19&sr=1280x720&uaa=x86&uab=64&uafvl=HeadlessChrome%3B153.0.8010.12%7CNot_A%2520Brand%3B8.0.0.0%7CChromium%3B153.0.8010.12&uam=&uamb=0&uap=Windows&uapv=10.0&uaw=0&ul=en-us&_s=1&tag_exp=115938466~115938468~117776795~118131809~120213116~120385423~123322203~124324574~124324582&sid=1796689247&sct=1&seg=0&dl=https%3A%2F%2Fwww.siriusxm.com%2Fsports%2Fcollege-football&dt=Today%27s%20College%20Football%20Games%3A%20Listen%20Live%20on%20SiriusXM&_tu=AAI&en=page_view&_fv=1&_nsi=1&_ss=1&_ee=1&tfd=2596",
     "status": 204,
     "content_type": "text/plain",
     "length": 0
   },
   {
-    "url": "https://ingest.quantummetric.com/horizon/siriusxm?T=B&u=https%3A%2F%2Fwww.siriusxm.com%2Fsports%2Fcollege-football&t=1796583850408&v=1796583850735&H=aab1156b4d297ab206cc7ba2&s=73f7b5bd291a4dda83ff186774edb7c1&N=1&Q=2&S=765&b=1617&z=1",
+    "url": "https://googleads.g.doubleclick.net/pagead/viewthroughconversion/1066622487/?random=1796689247559&cv=11&fst=1796689247559&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6c70h2v873651601za208zb869737875zd869737875xecxf1&gcd=13l3l3l3l1l1&dma=0&tag_exp=115938466~115938468~117776795~118131809~120213116~120385423~123322203~124324574~124324582&u_w=1280&u_h=720&url=https%3A%2F%2Fwww.siriusxm.com%2Fsports%2Fcollege-football&rcb=19&frm=0&tiba=Today%27s%20College%20Football%20Games%3A%20Listen%20Live%20on%20SiriusXM&did=dYWJhMj&gdid=dYWJhMj&hn=www.googleadservices.com&rdp=0&npa=0&pscdl=noapi&auid=1406658113.1796689247&uaa=x86&uab=64&uafvl=HeadlessChrome%3B153.0.8010.12%7CNot_A%2520Brand%3B8.0.0.0%7CChromium%3B153.0.8010.12&uamb=0&uam=&uap=Windows&uapv=10.0&uaw=0&_tu=AAI&data=event%3Dgtag.config&ept=9&rfmt=3&fmt=4",
     "status": 200,
-    "content_type": "application/json",
-    "length": 0
+    "content_type": "text/javascript; charset=UTF-8",
+    "length": 6689
   },
   {
     "url": "https://assets.adobedtm.com/98980a4572ae/f15a11e17c97/ef079846def4/RC239abf77723141ae9c0f9e452ac13259-source.min.js",
@@ -984,33 +996,57 @@
     "length": 1824
   },
   {
-    "url": "https://www.google.com/rmkt/collect/10933071182/?random=1796583851153&cv=11&fst=1796583851153&fmt=8&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6c21v895058477za208zb869737875zd869737875xecxf1&gcd=13l3l3l3l1l1&dma=0&tag_exp=115938465~115938469~120213116~120385422~123322203~123785232~124324574~124324582~124689244~124706730~124706738&u_w=1280&u_h=720&url=https%3A%2F%2Fwww.siriusxm.com%2Fsports%2Fcollege-football&rcb=14&frm=0&tiba=Today%27s%20College%20Football%20Games%3A%20Listen%20Live%20on%20SiriusXM&did=dYWJhMj&gdid=dYWJhMj&hn=www.googleadservices.com&rdp=0&npa=0&pscdl=noapi&auid=815173437.1796583851&uaa=x86&uab=64&uafvl=HeadlessChrome%3B153.0.8010.12%7CNot_A%2520Brand%3B8.0.0.0%7CChromium%3B153.0.8010.12&uamb=0&uam=&uap=Windows&uapv=10.0&uaw=0&_tu=AAI&data=event%3Dgtag.config&ept=68&gcp=5",
+    "url": "https://browser-intake-datadoghq.com/api/v2/rum?ddsource=browser&ddtags=sdk_version%3A5.35.1%2Capi%3Axhr%2Cenv%3Aproddelv%2Cservice%3Asxm-cecm-web-www%2Cversion%3Arelease%2FMX_6800&dd-api-key=pub2efebd86de973d3161e20023ac07e68a&dd-evp-origin-version=5.35.1&dd-evp-origin=browser&dd-request-id=d0fec448-6c1c-453b-86ef-c7a75286d6dd&batch_time=1796689247648",
+    "status": 202,
+    "content_type": "application/json",
+    "length": 53
+  },
+  {
+    "url": "https://browser-intake-datadoghq.com/api/v2/rum?ddsource=browser&ddtags=sdk_version%3A5.35.1%2Capi%3Axhr%2Cenv%3Aproddelv%2Cservice%3Asxm-cecm-web-www%2Cversion%3Arelease%2FMX_6800&dd-api-key=pub2efebd86de973d3161e20023ac07e68a&dd-evp-origin-version=5.35.1&dd-evp-origin=browser&dd-request-id=c3c4d715-fa9a-456c-b70c-ba41c5c66ed5&batch_time=1796689247655",
+    "status": 202,
+    "content_type": "application/json",
+    "length": 53
+  },
+  {
+    "url": "https://browser-intake-datadoghq.com/api/v2/rum?ddsource=browser&ddtags=sdk_version%3A5.35.1%2Capi%3Axhr%2Cenv%3Aproddelv%2Cservice%3Asxm-cecm-web-www%2Cversion%3Arelease%2FMX_6800&dd-api-key=pub2efebd86de973d3161e20023ac07e68a&dd-evp-origin-version=5.35.1&dd-evp-origin=browser&dd-request-id=529ba080-c71f-488b-bf7f-5f6175eabf97&batch_time=1796689247653",
+    "status": 202,
+    "content_type": "application/json",
+    "length": 53
+  },
+  {
+    "url": "https://browser-intake-datadoghq.com/api/v2/rum?ddsource=browser&ddtags=sdk_version%3A5.35.1%2Capi%3Axhr%2Cenv%3Aproddelv%2Cservice%3Asxm-cecm-web-www%2Cversion%3Arelease%2FMX_6800&dd-api-key=pub2efebd86de973d3161e20023ac07e68a&dd-evp-origin-version=5.35.1&dd-evp-origin=browser&dd-request-id=2ed28b1c-a624-4f66-80d7-5c91137e137a&batch_time=1796689247646",
+    "status": 202,
+    "content_type": "application/json",
+    "length": 53
+  },
+  {
+    "url": "https://browser-intake-datadoghq.com/api/v2/rum?ddsource=browser&ddtags=sdk_version%3A5.35.1%2Capi%3Axhr%2Cenv%3Aproddelv%2Cservice%3Asxm-cecm-web-www%2Cversion%3Arelease%2FMX_6800&dd-api-key=pub2efebd86de973d3161e20023ac07e68a&dd-evp-origin-version=5.35.1&dd-evp-origin=browser&dd-request-id=2fe871ae-323f-422b-b15e-17cf2a742e88&batch_time=1796689247651",
+    "status": 202,
+    "content_type": "application/json",
+    "length": 53
+  },
+  {
+    "url": "https://www.google.com/rmkt/collect/10933071182/?random=1796689247757&cv=11&fst=1796689247757&fmt=8&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6c70h2v895058477za208zb869737875zd869737875xecxf1&gcd=13l3l3l3l1l1&dma=0&tag_exp=115938466~115938469~117776795~118131809~120213116~120385422~123322203~124324574~124324582&u_w=1280&u_h=720&url=https%3A%2F%2Fwww.siriusxm.com%2Fsports%2Fcollege-football&rcb=12&frm=0&tiba=Today%27s%20College%20Football%20Games%3A%20Listen%20Live%20on%20SiriusXM&did=dYWJhMj&gdid=dYWJhMj&hn=www.googleadservices.com&rdp=0&npa=0&pscdl=noapi&auid=1406658113.1796689247&uaa=x86&uab=64&uafvl=HeadlessChrome%3B153.0.8010.12%7CNot_A%2520Brand%3B8.0.0.0%7CChromium%3B153.0.8010.12&uamb=0&uam=&uap=Windows&uapv=10.0&uaw=0&_tu=AAI&data=event%3Dgtag.config&ept=68&gcp=5",
     "status": 200,
     "content_type": null,
     "length": 0
   },
   {
-    "url": "https://googleads.g.doubleclick.net/pagead/viewthroughconversion/10933071182/?random=1796583851153&cv=11&fst=1796583851153&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6c21v895058477za208zb869737875zd869737875xecxf1&gcd=13l3l3l3l1l1&dma=0&tag_exp=115938465~115938469~120213116~120385422~123322203~123785232~124324574~124324582~124689244~124706730~124706738&u_w=1280&u_h=720&url=https%3A%2F%2Fwww.siriusxm.com%2Fsports%2Fcollege-football&rcb=14&frm=0&tiba=Today%27s%20College%20Football%20Games%3A%20Listen%20Live%20on%20SiriusXM&did=dYWJhMj&gdid=dYWJhMj&hn=www.googleadservices.com&rdp=0&npa=0&pscdl=noapi&auid=815173437.1796583851&uaa=x86&uab=64&uafvl=HeadlessChrome%3B153.0.8010.12%7CNot_A%2520Brand%3B8.0.0.0%7CChromium%3B153.0.8010.12&uamb=0&uam=&uap=Windows&uapv=10.0&uaw=0&_tu=AAI&data=event%3Dgtag.config&ept=9&rfmt=3&fmt=4",
+    "url": "https://googleads.g.doubleclick.net/pagead/viewthroughconversion/10933071182/?random=1796689247757&cv=11&fst=1796689247757&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6c70h2v895058477za208zb869737875zd869737875xecxf1&gcd=13l3l3l3l1l1&dma=0&tag_exp=115938466~115938469~117776795~118131809~120213116~120385422~123322203~124324574~124324582&u_w=1280&u_h=720&url=https%3A%2F%2Fwww.siriusxm.com%2Fsports%2Fcollege-football&rcb=12&frm=0&tiba=Today%27s%20College%20Football%20Games%3A%20Listen%20Live%20on%20SiriusXM&did=dYWJhMj&gdid=dYWJhMj&hn=www.googleadservices.com&rdp=0&npa=0&pscdl=noapi&auid=1406658113.1796689247&uaa=x86&uab=64&uafvl=HeadlessChrome%3B153.0.8010.12%7CNot_A%2520Brand%3B8.0.0.0%7CChromium%3B153.0.8010.12&uamb=0&uam=&uap=Windows&uapv=10.0&uaw=0&_tu=AAI&data=event%3Dgtag.config&ept=9&rfmt=3&fmt=4",
     "status": 200,
     "content_type": "text/javascript; charset=UTF-8",
-    "length": 6723
+    "length": 6708
   },
   {
-    "url": "https://www.google.com/rmkt/collect/808791726/?random=1796583851182&cv=11&fst=1796583851182&fmt=8&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6c21v895058477za208zb869737875zd869737875xecxf1&gcd=13l3l3l3l1l1&dma=0&tag_exp=115938465~115938469~120213116~120385422~123322203~123785232~124324574~124324582~124689244~124706730~124706738&u_w=1280&u_h=720&url=https%3A%2F%2Fwww.siriusxm.com%2Fsports%2Fcollege-football&rcb=14&frm=0&tiba=Today%27s%20College%20Football%20Games%3A%20Listen%20Live%20on%20SiriusXM&did=dYWJhMj&gdid=dYWJhMj&hn=www.googleadservices.com&rdp=0&npa=0&pscdl=noapi&auid=815173437.1796583851&uaa=x86&uab=64&uafvl=HeadlessChrome%3B153.0.8010.12%7CNot_A%2520Brand%3B8.0.0.0%7CChromium%3B153.0.8010.12&uamb=0&uam=&uap=Windows&uapv=10.0&uaw=0&_tu=AAI&data=event%3Dgtag.config&ept=68&gcp=5",
+    "url": "https://www.google.com/rmkt/collect/808791726/?random=1796689247785&cv=11&fst=1796689247785&fmt=8&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6c70h2v895058477za208zb869737875zd869737875xecxf1&gcd=13l3l3l3l1l1&dma=0&tag_exp=115938466~115938469~117776795~118131809~120213116~120385422~123322203~124324574~124324582&u_w=1280&u_h=720&url=https%3A%2F%2Fwww.siriusxm.com%2Fsports%2Fcollege-football&rcb=12&frm=0&tiba=Today%27s%20College%20Football%20Games%3A%20Listen%20Live%20on%20SiriusXM&did=dYWJhMj&gdid=dYWJhMj&hn=www.googleadservices.com&rdp=0&npa=0&pscdl=noapi&auid=1406658113.1796689247&uaa=x86&uab=64&uafvl=HeadlessChrome%3B153.0.8010.12%7CNot_A%2520Brand%3B8.0.0.0%7CChromium%3B153.0.8010.12&uamb=0&uam=&uap=Windows&uapv=10.0&uaw=0&_tu=AAI&data=event%3Dgtag.config&ept=68&gcp=5",
     "status": 200,
     "content_type": null,
     "length": 0
   },
   {
-    "url": "https://www.google.com/ccm/collect?rcb=14&frm=0&apvc=0&auid=815173437.1796583851&dt=Today%27s%20College%20Football%20Games%3A%20Listen%20Live%20on%20SiriusXM&tid=AW-10933071182&en=page_view&dl=https%3A%2F%2Fwww.siriusxm.com%2Fsports%2Fcollege-football&scrsrc=www.googletagmanager.com&rnd=1918314168.1796583851&navt=n&npa=0&did=dYWJhMj&gdid=dYWJhMj&_tu=AAI&gtm=45be6c21v895058477za208zb869737875zd869737875xecxf1&gcd=13l3l3l3l1l1&dma=0&tag_exp=115938465~115938469~120213116~120385422~123322203~123785232~124324574~124324582~124689244~124706730~124706738&tft=1796583851202&tfd=2584&tids=AW-10933071182~AW-808791726&fmt=8",
+    "url": "https://www.google.com/ccm/collect?rcb=12&frm=0&apvc=0&auid=1406658113.1796689247&dt=Today%27s%20College%20Football%20Games%3A%20Listen%20Live%20on%20SiriusXM&tid=AW-10933071182&en=page_view&dl=https%3A%2F%2Fwww.siriusxm.com%2Fsports%2Fcollege-football&scrsrc=www.googletagmanager.com&rnd=1184130409.1796689247&navt=n&npa=0&did=dYWJhMj&gdid=dYWJhMj&_tu=AAI&gtm=45be6c70h2v895058477za208zb869737875zd869737875xecxf1&gcd=13l3l3l3l1l1&dma=0&tag_exp=115938466~115938469~117776795~118131809~120213116~120385422~123322203~124324574~124324582&tft=1796689247810&tfd=2824&_gsid=CdYj8d-GiQnEx53BADlgSauHIDQN3U9wmg&tids=AW-10933071182~AW-808791726&fmt=8",
     "status": 200,
     "content_type": null,
-    "length": 0
-  },
-  {
-    "url": "https://www.google.com/pagead/1p-user-list/1066622487/?random=1796583850988&cv=11&fst=1796583600000&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6c21v873651601za208zb869737875zd869737875xecxf1&gcd=13l3l3l3l1l1&dma=0&tag_exp=115938465~115938468~118012008~120213116~120385422~123322203~124324574~124324582~124689246~124706730~124706738&u_w=1280&u_h=720&url=https%3A%2F%2Fwww.siriusxm.com%2Fsports%2Fcollege-football&rcb=14&frm=0&tiba=Today%27s%20College%20Football%20Games%3A%20Listen%20Live%20on%20SiriusXM&did=dYWJhMj&gdid=dYWJhMj&hn=www.googleadservices.com&rdp=0&npa=0&pscdl=noapi&auid=815173437.1796583851&uaa=x86&uab=64&uafvl=HeadlessChrome%3B153.0.8010.12%7CNot_A%2520Brand%3B8.0.0.0%7CChromium%3B153.0.8010.12&uamb=0&uam=&uap=Windows&uapv=10.0&uaw=0&_tu=AAI&data=event%3Dgtag.config&ept=9&rfmt=3&fmt=3&is_vtc=1&cid=CAQS4QEAogo4dWUL98QYdvvWJrvmtpLvisoUMIobdajoKoJUCnxtdmwwlW1DTuTs3yVdYkgN0MD3jOYn0YySbWmIQ3XNmOzjBHopBBAq387d_8Q7LqZfngqIWcUDGi_INIOfzsTWKf3B3Fc7UGmJqq5GTAPDWPB0EouggyneKklDyIGUj7jOgeFHtaN_TrW__CjuzOHHRJ6vuTwXvFlhFgSG_0hEJO8A4mztrkA4xp8EOp-Eel52VWzE_byTLoogPeGDbzGQ5qeRoEonG_fBTlzc23QkN9jhong0-T1L9t81wqtGs3c&random=1650160453&rmt_tld=0&ipr=y",
-    "status": 200,
-    "content_type": "image/gif",
     "length": 0
   },
   {
@@ -1020,13 +1056,7 @@
     "length": 578
   },
   {
-    "url": "https://googleads.g.doubleclick.net/pagead/viewthroughconversion/808791726/?random=1796583851182&cv=11&fst=1796583851182&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6c21v895058477za208zb869737875zd869737875xecxf1&gcd=13l3l3l3l1l1&dma=0&tag_exp=115938465~115938469~120213116~120385422~123322203~123785232~124324574~124324582~124689244~124706730~124706738&u_w=1280&u_h=720&url=https%3A%2F%2Fwww.siriusxm.com%2Fsports%2Fcollege-football&rcb=14&frm=0&tiba=Today%27s%20College%20Football%20Games%3A%20Listen%20Live%20on%20SiriusXM&did=dYWJhMj&gdid=dYWJhMj&hn=www.googleadservices.com&rdp=0&npa=0&pscdl=noapi&auid=815173437.1796583851&uaa=x86&uab=64&uafvl=HeadlessChrome%3B153.0.8010.12%7CNot_A%2520Brand%3B8.0.0.0%7CChromium%3B153.0.8010.12&uamb=0&uam=&uap=Windows&uapv=10.0&uaw=0&_tu=AAI&data=event%3Dgtag.config&ept=9&rfmt=3&fmt=4",
-    "status": 200,
-    "content_type": "text/javascript; charset=UTF-8",
-    "length": 6721
-  },
-  {
-    "url": "https://www.google.com/pagead/1p-user-list/10933071182/?random=1796583851153&cv=11&fst=1796583600000&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6c21v895058477za208zb869737875zd869737875xecxf1&gcd=13l3l3l3l1l1&dma=0&tag_exp=115938465~115938469~120213116~120385422~123322203~123785232~124324574~124324582~124689244~124706730~124706738&u_w=1280&u_h=720&url=https%3A%2F%2Fwww.siriusxm.com%2Fsports%2Fcollege-football&rcb=14&frm=0&tiba=Today%27s%20College%20Football%20Games%3A%20Listen%20Live%20on%20SiriusXM&did=dYWJhMj&gdid=dYWJhMj&hn=www.googleadservices.com&rdp=0&npa=0&pscdl=noapi&auid=815173437.1796583851&uaa=x86&uab=64&uafvl=HeadlessChrome%3B153.0.8010.12%7CNot_A%2520Brand%3B8.0.0.0%7CChromium%3B153.0.8010.12&uamb=0&uam=&uap=Windows&uapv=10.0&uaw=0&_tu=AAI&data=event%3Dgtag.config&ept=9&rfmt=3&fmt=3&is_vtc=1&cid=CAQS4QEAogo4dfiWoYBrEPgmRNb-RtEOB6zi4oUYM7-v9f7EN0-anZnuX_xNuIoopLH8lpdaM8ovJ3f8R4pgCEQnB6TV1neKl0eTjx-q0_T-qvgVhDUAC-frIz2BlhYxz6URYm53uKRiYXoJXPXwqRnnFJE4S50B-HP-tNztGeILCXHaZl34ThDbTOR4cX8XaqZ-foELD6KUSf3dJBB6SqczDQIHqzQQtPPXGqOTZYIVkf2-d68_G82sZhYuqhIg6pXF2tvLtw9dujwuURYtut6bN0hnZiKTotfTdHnq1M-ZyLrGwwc&random=572721917&rmt_tld=0&ipr=y",
+    "url": "https://www.google.com/pagead/1p-user-list/1066622487/?random=1796689247559&cv=11&fst=1796688000000&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6c70h2v873651601za208zb869737875zd869737875xecxf1&gcd=13l3l3l3l1l1&dma=0&tag_exp=115938466~115938468~117776795~118131809~120213116~120385423~123322203~124324574~124324582&u_w=1280&u_h=720&url=https%3A%2F%2Fwww.siriusxm.com%2Fsports%2Fcollege-football&rcb=19&frm=0&tiba=Today%27s%20College%20Football%20Games%3A%20Listen%20Live%20on%20SiriusXM&did=dYWJhMj&gdid=dYWJhMj&hn=www.googleadservices.com&rdp=0&npa=0&pscdl=noapi&auid=1406658113.1796689247&uaa=x86&uab=64&uafvl=HeadlessChrome%3B153.0.8010.12%7CNot_A%2520Brand%3B8.0.0.0%7CChromium%3B153.0.8010.12&uamb=0&uam=&uap=Windows&uapv=10.0&uaw=0&_tu=AAI&data=event%3Dgtag.config&ept=9&rfmt=3&fmt=3&is_vtc=1&cid=CAQS1AEAogo4dQawwRRy-ST-EmC17Zo8YZ2qg7Uj6KimCarocE5gCFgNVyvDCFXEpfWFTX8CVI2eoNdPZHN2b0pUGB0PC8WSV1oA8momRi4AasvQ4KWb8UtfiZFGR8luIlzrD7XhjuKOvwAwFebf4R8fXxBQEpgnAiNMUovD2IIriG0aQ5SdTO3nDVEKT1M-F_16o40ca7_KOcmoIR15USLLda5BY21RK5RjyXaDsiQ9_-xkCo2QgjgqBrfaJUZ67dqAQuT4Fl3unakeWjjYjG9hEKPHDyzqRQ&random=2860747421&rmt_tld=0&ipr=y",
     "status": 200,
     "content_type": "image/gif",
     "length": 0
@@ -1038,22 +1068,16 @@
     "length": 36
   },
   {
-    "url": "https://browser-intake-datadoghq.com/api/v2/rum?ddsource=browser&ddtags=sdk_version%3A5.35.1%2Capi%3Afetch%2Cenv%3Aproddelv%2Cservice%3Asxm-cecm-web-www%2Cversion%3Arelease%2FMX_6800&dd-api-key=pub2efebd86de973d3161e20023ac07e68a&dd-evp-origin-version=5.35.1&dd-evp-origin=browser&dd-request-id=e2aeb8dd-f6aa-4cba-af12-4619bb5f8105&batch_time=1796583851228",
-    "status": 202,
-    "content_type": "application/json",
-    "length": 53
+    "url": "https://googleads.g.doubleclick.net/pagead/viewthroughconversion/808791726/?random=1796689247785&cv=11&fst=1796689247785&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6c70h2v895058477za208zb869737875zd869737875xecxf1&gcd=13l3l3l3l1l1&dma=0&tag_exp=115938466~115938469~117776795~118131809~120213116~120385422~123322203~124324574~124324582&u_w=1280&u_h=720&url=https%3A%2F%2Fwww.siriusxm.com%2Fsports%2Fcollege-football&rcb=12&frm=0&tiba=Today%27s%20College%20Football%20Games%3A%20Listen%20Live%20on%20SiriusXM&did=dYWJhMj&gdid=dYWJhMj&hn=www.googleadservices.com&rdp=0&npa=0&pscdl=noapi&auid=1406658113.1796689247&uaa=x86&uab=64&uafvl=HeadlessChrome%3B153.0.8010.12%7CNot_A%2520Brand%3B8.0.0.0%7CChromium%3B153.0.8010.12&uamb=0&uam=&uap=Windows&uapv=10.0&uaw=0&_tu=AAI&data=event%3Dgtag.config&ept=9&rfmt=3&fmt=4",
+    "status": 200,
+    "content_type": "text/javascript; charset=UTF-8",
+    "length": 6705
   },
   {
-    "url": "https://browser-intake-datadoghq.com/api/v2/rum?ddsource=browser&ddtags=sdk_version%3A5.35.1%2Capi%3Afetch%2Cenv%3Aproddelv%2Cservice%3Asxm-cecm-web-www%2Cversion%3Arelease%2FMX_6800&dd-api-key=pub2efebd86de973d3161e20023ac07e68a&dd-evp-origin-version=5.35.1&dd-evp-origin=browser&dd-request-id=b12f6f35-57db-4d6c-aa88-d6d6afbdfa7d&batch_time=1796583851226",
-    "status": 202,
-    "content_type": "application/json",
-    "length": 53
-  },
-  {
-    "url": "https://browser-intake-datadoghq.com/api/v2/rum?ddsource=browser&ddtags=sdk_version%3A5.35.1%2Capi%3Afetch%2Cenv%3Aproddelv%2Cservice%3Asxm-cecm-web-www%2Cversion%3Arelease%2FMX_6800&dd-api-key=pub2efebd86de973d3161e20023ac07e68a&dd-evp-origin-version=5.35.1&dd-evp-origin=browser&dd-request-id=a51ef2b3-d6b4-45da-afb1-2a4ff453344b&batch_time=1796583851232",
-    "status": 202,
-    "content_type": "application/json",
-    "length": 53
+    "url": "https://www.google.com/pagead/1p-user-list/10933071182/?random=1796689247757&cv=11&fst=1796688000000&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6c70h2v895058477za208zb869737875zd869737875xecxf1&gcd=13l3l3l3l1l1&dma=0&tag_exp=115938466~115938469~117776795~118131809~120213116~120385422~123322203~124324574~124324582&u_w=1280&u_h=720&url=https%3A%2F%2Fwww.siriusxm.com%2Fsports%2Fcollege-football&rcb=12&frm=0&tiba=Today%27s%20College%20Football%20Games%3A%20Listen%20Live%20on%20SiriusXM&did=dYWJhMj&gdid=dYWJhMj&hn=www.googleadservices.com&rdp=0&npa=0&pscdl=noapi&auid=1406658113.1796689247&uaa=x86&uab=64&uafvl=HeadlessChrome%3B153.0.8010.12%7CNot_A%2520Brand%3B8.0.0.0%7CChromium%3B153.0.8010.12&uamb=0&uam=&uap=Windows&uapv=10.0&uaw=0&_tu=AAI&data=event%3Dgtag.config&ept=9&rfmt=3&fmt=3&is_vtc=1&cid=CAQS4gEAogo4daqrUPq2BLVE3C6LEwSoSOFp4ZHnbrWcUXkbQ0BSQmiQ-MpGETz_eOWNJH5MXm17LdwmbJEYnnNp-66qxvRky5jy5iNKvX1u4vNt3HKjUxFhwt0Tf9klfUXaE_MNrdZ_L4FNgnb5vJf1VPcc00a2xzTah06e1HE4zarR4kV1Io7oEGgLwTQfR_ptlceLw8ZCEWaEFRKwgD-o6ypLAKdQlTmKfWGOt6LOLq9wCRCbI2kvt8AsCXcS3HXas8QFiw0hBNxQvI_paVhH4fDXIBQ97cq7ZygyZi3kjGMiQ3ff&random=1721887531&rmt_tld=0&ipr=y",
+    "status": 200,
+    "content_type": "image/gif",
+    "length": 0
   },
   {
     "url": "https://assets.adobedtm.com/98980a4572ae/f15a11e17c97/ef079846def4/RCfc8463f1d16f4ecfa0124913845311c4-source.min.js",
@@ -1062,13 +1086,13 @@
     "length": 2270
   },
   {
-    "url": "https://www.google.com/pagead/1p-user-list/808791726/?random=1796583851182&cv=11&fst=1796583600000&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6c21v895058477za208zb869737875zd869737875xecxf1&gcd=13l3l3l3l1l1&dma=0&tag_exp=115938465~115938469~120213116~120385422~123322203~123785232~124324574~124324582~124689244~124706730~124706738&u_w=1280&u_h=720&url=https%3A%2F%2Fwww.siriusxm.com%2Fsports%2Fcollege-football&rcb=14&frm=0&tiba=Today%27s%20College%20Football%20Games%3A%20Listen%20Live%20on%20SiriusXM&did=dYWJhMj&gdid=dYWJhMj&hn=www.googleadservices.com&rdp=0&npa=0&pscdl=noapi&auid=815173437.1796583851&uaa=x86&uab=64&uafvl=HeadlessChrome%3B153.0.8010.12%7CNot_A%2520Brand%3B8.0.0.0%7CChromium%3B153.0.8010.12&uamb=0&uam=&uap=Windows&uapv=10.0&uaw=0&_tu=AAI&data=event%3Dgtag.config&ept=9&rfmt=3&fmt=3&is_vtc=1&cid=CAQS4QEAogo4dSh4doEb6qrGQr1fomSCIvcnaL30rfLY3coe-8jmdso1ffeQRx9nXQYDFSebfPTS7VUa_I_9CsX2hzyYXMoi6O-zd69Efs7lNrZ2fKxVPFoSQyiYrzHPhXbAgAofN1mUpSdnZlO6b4_ZlvXgqsA4QmvJePQowzP_uNn0bWA_IcRTe2w760ORB2wUloLAjGuQr2hfmP9rxFrVGYkfDyhG5RCZ6A3LUBxEA2u_kUFoWQUbeI35EH_mKAN_Vbr036wLL5iA0Cpte2jrhSpzbCX210rAj_5T3n-c5GjcNnI&random=227533216&rmt_tld=0&ipr=y",
+    "url": "https://www.google.com/pagead/1p-user-list/808791726/?random=1796689247785&cv=11&fst=1796688000000&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6c70h2v895058477za208zb869737875zd869737875xecxf1&gcd=13l3l3l3l1l1&dma=0&tag_exp=115938466~115938469~117776795~118131809~120213116~120385422~123322203~124324574~124324582&u_w=1280&u_h=720&url=https%3A%2F%2Fwww.siriusxm.com%2Fsports%2Fcollege-football&rcb=12&frm=0&tiba=Today%27s%20College%20Football%20Games%3A%20Listen%20Live%20on%20SiriusXM&did=dYWJhMj&gdid=dYWJhMj&hn=www.googleadservices.com&rdp=0&npa=0&pscdl=noapi&auid=1406658113.1796689247&uaa=x86&uab=64&uafvl=HeadlessChrome%3B153.0.8010.12%7CNot_A%2520Brand%3B8.0.0.0%7CChromium%3B153.0.8010.12&uamb=0&uam=&uap=Windows&uapv=10.0&uaw=0&_tu=AAI&data=event%3Dgtag.config&ept=9&rfmt=3&fmt=3&is_vtc=1&cid=CAQS4gEAogo4daZL8Jazya2l4MkvISVq90O-8sbQKZPA9RIIIstOXzvilGgx0A1CXvnz0cHO8DB6EVRogpDpTfoWX_qHahC3rArB-vpMpFaN7ldrbpivXNSJJ4rcb4bkqJReYshyTKI3evwLXYPpWV5OKkp9UyeS5KFVjHk9zpQM9pbGX5HLzt64yH6H24x3a3ziT0y3iKLMfY9nH7z93luLhfAmQ8pj1Twxn2JsbyR9tEx0SIwTmBBeCvlA9jgon1nHHfYQW1ecmpKgAQ7Tt6LMXX6BFL78zyD_IqFKCZIsbmA4JIGC&random=790064878&rmt_tld=0&ipr=y",
     "status": 200,
     "content_type": "image/gif",
     "length": 0
   },
   {
-    "url": "https://browser-intake-datadoghq.com/api/v2/rum?ddsource=browser&ddtags=sdk_version%3A5.35.1%2Capi%3Afetch%2Cenv%3Aproddelv%2Cservice%3Asxm-cecm-web-www%2Cversion%3Arelease%2FMX_6800&dd-api-key=pub2efebd86de973d3161e20023ac07e68a&dd-evp-origin-version=5.35.1&dd-evp-origin=browser&dd-request-id=a926719a-4db6-496c-a492-d40d22c84231&batch_time=1796583851230",
+    "url": "https://browser-intake-datadoghq.com/api/v2/rum?ddsource=browser&ddtags=sdk_version%3A5.35.1%2Capi%3Afetch%2Cenv%3Aproddelv%2Cservice%3Asxm-cecm-web-www%2Cversion%3Arelease%2FMX_6800&dd-api-key=pub2efebd86de973d3161e20023ac07e68a&dd-evp-origin-version=5.35.1&dd-evp-origin=browser&dd-request-id=9d065ee4-fc8f-4924-a2d8-d24b9bb49a2f&batch_time=1796689247836",
     "status": 202,
     "content_type": "application/json",
     "length": 53
@@ -1080,43 +1104,13 @@
     "length": 615
   },
   {
-    "url": "https://browser-intake-datadoghq.com/api/v2/rum?ddsource=browser&ddtags=sdk_version%3A5.35.1%2Capi%3Afetch%2Cenv%3Aproddelv%2Cservice%3Asxm-cecm-web-www%2Cversion%3Arelease%2FMX_6800&dd-api-key=pub2efebd86de973d3161e20023ac07e68a&dd-evp-origin-version=5.35.1&dd-evp-origin=browser&dd-request-id=e3fe7d7f-6996-4923-b6b3-d63615d7ec0e&batch_time=1796583851288",
-    "status": 202,
-    "content_type": "application/json",
-    "length": 53
-  },
-  {
-    "url": "https://browser-intake-datadoghq.com/api/v2/rum?ddsource=browser&ddtags=sdk_version%3A5.35.1%2Capi%3Axhr%2Cenv%3Aproddelv%2Cservice%3Asxm-cecm-web-www%2Cversion%3Arelease%2FMX_6800&dd-api-key=pub2efebd86de973d3161e20023ac07e68a&dd-evp-origin-version=5.35.1&dd-evp-origin=browser&dd-request-id=544c7c54-0810-42c9-82f4-d7ed584ab24f&batch_time=1796583851250",
-    "status": 202,
-    "content_type": "application/json",
-    "length": 53
-  },
-  {
-    "url": "https://browser-intake-datadoghq.com/api/v2/rum?ddsource=browser&ddtags=sdk_version%3A5.35.1%2Capi%3Afetch%2Cenv%3Aproddelv%2Cservice%3Asxm-cecm-web-www%2Cversion%3Arelease%2FMX_6800&dd-api-key=pub2efebd86de973d3161e20023ac07e68a&dd-evp-origin-version=5.35.1&dd-evp-origin=browser&dd-request-id=cf03324a-2521-4c14-b812-eff54b213ac8&batch_time=1796583851282",
-    "status": 202,
-    "content_type": "application/json",
-    "length": 53
-  },
-  {
-    "url": "https://9170879.fls.doubleclick.net/activityi;src=9170879;type=sitew0;cat=ix-dc0;u4=%PromoCode%;u9=%Page%20Name%20(processed)%;u13=%URL%20(non-PII)%;u14=%utm_source%;u15=%utm_medium%;u16=%utm_campaign%;u17=%utm_term%;u18=%UTM%20Segment%;ord=1;num=%axel%?",
-    "status": 302,
-    "content_type": "text/html; charset=UTF-8",
-    "length": 0
-  },
-  {
     "url": "https://assets.adobedtm.com/98980a4572ae/f15a11e17c97/ef079846def4/RCfb6f18cc2c7b44f78a8dbee7b16cf3c9-source.min.js",
     "status": 200,
     "content_type": "application/x-javascript",
     "length": 903
   },
   {
-    "url": "https://browser-intake-datadoghq.com/api/v2/rum?ddsource=browser&ddtags=sdk_version%3A5.35.1%2Capi%3Axhr%2Cenv%3Aproddelv%2Cservice%3Asxm-cecm-web-www%2Cversion%3Arelease%2FMX_6800&dd-api-key=pub2efebd86de973d3161e20023ac07e68a&dd-evp-origin-version=5.35.1&dd-evp-origin=browser&dd-request-id=2ae963f6-cb4f-4ab7-823a-a9067ad17a5e&batch_time=1796583851278",
-    "status": 202,
-    "content_type": "application/json",
-    "length": 53
-  },
-  {
-    "url": "https://browser-intake-datadoghq.com/api/v2/rum?ddsource=browser&ddtags=sdk_version%3A5.35.1%2Capi%3Afetch%2Cenv%3Aproddelv%2Cservice%3Asxm-cecm-web-www%2Cversion%3Arelease%2FMX_6800&dd-api-key=pub2efebd86de973d3161e20023ac07e68a&dd-evp-origin-version=5.35.1&dd-evp-origin=browser&dd-request-id=f5fc5fc9-29e8-4ac3-abf8-e68624901905&batch_time=1796583851315",
+    "url": "https://browser-intake-datadoghq.com/api/v2/rum?ddsource=browser&ddtags=sdk_version%3A5.35.1%2Capi%3Afetch%2Cenv%3Aproddelv%2Cservice%3Asxm-cecm-web-www%2Cversion%3Arelease%2FMX_6800&dd-api-key=pub2efebd86de973d3161e20023ac07e68a&dd-evp-origin-version=5.35.1&dd-evp-origin=browser&dd-request-id=ac4c0d07-128c-4657-b9e6-90b85c46a797&batch_time=1796689247839",
     "status": 202,
     "content_type": "application/json",
     "length": 53
@@ -1128,34 +1122,22 @@
     "length": 326
   },
   {
-    "url": "https://www.googleadservices.com/pagead/conversion.js",
-    "status": 200,
-    "content_type": "text/javascript; charset=UTF-8",
-    "length": 67492
-  },
-  {
-    "url": "https://browser-intake-datadoghq.com/api/v2/rum?ddsource=browser&ddtags=sdk_version%3A5.35.1%2Capi%3Afetch%2Cenv%3Aproddelv%2Cservice%3Asxm-cecm-web-www%2Cversion%3Arelease%2FMX_6800&dd-api-key=pub2efebd86de973d3161e20023ac07e68a&dd-evp-origin-version=5.35.1&dd-evp-origin=browser&dd-request-id=73b01ec7-39e3-4a4c-ad4a-709f4a90d728&batch_time=1796583851330",
-    "status": 202,
-    "content_type": "application/json",
-    "length": 53
-  },
-  {
     "url": "https://assets.adobedtm.com/98980a4572ae/f15a11e17c97/ef079846def4/RCf346fe7a6faf4885b9ab82f82a4434a9-source.min.js",
     "status": 200,
     "content_type": "application/x-javascript",
     "length": 1059
   },
   {
-    "url": "https://browser-intake-datadoghq.com/api/v2/rum?ddsource=browser&ddtags=sdk_version%3A5.35.1%2Capi%3Afetch%2Cenv%3Aproddelv%2Cservice%3Asxm-cecm-web-www%2Cversion%3Arelease%2FMX_6800&dd-api-key=pub2efebd86de973d3161e20023ac07e68a&dd-evp-origin-version=5.35.1&dd-evp-origin=browser&dd-request-id=2533cc84-af7a-4434-a6fe-923ed8341664&batch_time=1796583851338",
-    "status": 202,
-    "content_type": "application/json",
-    "length": 53
+    "url": "https://9170879.fls.doubleclick.net/activityi;src=9170879;type=sitew0;cat=ix-dc0;u4=%PromoCode%;u9=%Page%20Name%20(processed)%;u13=%URL%20(non-PII)%;u14=%utm_source%;u15=%utm_medium%;u16=%utm_campaign%;u17=%utm_term%;u18=%UTM%20Segment%;ord=1;num=%axel%?",
+    "status": 302,
+    "content_type": "text/html; charset=UTF-8",
+    "length": 0
   },
   {
-    "url": "https://googleads.g.doubleclick.net/pagead/viewthroughconversion/1066622487/?random=1796583851392&cv=9&fst=1796583851392&num=1&guid=ON&resp=GooglemKTybQhCsO&eid=375603261%2C466465925%2C512247838%2C658953496&u_h=720&u_w=1280&ig=1&frm=0&url=https%3A%2F%2Fwww.siriusxm.com%2Fsports%2Fcollege-football&tiba=Today%27s%20College%20Football%20Games%3A%20Listen%20Live%20on%20SiriusXM&hn=www.googleadservices.com&uaa=x86&uab=64&uam=&uap=Windows&uapv=10.0&uaw=0&uafvl=HeadlessChrome%3B153.0.8010.12%7CNot_A%2520Brand%3B8.0.0.0%7CChromium%3B153.0.8010.12&rfmt=3&fmt=4",
+    "url": "https://www.googleadservices.com/pagead/conversion.js",
     "status": 200,
     "content_type": "text/javascript; charset=UTF-8",
-    "length": 6391
+    "length": 67492
   },
   {
     "url": "https://assets.adobedtm.com/98980a4572ae/f15a11e17c97/ef079846def4/RC85209933a4564d06ada419fe7fed9127-source.min.js",
@@ -1164,16 +1146,16 @@
     "length": 1653
   },
   {
-    "url": "https://www.google.com/pagead/1p-user-list/1066622487/?random=1796583851392&cv=9&fst=1796583600000&num=1&guid=ON&resp=GooglemKTybQhCsO&eid=375603261%2C466465925%2C512247838%2C658953496&u_h=720&u_w=1280&ig=1&frm=0&url=https%3A%2F%2Fwww.siriusxm.com%2Fsports%2Fcollege-football&tiba=Today%27s%20College%20Football%20Games%3A%20Listen%20Live%20on%20SiriusXM&hn=www.googleadservices.com&uaa=x86&uab=64&uam=&uap=Windows&uapv=10.0&uaw=0&uafvl=HeadlessChrome%3B153.0.8010.12%7CNot_A%2520Brand%3B8.0.0.0%7CChromium%3B153.0.8010.12&rfmt=3&fmt=3&is_vtc=1&cid=CAQS4QEAogo4dZuCHFefyiUF4P8Zeo2L8YfSAqz1MmHuJNobwxqydee-NPVOqJo4T7_26rgsSua-78txD_SHonNBX-pTXcYz3PevzXpWAhk_9ZNumNOdfJFfuxJKHaJkxwqwvwGqAOyOVBrojzKmtwmmlDWJwjbwANgD9kDcqDuAU6_HroZXGrX1aexU5xw8DPp-tXZzX68UfbpWKBRrGfLigVEM9IUCTe_N7bGrCzYs4XFUbewf9sbEBys23ui8tYyOoFYtSKmljiC21Y07-ijDrCj7_6oBHXWxHYRUrZAfPat6usI&random=3520667517&resp=GooglemKTybQhCsO&rmt_tld=0&ipr=y",
-    "status": 200,
-    "content_type": "image/gif",
-    "length": 0
+    "url": "https://browser-intake-datadoghq.com/api/v2/rum?ddsource=browser&ddtags=sdk_version%3A5.35.1%2Capi%3Afetch%2Cenv%3Aproddelv%2Cservice%3Asxm-cecm-web-www%2Cversion%3Arelease%2FMX_6800&dd-api-key=pub2efebd86de973d3161e20023ac07e68a&dd-evp-origin-version=5.35.1&dd-evp-origin=browser&dd-request-id=36cf0c52-11ce-4151-877a-775797b56860&batch_time=1796689247887",
+    "status": 202,
+    "content_type": "application/json",
+    "length": 53
   },
   {
-    "url": "https://c.hrzn-nxt.com/js/v2.12.0/connect.min.js",
+    "url": "https://googleads.g.doubleclick.net/pagead/viewthroughconversion/1066622487/?random=1796689248020&cv=9&fst=1796689248020&num=1&guid=ON&resp=GooglemKTybQhCsO&eid=376635470%2C375603260%2C466465926%2C512247838%2C658953495&u_h=720&u_w=1280&ig=1&frm=0&url=https%3A%2F%2Fwww.siriusxm.com%2Fsports%2Fcollege-football&tiba=Today%27s%20College%20Football%20Games%3A%20Listen%20Live%20on%20SiriusXM&hn=www.googleadservices.com&uaa=x86&uab=64&uam=&uap=Windows&uapv=10.0&uaw=0&uafvl=HeadlessChrome%3B153.0.8010.12%7CNot_A%2520Brand%3B8.0.0.0%7CChromium%3B153.0.8010.12&rfmt=3&fmt=4",
     "status": 200,
-    "content_type": "application/x-javascript",
-    "length": 101519
+    "content_type": "text/javascript; charset=UTF-8",
+    "length": 6404
   },
   {
     "url": "https://assets.adobedtm.com/98980a4572ae/f15a11e17c97/ef079846def4/RC8299f7b8de9d4353ad652e7fe6b35445-source.min.js",
@@ -1182,10 +1164,22 @@
     "length": 595
   },
   {
+    "url": "https://www.google.com/pagead/1p-user-list/1066622487/?random=1796689248020&cv=9&fst=1796688000000&num=1&guid=ON&resp=GooglemKTybQhCsO&eid=376635470%2C375603260%2C466465926%2C512247838%2C658953495&u_h=720&u_w=1280&ig=1&frm=0&url=https%3A%2F%2Fwww.siriusxm.com%2Fsports%2Fcollege-football&tiba=Today%27s%20College%20Football%20Games%3A%20Listen%20Live%20on%20SiriusXM&hn=www.googleadservices.com&uaa=x86&uab=64&uam=&uap=Windows&uapv=10.0&uaw=0&uafvl=HeadlessChrome%3B153.0.8010.12%7CNot_A%2520Brand%3B8.0.0.0%7CChromium%3B153.0.8010.12&rfmt=3&fmt=3&is_vtc=1&cid=CAQS4gEAogo4dZsXgpvnmo-uZiz5rxrA-M7qhE0Sfs4u80Ng0t3vsGmZ9d6b810Sdh-New3uoN7CIIrT8--qBQGq2m6FHOL32Gi7QboIheCG5fBeJXC_WbtyqzVJLOrW_kCZQb_Osg02b31PEmaKrzf58LY1D7dYNSre7zP3DQ4wpDtJvjNTJZreO8lbxZoLzDlGuku7AzU0lxTa-excPsJ6-HWFko4gvZyUM2uM7Sv8Tksm_ZNPEbbRnneNa-RRUxSJkvdEbenBI0rwNL9FdgoaPkoNld9VzU7-jjA0JDR7MueKYGLv&random=2110551681&resp=GooglemKTybQhCsO&rmt_tld=0&ipr=y",
+    "status": 200,
+    "content_type": "image/gif",
+    "length": 0
+  },
+  {
     "url": "https://assets.adobedtm.com/98980a4572ae/f15a11e17c97/ef079846def4/RC2a9cee0f04914d42b438482d84f74304-source.min.js",
     "status": 200,
     "content_type": "application/x-javascript",
     "length": 684
+  },
+  {
+    "url": "https://c.hrzn-nxt.com/js/v2.12.0/connect.min.js",
+    "status": 200,
+    "content_type": "application/x-javascript",
+    "length": 101519
   },
   {
     "url": "https://assets.adobedtm.com/98980a4572ae/f15a11e17c97/ef079846def4/RC5fabb38e50eb43328d8d6065908d7433-source.min.js",
@@ -1194,64 +1188,22 @@
     "length": 724
   },
   {
-    "url": "https://browser-intake-datadoghq.com/api/v2/rum?ddsource=browser&ddtags=sdk_version%3A5.35.1%2Capi%3Afetch%2Cenv%3Aproddelv%2Cservice%3Asxm-cecm-web-www%2Cversion%3Arelease%2FMX_6800&dd-api-key=pub2efebd86de973d3161e20023ac07e68a&dd-evp-origin-version=5.35.1&dd-evp-origin=browser&dd-request-id=0ae86088-6d11-4e1c-8ac3-3963df2f9293&batch_time=1796583851479",
-    "status": 202,
-    "content_type": "application/json",
-    "length": 53
-  },
-  {
-    "url": "https://l.hrzn-nxt.com/pxl?stm=1796583851471&e=pv&url=https%3A%2F%2Fwww.siriusxm.com%2Fsports%2Fcollege-football&page=Today%27s%20College%20Football%20Games%3A%20Listen%20Live%20on%20SiriusXM&tv=js-2.12.0&tna=nf0&aid=siriusxm-6542f182-3b65-4441-b262-2c691314a59a&p=web&tz=UTC&lang=en-US&cs=UTF-8&res=1280x720&cd=24&eid=98c48290-db06-4149-b981-55e3f7e157d5&dtm=1796583851470&vp=1280x720&ds=1280x3879&vid=1&sid=571b9b1d-05e0-4e49-a75d-886a1d15df28&duid=633883fe-4a7f-49ba-9b72-47058ed1f88b&fp=2876729029",
-    "status": 200,
-    "content_type": "image/gif",
-    "length": 0
-  },
-  {
-    "url": "https://9170879.fls.doubleclick.net/activityi;src=9170879;type=uppfu00;cat=gener0;rcb=2;ord=873824899627;npa=0;auiddc=815173437.1796583851;gdid=dYWJhMj;uaa=x86;uab=64;uafvl=HeadlessChrome%3B153.0.8010.12%7CNot_A%2520Brand%3B8.0.0.0%7CChromium%3B153.0.8010.12;uamb=0;uam=;uap=Windows;uapv=10.0;uaw=0;pscdl=noapi;frm=0;_tu=IFA;gtm=45fe6c21v9181637395za200zb869737875zd869737875xecxf1;gcd=13l3l3l3l1l1;dma=0;dc_fmt=2;tag_exp=115938465~115938468~120213116~120385423~121284210~123322203~123785233~124324574~124324582~124760742;epver=2;dc_random=1796583851_W4fhWHQx08KRxApWLe3X0zTR10wvVCp1wA;_dc_test=1;~oref=https%3A%2F%2Fwww.siriusxm.com%2Fsports%2Fcollege-football?",
-    "status": 302,
-    "content_type": "text/html; charset=UTF-8",
-    "length": 0
-  },
-  {
-    "url": "https://www.redditstatic.com/ads/pixel.js",
-    "status": 200,
-    "content_type": "application/javascript",
-    "length": 96735
-  },
-  {
     "url": "https://assets.adobedtm.com/98980a4572ae/f15a11e17c97/ef079846def4/RCd678386d3a134f4994a223b7d1b247b9-source.min.js",
     "status": 200,
     "content_type": "application/x-javascript",
     "length": 3193
   },
   {
-    "url": "https://9170879.fls.doubleclick.net/activityi;dc_pre=CLfRoLK8v5gDFVRD6QIdJvUSRA;src=9170879;type=uppfu00;cat=gener0;rcb=2;ord=873824899627;npa=0;auiddc=815173437.1796583851;gdid=dYWJhMj;uaa=x86;uab=64;uafvl=HeadlessChrome%3B153.0.8010.12%7CNot_A%2520Brand%3B8.0.0.0%7CChromium%3B153.0.8010.12;uamb=0;uam=;uap=Windows;uapv=10.0;uaw=0;pscdl=noapi;frm=0;_tu=IFA;gtm=45fe6c21v9181637395za200zb869737875zd869737875xecxf1;gcd=13l3l3l3l1l1;dma=0;dc_fmt=2;tag_exp=115938465~115938468~120213116~120385423~121284210~123322203~123785233~124324574~124324582~124760742;epver=2;dc_random=1796583851_W4fhWHQx08KRxApWLe3X0zTR10wvVCp1wA;_dc_test=1;~oref=https%3A%2F%2Fwww.siriusxm.com%2Fsports%2Fcollege-football?",
-    "status": 200,
-    "content_type": "text/html; charset=UTF-8",
-    "length": 876
-  },
-  {
-    "url": "https://alb.reddit.com/rp?id=t2_17cv3mpk&event=PageVisit",
-    "status": 200,
-    "content_type": "text/plain; charset=utf-8",
-    "length": 0
-  },
-  {
-    "url": "https://connect.facebook.net/en_US/fbevents.js",
-    "status": 200,
-    "content_type": "application/x-javascript; charset=utf-8",
-    "length": 433455
-  },
-  {
-    "url": "https://adservice.google.com/ddm/fls/z/dc_pre=CLfRoLK8v5gDFVRD6QIdJvUSRA;src=9170879;type=uppfu00;cat=gener0;rcb=2;ord=873824899627;npa=0;auiddc=*;gdid=dYWJhMj;uaa=x86;uab=64;uafvl=HeadlessChrome%3B153.0.8010.12%7CNot_A%2520Brand%3B8.0.0.0%7CChromium%3B153.0.8010.12;uamb=0;uam=;uap=Windows;uapv=10.0;uaw=0;pscdl=noapi;frm=0;_tu=IFA;gtm=45fe6c21v9181637395za200zb869737875zd869737875xecxf1;gcd=13l3l3l3l1l1;dma=0;dc_fmt=2;tag_exp=115938465~115938468~120213116~120385423~121284210~123322203~123785233~124324574~124324582~124760742;epver=2;dc_random=1796583851_W4fhWHQx08KRxApWLe3X0zTR10wvVCp1wA;_dc_test=1;~oref=https%3A%2F%2Fwww.siriusxm.com%2Fsports%2Fcollege-football",
-    "status": 200,
-    "content_type": "image/gif",
-    "length": 0
-  },
-  {
-    "url": "https://ad.doubleclick.net/activity;src=9170879;type=uppfu00;cat=gener0;rcb=2;ord=873824899627;npa=0;auiddc=815173437.1796583851;gdid=dYWJhMj;uaa=x86;uab=64;uafvl=HeadlessChrome%3B153.0.8010.12%7CNot_A%2520Brand%3B8.0.0.0%7CChromium%3B153.0.8010.12;uamb=0;uam=;uap=Windows;uapv=10.0;uaw=0;pscdl=noapi;frm=0;_tu=IFA;gtm=45fe6c21v9181637395za200zb869737875zd869737875xecxf1;gcd=13l3l3l3l1l1;dma=0;dc_fmt=3;tag_exp=115938465~115938468~120213116~120385423~121284210~123322203~123785233~124324574~124324582~124760742;epver=2;dc_random=1796583851_W4fhWHQx08KRxApWLe3X0zTR10wvVCp1wA;~oref=https%3A%2F%2Fwww.siriusxm.com%2Fsports%2Fcollege-football?",
+    "url": "https://9170879.fls.doubleclick.net/activityi;src=9170879;type=uppfu00;cat=gener0;rcb=0;ord=4295004602875;npa=0;auiddc=1406658113.1796689247;gdid=dYWJhMj;uaa=x86;uab=64;uafvl=HeadlessChrome%3B153.0.8010.12%7CNot_A%2520Brand%3B8.0.0.0%7CChromium%3B153.0.8010.12;uamb=0;uam=;uap=Windows;uapv=10.0;uaw=0;pscdl=noapi;frm=0;_tu=IFA;gtm=45fe6c70h2v9181637395za200zb869737875zd869737875xecxf1;gcd=13l3l3l3l1l1;dma=0;dc_fmt=2;tag_exp=115938466~115938468~117776795~118131809~120213116~120385422~123322203~124324574~124324582;epver=2;dc_random=1796689248_SnUtkaEQRY-QoAxDONBM9ThgdfSJqud-fA;_dc_test=1;~oref=https%3A%2F%2Fwww.siriusxm.com%2Fsports%2Fcollege-football?",
     "status": 302,
     "content_type": "text/html; charset=UTF-8",
     "length": 0
+  },
+  {
+    "url": "https://browser-intake-datadoghq.com/api/v2/rum?ddsource=browser&ddtags=sdk_version%3A5.35.1%2Capi%3Afetch%2Cenv%3Aproddelv%2Cservice%3Asxm-cecm-web-www%2Cversion%3Arelease%2FMX_6800&dd-api-key=pub2efebd86de973d3161e20023ac07e68a&dd-evp-origin-version=5.35.1&dd-evp-origin=browser&dd-request-id=c5ce60d5-9a31-41a2-b2aa-72be48a925e6&batch_time=1796689248071",
+    "status": 202,
+    "content_type": "application/json",
+    "length": 53
   },
   {
     "url": "https://assets.adobedtm.com/98980a4572ae/f15a11e17c97/ef079846def4/RCe21385d6188b4fe489e4b4db2bfacb9c-source.min.js",
@@ -1260,16 +1212,10 @@
     "length": 778
   },
   {
-    "url": "https://pixel-config.reddit.com/pixels/t2_17cv3mpk/config",
+    "url": "https://www.redditstatic.com/ads/pixel.js",
     "status": 200,
-    "content_type": "application/json",
-    "length": 902
-  },
-  {
-    "url": "https://www.google.com/gmp/conversion/_dc_unique_id=15599367250354060960;_dc_ptd=ChAIgKzU2AYQtZaSgMGq75hWEh8ArZY5hN9sBA0SDaWFqYg1zfHas2pJk90AejjFZNst;_dc_time=1796583851;cid=CAQS4QEAogo4df4JX-9cwfsoGt5ibPNu6oNB7m1CtAV1JEY481D9DIgywPMbF56Q4Au4lWEfT7WGzhuzGkreZwm5cOnRtHqbnYh-GA_TnsY7IgdauA6xBdTLA_aFehNJ3XkPjDV5vS5wpRyoS7OAe5ZPVvLztxsq_RBxOneCAHHT3Fw-hlrGmoSt6LsgoOtsBMrI9LCKf90UHs42aRJdUvpbA0ybVo_uHLXenJgVEoMclKtWm0D6SXjCrSfPho4lny0TfPJ38PGE1Wo5fDE_y3yqarbfxsFsQNTlYkNUavo0GqTm7k4;eps=AHas8cBkhWc6MACIJvJpAwWiK8U0-0Z2Jd4IEjKseJ5pp3gmoz7IZxGUwiKlVvgqSjZS23ze6AisyapwnQss6wML7og0-wfSa06Fo8V1f-Fk5Dv5BQ;src=9170879;type=uppfu00;cat=gener0;rcb=2;ord=873824899627;npa=0;auiddc=815173437.1796583851;gdid=dYWJhMj;uaa=x86;uab=64;uafvl=HeadlessChrome%3B153.0.8010.12%7CNot_A%2520Brand%3B8.0.0.0%7CChromium%3B153.0.8010.12;uamb=0;uam=;uap=Windows;uapv=10.0;uaw=0;pscdl=noapi;frm=0;_tu=IFA;gtm=45fe6c21v9181637395za200zb869737875zd869737875xecxf1;gcd=13l3l3l3l1l1;dma=0;dc_fmt=3;tag_exp=115938465~115938468~120213116~120385423~121284210~123322203~123785233~124324574~124324582~124760742;epver=2;dc_random=1796583851_W4fhWHQx08KRxApWLe3X0zTR10wvVCp1wA;~oref=https%3A%2F%2Fwww.siriusxm.com%2Fsports%2Fcollege-football?",
-    "status": 200,
-    "content_type": "image/gif",
-    "length": 0
+    "content_type": "application/javascript",
+    "length": 96735
   },
   {
     "url": "https://assets.adobedtm.com/98980a4572ae/f15a11e17c97/ef079846def4/RCfdd740d58b084ee3992b57661e2d2b22-source.min.js",
@@ -1278,22 +1224,22 @@
     "length": 644
   },
   {
-    "url": "https://s.yimg.com/wi/ytc.js",
+    "url": "https://connect.facebook.net/en_US/fbevents.js",
     "status": 200,
-    "content_type": "application/javascript",
-    "length": 19829
+    "content_type": "application/x-javascript; charset=utf-8",
+    "length": 445403
   },
   {
-    "url": "https://apps.rokt-api.com/js/v2/us2-7978a58b69d80940a19b7521195c1341/app.js?env=0&",
+    "url": "https://9170879.fls.doubleclick.net/activityi;dc_pre=CICeooPFwpgDFZuF7gEdtFIKKw;src=9170879;type=uppfu00;cat=gener0;rcb=0;ord=4295004602875;npa=0;auiddc=1406658113.1796689247;gdid=dYWJhMj;uaa=x86;uab=64;uafvl=HeadlessChrome%3B153.0.8010.12%7CNot_A%2520Brand%3B8.0.0.0%7CChromium%3B153.0.8010.12;uamb=0;uam=;uap=Windows;uapv=10.0;uaw=0;pscdl=noapi;frm=0;_tu=IFA;gtm=45fe6c70h2v9181637395za200zb869737875zd869737875xecxf1;gcd=13l3l3l3l1l1;dma=0;dc_fmt=2;tag_exp=115938466~115938468~117776795~118131809~120213116~120385422~123322203~124324574~124324582;epver=2;dc_random=1796689248_SnUtkaEQRY-QoAxDONBM9ThgdfSJqud-fA;_dc_test=1;~oref=https%3A%2F%2Fwww.siriusxm.com%2Fsports%2Fcollege-football?",
     "status": 200,
-    "content_type": "application/javascript",
-    "length": 390689
+    "content_type": "text/html; charset=UTF-8",
+    "length": 869
   },
   {
-    "url": "https://s.yimg.com/wi/config/10212831.json",
+    "url": "https://l.hrzn-nxt.com/pxl?stm=1796689248118&e=pv&url=https%3A%2F%2Fwww.siriusxm.com%2Fsports%2Fcollege-football&page=Today%27s%20College%20Football%20Games%3A%20Listen%20Live%20on%20SiriusXM&tv=js-2.12.0&tna=nf0&aid=siriusxm-6542f182-3b65-4441-b262-2c691314a59a&p=web&tz=UTC&lang=en-US&cs=UTF-8&res=1280x720&cd=24&eid=9215363e-9892-48ab-9d8c-f39b5548755b&dtm=1796689248116&vp=1280x720&ds=1280x3879&vid=1&sid=8b86b2b0-4617-4cb5-8450-6adb0ca3df3a&duid=c817e65d-4575-44a9-aad6-5e2978e6aec8&fp=2876729029",
     "status": 200,
-    "content_type": "application/json",
-    "length": 46
+    "content_type": "image/gif",
+    "length": 0
   },
   {
     "url": "https://assets.adobedtm.com/98980a4572ae/f15a11e17c97/ef079846def4/RC8a09fe16c1bf48cea84c79639d2a34b9-source.min.js",
@@ -1302,40 +1248,22 @@
     "length": 1004
   },
   {
-    "url": "https://connect.facebook.net/signals/config/1568087270153240?v=2.9.442&r=stable&domain=www.siriusxm.com&hme=c97a47f1e76c62dde8dda24b5deedf53964e725149daf3171ca373767bd2e783&ex_m=119%2C243%2C172%2C27%2C82%2C83%2C163%2C78%2C77%2C11%2C182%2C102%2C20%2C154%2C142%2C46%2C85%2C90%2C184%2C111%2C150%2C177%2C8%2C4%2C5%2C7%2C6%2C3%2C103%2C116%2C162%2C72%2C186%2C110%2C185%2C212%2C264%2C37%2C84%2C285%2C284%2C283%2C14%2C25%2C28%2C40%2C62%2C118%2C68%2C10%2C73%2C112%2C113%2C114%2C120%2C145%2C38%2C36%2C147%2C148%2C149%2C144%2C143%2C173%2C86%2C176%2C174%2C175%2C57%2C69%2C67%2C138%2C19%2C180%2C52%2C336%2C337%2C338%2C335%2C32%2C17%2C31%2C18%2C33%2C34%2C35%2C55%2C164%2C87%2C127%2C22%2C24%2C51%2C47%2C49%2C48%2C95%2C104%2C108%2C125%2C161%2C165%2C53%2C126%2C29%2C26%2C134%2C79%2C43%2C167%2C166%2C168%2C158%2C156%2C30%2C42%2C66%2C124%2C179%2C80%2C21%2C129%2C93%2C76%2C23%2C97%2C98%2C131%2C96%2C152%2C151%2C155%2C109%2C178%2C181%2C41%2C352%2C354%2C375%2C257%2C239%2C70%2C240%2C238%2C378%2C369%2C59%2C258%2C122%2C146%2C92%2C136%2C61%2C54%2C56%2C128%2C135%2C141%2C140%2C65%2C74%2C169%2C88%2C89%2C130%2C44%2C39%2C60%2C63%2C115%2C183%2C1%2C139%2C16%2C137%2C12%2C2%2C64%2C105%2C15%2C75%2C71%2C133%2C101%2C100%2C188%2C189%2C106%2C107%2C9%2C117%2C187%2C58%2C159%2C99%2C91%2C81%2C132%2C121%2C170%2C50%2C160%2C0%2C94%2C153%2C157%2C171%2C45%2C123%2C13%2C190",
-    "status": 200,
-    "content_type": "application/x-javascript; charset=utf-8",
-    "length": 471694
-  },
-  {
-    "url": "https://sp.analytics.yahoo.com/sp.pl?a=10000&d=Sun%2C%2006%20Dec%202026%2019%3A04%3A11%20GMT&n=0&b=Today%27s%20College%20Football%20Games%3A%20Listen%20Live%20on%20SiriusXM&.yp=10212831&f=https%3A%2F%2Fwww.siriusxm.com%2Fsports%2Fcollege-football&enc=UTF-8&yv=1.17.2&tagmgr=gtm%2Cadobe",
+    "url": "https://adservice.google.com/ddm/fls/z/dc_pre=CICeooPFwpgDFZuF7gEdtFIKKw;src=9170879;type=uppfu00;cat=gener0;rcb=0;ord=4295004602875;npa=0;auiddc=*;gdid=dYWJhMj;uaa=x86;uab=64;uafvl=HeadlessChrome%3B153.0.8010.12%7CNot_A%2520Brand%3B8.0.0.0%7CChromium%3B153.0.8010.12;uamb=0;uam=;uap=Windows;uapv=10.0;uaw=0;pscdl=noapi;frm=0;_tu=IFA;gtm=45fe6c70h2v9181637395za200zb869737875zd869737875xecxf1;gcd=13l3l3l3l1l1;dma=0;dc_fmt=2;tag_exp=115938466~115938468~117776795~118131809~120213116~120385422~123322203~124324574~124324582;epver=2;dc_random=1796689248_SnUtkaEQRY-QoAxDONBM9ThgdfSJqud-fA;_dc_test=1;~oref=https%3A%2F%2Fwww.siriusxm.com%2Fsports%2Fcollege-football",
     "status": 200,
     "content_type": "image/gif",
     "length": 0
   },
   {
-    "url": "https://browser-intake-datadoghq.com/api/v2/rum?ddsource=browser&ddtags=sdk_version%3A5.35.1%2Capi%3Afetch%2Cenv%3Aproddelv%2Cservice%3Asxm-cecm-web-www%2Cversion%3Arelease%2FMX_6800&dd-api-key=pub2efebd86de973d3161e20023ac07e68a&dd-evp-origin-version=5.35.1&dd-evp-origin=browser&dd-request-id=d9a6a3dc-2a65-4461-9a17-9a31ee0967f3&batch_time=1796583851743",
-    "status": 202,
+    "url": "https://pixel-config.reddit.com/pixels/t2_17cv3mpk/config",
+    "status": 200,
     "content_type": "application/json",
-    "length": 53
+    "length": 902
   },
   {
-    "url": "https://apps.rokt-api.com/wsdk/integrations/launcher.js",
+    "url": "https://s.yimg.com/wi/ytc.js",
     "status": 200,
-    "content_type": "application/javascript; charset=utf-8",
-    "length": 131375
-  },
-  {
-    "url": "https://apps.rokt-api.com/identity/v1/identify",
-    "status": 200,
-    "content_type": "application/json; charset=utf-8",
-    "length": 175
-  },
-  {
-    "url": "https://c-dev.hrzn-nxt.com/js/v2.12.0/connect.min.js",
-    "status": 200,
-    "content_type": "application/x-javascript",
-    "length": 101519
+    "content_type": "application/javascript",
+    "length": 19829
   },
   {
     "url": "https://assets.adobedtm.com/98980a4572ae/f15a11e17c97/ef079846def4/RCc7314751362a495a8ef877eefc067fb4-source.min.js",
@@ -1344,28 +1272,16 @@
     "length": 376
   },
   {
-    "url": "https://smetrics.siriusxm.com/b/ss/sxmr.prod/1/JS-2.27.0-LGU4/s06938945461503?AQB=1&ndh=1&pf=1&t=6%2F11%2F2026%2019%3A4%3A12%200%200&mid=23642755024344460626888948192783192261&aamlh=7&ce=UTF-8&pageName=www%3Asports%3Acollege-football&g=https%3A%2F%2Fwww.siriusxm.com%2Fsports%2Fcollege-football&c.&getPreviousValue=3.0.1&.c&cc=USD&ch=SiriusXM.com%20Flow&events=event1%2Cevent247&aamb=6G1ynYcLPuiQxYZrsz_pkqfLG9yMXBpb2zX5dvJdYQJzPXImdj0y&v10=www%3Asports%3Acollege-football&c13=D%3Dv32&c21=D%3Dv21&v21=new&c22=D%3Dv22&v22=1&c23=D%3Dv23&v23=First%20page%20view%20or%20cookies%20not%20supported&v25=undefined&v29=%20%3E%20%20%3E%20&v32=https%3A%2F%2Fwww.siriusxm.com%2Fsports%2Fcollege-football&v33=Not%20Targeted&c35=www%3Asports%3Acollege-football&c44=year%3D2026%20%7C%20month%3DDecember%20%7C%20date%3D6%20%7C%20day%3DSunday%20%7C%20time%3D2%3A04%20PM&c45=14&c66=23642755024344460626888948192783192261&v79=73f7b5bd291a4dda83ff186774edb7c1&v80=Learn%20%7C%20Content&v82=na_na_na&v89=23642755024344460626888948192783192261&v143=true&v152=PHX&v164=1280x720&s=1280x720&c=24&j=1.6&v=N&k=Y&bw=1280&bh=720&mcorgid=AA6F3BC75245B3970A490D4D%40AdobeOrg&AQE=1",
+    "url": "https://alb.reddit.com/rp?id=t2_17cv3mpk&event=PageVisit",
     "status": 200,
-    "content_type": "image/gif;charset=utf-8",
+    "content_type": "text/plain; charset=utf-8",
     "length": 0
   },
   {
-    "url": "https://apps.rokt.com/sync?redir=https%3A%2F%2Fcookiesync.us2.mparticle.com%2Fv1%2Fsync%3Fesid%3D11723%26MPID%3D5891145678765038660%26ID%3D%24%7BRoktRecogniser%7D%26Key%3Dus2-7978a58b69d80940a19b7521195c1341%26env%3D2",
-    "status": 302,
-    "content_type": "text/html",
-    "length": 0
-  },
-  {
-    "url": "https://connect.facebook.net/signals/config/1225677084239985?v=2.9.442&r=stable&domain=www.siriusxm.com&hme=c97a47f1e76c62dde8dda24b5deedf53964e725149daf3171ca373767bd2e783&ex_m=119%2C243%2C172%2C27%2C82%2C83%2C163%2C78%2C77%2C11%2C182%2C102%2C20%2C154%2C142%2C46%2C85%2C90%2C184%2C111%2C150%2C177%2C8%2C4%2C5%2C7%2C6%2C3%2C103%2C116%2C162%2C72%2C186%2C110%2C185%2C212%2C264%2C37%2C84%2C285%2C284%2C283%2C14%2C25%2C28%2C40%2C62%2C118%2C68%2C10%2C73%2C112%2C113%2C114%2C120%2C145%2C38%2C36%2C147%2C148%2C149%2C144%2C143%2C173%2C86%2C176%2C174%2C175%2C57%2C69%2C67%2C138%2C19%2C180%2C52%2C336%2C337%2C338%2C335%2C32%2C17%2C31%2C18%2C33%2C34%2C35%2C55%2C164%2C87%2C127%2C22%2C24%2C51%2C47%2C49%2C48%2C95%2C104%2C108%2C125%2C161%2C165%2C53%2C126%2C29%2C26%2C134%2C79%2C43%2C167%2C166%2C168%2C158%2C156%2C30%2C42%2C66%2C124%2C179%2C80%2C21%2C129%2C93%2C76%2C23%2C97%2C98%2C131%2C96%2C152%2C151%2C155%2C109%2C178%2C181%2C41%2C352%2C354%2C375%2C257%2C239%2C70%2C240%2C238%2C378%2C369%2C59%2C258%2C122%2C146%2C92%2C136%2C61%2C54%2C56%2C128%2C135%2C141%2C140%2C65%2C74%2C169%2C88%2C89%2C130%2C44%2C39%2C60%2C63%2C115%2C183%2C1%2C139%2C16%2C137%2C12%2C2%2C64%2C105%2C15%2C75%2C71%2C133%2C101%2C100%2C188%2C189%2C106%2C107%2C9%2C117%2C187%2C58%2C159%2C99%2C91%2C81%2C132%2C121%2C170%2C50%2C160%2C0%2C94%2C153%2C157%2C171%2C45%2C123%2C13%2C190%2C278%2C275%2C270%2C272%2C273%2C274%2C271%2C269%2C256%2C276%2C277%2C279%2C268%2C219%2C220%2C281%2C280%2C282%2C267%2C266%2C232%2C227%2C230%2C231%2C209%2C225%2C403%2C208%2C228%2C229%2C260%2C226%2C224%2C353%2C237%2C236%2C235%2C289%2C244%2C222%2C223%2C221%2C396%2C388%2C389%2C380%2C385%2C382%2C384%2C383%2C381%2C390%2C392%2C387%2C393%2C386%2C391%2C379%2C348%2C347%2C345%2C346%2C350%2C349%2C344%2C233",
+    "url": "https://apps.rokt-api.com/js/v2/us2-7978a58b69d80940a19b7521195c1341/app.js?env=0&",
     "status": 200,
-    "content_type": "application/x-javascript; charset=utf-8",
-    "length": 423355
-  },
-  {
-    "url": "https://l-dev.hrzn-nxt.com/pxl?stm=1796583852065&e=pv&url=https%3A%2F%2Fwww.siriusxm.com%2Fsports%2Fcollege-football&page=Today%27s%20College%20Football%20Games%3A%20Listen%20Live%20on%20SiriusXM&tv=js-2.12.0&tna=nf00&aid=siriusxm-6542f182-3b65-4441-b262-2c691314a59a&p=web&tz=UTC&lang=en-US&cs=UTF-8&res=1280x720&cd=24&eid=f5adcbff-01bc-4192-97b3-22455112083f&dtm=1796583852064&vp=1280x720&ds=1280x3879&vid=1&sid=571b9b1d-05e0-4e49-a75d-886a1d15df28&duid=633883fe-4a7f-49ba-9b72-47058ed1f88b&fp=2876729029",
-    "status": 200,
-    "content_type": "image/gif",
-    "length": 0
+    "content_type": "application/javascript",
+    "length": 393172
   },
   {
     "url": "https://assets.adobedtm.com/98980a4572ae/f15a11e17c97/ef079846def4/RCc624fd7e60ea497982d5ea25f0295bd9-source.min.js",
@@ -1374,33 +1290,81 @@
     "length": 361
   },
   {
-    "url": "https://cookiesync.us2.mparticle.com/v1/sync?esid=11723&MPID=5891145678765038660&ID=76569246-591d-4328-a64b-0489aa953af7&Key=us2-7978a58b69d80940a19b7521195c1341&env=2",
-    "status": 204,
-    "content_type": null,
+    "url": "https://ad.doubleclick.net/activity;src=9170879;type=uppfu00;cat=gener0;rcb=0;ord=4295004602875;npa=0;auiddc=1406658113.1796689247;gdid=dYWJhMj;uaa=x86;uab=64;uafvl=HeadlessChrome%3B153.0.8010.12%7CNot_A%2520Brand%3B8.0.0.0%7CChromium%3B153.0.8010.12;uamb=0;uam=;uap=Windows;uapv=10.0;uaw=0;pscdl=noapi;frm=0;_tu=IFA;gtm=45fe6c70h2v9181637395za200zb869737875zd869737875xecxf1;gcd=13l3l3l3l1l1;dma=0;dc_fmt=3;tag_exp=115938466~115938468~117776795~118131809~120213116~120385422~123322203~124324574~124324582;epver=2;dc_random=1796689248_SnUtkaEQRY-QoAxDONBM9ThgdfSJqud-fA;~oref=https%3A%2F%2Fwww.siriusxm.com%2Fsports%2Fcollege-football?",
+    "status": 302,
+    "content_type": "text/html; charset=UTF-8",
     "length": 0
   },
   {
-    "url": "https://apps.rokt-api.com/webevents/v3/JS/us2-7978a58b69d80940a19b7521195c1341/events",
+    "url": "https://c-dev.hrzn-nxt.com/js/v2.12.0/connect.min.js",
+    "status": 200,
+    "content_type": "application/x-javascript",
+    "length": 101519
+  },
+  {
+    "url": "https://assets.adobedtm.com/98980a4572ae/f15a11e17c97/ef079846def4/RC76a971dfbb9f4d2dad6cfaed0dbdf23d-source.min.js",
+    "status": 200,
+    "content_type": "application/x-javascript",
+    "length": 1455
+  },
+  {
+    "url": "https://s.yimg.com/wi/config/10212831.json",
+    "status": 200,
+    "content_type": "application/json",
+    "length": 46
+  },
+  {
+    "url": "https://browser-intake-datadoghq.com/api/v2/rum?ddsource=browser&ddtags=sdk_version%3A5.35.1%2Capi%3Afetch%2Cenv%3Aproddelv%2Cservice%3Asxm-cecm-web-www%2Cversion%3Arelease%2FMX_6800&dd-api-key=pub2efebd86de973d3161e20023ac07e68a&dd-evp-origin-version=5.35.1&dd-evp-origin=browser&dd-request-id=60f80b88-8ed1-4257-b133-011701c357f4&batch_time=1796689248386",
     "status": 202,
     "content_type": "application/json",
-    "length": 41
+    "length": 53
   },
   {
-    "url": "https://apps.rokt-api.com/wsdk/controller/index.2.30764.0.html",
+    "url": "https://apps.rokt-api.com/wsdk/integrations/launcher.js",
     "status": 200,
-    "content_type": "text/html; charset=utf-8",
-    "length": 239529
+    "content_type": "application/javascript; charset=utf-8",
+    "length": 142102
   },
   {
-    "url": "https://apps.rokt.com/icons/rokt-icons.woff",
+    "url": "https://www.google.com/gmp/conversion/_dc_unique_id=20257105391266860;_dc_ptd=ChEIgM_Z2AYQqeealr3-4__zARIfAFfpXmBZWPdY6Mi0TUR4N_0Gaqm3oToFCuhWOUKIqQ;_dc_time=1796689248;cid=CAQS4gEAogo4dXoESq2rVzK82w8-jLlKGTYxJu-ADRzYE5YbQ_jZMPHZwmr2SHpV95AwnccTtiU08uz1q7mnNYiRnPJkva4gKmbzBomWb4ngwNEPClCaRsiN4_28lCW7l3VvzIB1Rj6dd6x_sHXYM0NHLoJSpYBlrnqSgjQLbo_Bbrujl9u14wnDqy5_zR_UgQguEbYTFi1LtxSIZqdBhNFvFgkJq6YmEJNDvbZDzIZi3NJ7fRr6qJv6hsoU9sIKG_EPz_gjSy_sKYsTQo8DReBv349LB6SFWx5uWSpOLlAGW4HwK6pS;eps=AHas8cD4hp1i8zOXjcH_8nZGx9tLeOMuAjdTJmH_8ALUnvyvZSDvX9wshlzD9lnbK3GcczUOVqZvib6Se3eE4uE0ZFnP6RFM9jC-Y1ws4C-X_vDyLQ;src=9170879;type=uppfu00;cat=gener0;rcb=0;ord=4295004602875;npa=0;auiddc=1406658113.1796689247;gdid=dYWJhMj;uaa=x86;uab=64;uafvl=HeadlessChrome%3B153.0.8010.12%7CNot_A%2520Brand%3B8.0.0.0%7CChromium%3B153.0.8010.12;uamb=0;uam=;uap=Windows;uapv=10.0;uaw=0;pscdl=noapi;frm=0;_tu=IFA;gtm=45fe6c70h2v9181637395za200zb869737875zd869737875xecxf1;gcd=13l3l3l3l1l1;dma=0;dc_fmt=3;tag_exp=115938466~115938468~117776795~118131809~120213116~120385422~123322203~124324574~124324582;epver=2;dc_random=1796689248_SnUtkaEQRY-QoAxDONBM9ThgdfSJqud-fA;~oref=https%3A%2F%2Fwww.siriusxm.com%2Fsports%2Fcollege-football?",
     "status": 200,
-    "content_type": "font/woff",
+    "content_type": "image/gif",
     "length": 0
   },
   {
-    "url": "https://www.facebook.com/tr/?id=1568087270153240&ev=PageView&dl=https%3A%2F%2Fwww.siriusxm.com&rl=&if=false&ts=1796583852268&iw=false&sw=1280&sh=720&v=2.9.442&r=stable&ec=0&o=77854&aems=0%3B0&fbp=fb.1.1796583852264.116095665902649032&pm=1&hrl=94b8db&ler=empty&plt=290.8999999999942&ups[pv]=%7B%7D&ups[rpv]=%7B%7D&it=1796583851692&coo=false&cs_cc=1&cas=1313112115444652%2C1331775646914282%2C1175231442604230%2C29035830609412811%2C27925763907095976%2C27589162074048205%2C32473461002300984%2C8863323160428962%2C8915292338552897%2C8394134470614040%2C7103430986451982%2C7439106376154512%2C8411249828903491%2C7182887261838687%2C7503679319668180%2C28305177402468353%2C9980382442066358%2C8913209118753865%2C8833976973377626%2C29199906402943260%2C10077553238940864%2C3754944767919850&dlc=1&expv2[0]=pl0&expv2[1]=el3&expv2[2]=bc1&expv2[3]=ra0&expv2[4]=rp0&expv2[5]=im0&expv2[6]=hf1&expv2[7]=ot1&expv2[8]=hv1&expv2[9]=rh0&expv2[10]=ah0&expv2[11]=nv1&expv2[12]=oq0&rqm=GET",
+    "url": "https://assets.adobedtm.com/98980a4572ae/f15a11e17c97/ef079846def4/RCeafe253eaa134f8f9711a58c411fbe36-source.min.js",
     "status": 200,
-    "content_type": "text/plain",
+    "content_type": "application/x-javascript",
+    "length": 341
+  },
+  {
+    "url": "https://sp.analytics.yahoo.com/sp.pl?a=10000&d=Tue%2C%2008%20Dec%202026%2000%3A20%3A48%20GMT&n=0&b=Today%27s%20College%20Football%20Games%3A%20Listen%20Live%20on%20SiriusXM&.yp=10212831&f=https%3A%2F%2Fwww.siriusxm.com%2Fsports%2Fcollege-football&enc=UTF-8&yv=1.17.2&tagmgr=gtm%2Cadobe",
+    "status": 200,
+    "content_type": "image/gif",
+    "length": 0
+  },
+  {
+    "url": "https://apps.rokt-api.com/wsdk/controller/index.2.31128.0.html",
+    "status": 200,
+    "content_type": "text/html; charset=utf-8",
+    "length": 240469
+  },
+  {
+    "url": "https://connect.facebook.net/signals/config/1568087270153240?v=2.9.444&r=stable&domain=www.siriusxm.com&hme=520755091a26c01ca1286305fa9b29af6c497bb0eb26570c772d7916674b2633&ex_mb=________________________________4AAAgAAAOQAAGAIAAHAAAAAAAAeAAoABBIA",
+    "status": 200,
+    "content_type": "application/x-javascript; charset=utf-8",
+    "length": 396726
+  },
+  {
+    "url": "https://smetrics.siriusxm.com/b/ss/sxmr.prod/1/JS-2.27.0-LGU4/s02810553900220?AQB=1&ndh=1&pf=1&t=8%2F11%2F2026%200%3A20%3A48%202%200&mid=77976185627842768858804708773911694344&aamlh=9&ce=UTF-8&pageName=www%3Asports%3Acollege-football&g=https%3A%2F%2Fwww.siriusxm.com%2Fsports%2Fcollege-football&c.&getPreviousValue=3.0.1&.c&cc=USD&ch=SiriusXM.com%20Flow&events=event1%2Cevent247&aamb=6G1ynYcLPuiQxYZrsz_pkqfLG9yMXBpb2zX5dvJdYQJzPXImdj0y&v10=www%3Asports%3Acollege-football&c13=D%3Dv32&c21=D%3Dv21&v21=new&c22=D%3Dv22&v22=1&c23=D%3Dv23&v23=First%20page%20view%20or%20cookies%20not%20supported&v25=undefined&v29=%20%3E%20%20%3E%20&v32=https%3A%2F%2Fwww.siriusxm.com%2Fsports%2Fcollege-football&v33=Not%20Targeted&c35=www%3Asports%3Acollege-football&c44=year%3D2026%20%7C%20month%3DDecember%20%7C%20date%3D7%20%7C%20day%3DMonday%20%7C%20time%3D7%3A20%20PM&c45=12&c66=77976185627842768858804708773911694344&v79=9cf3138333a747049dea9f9efe0fe54b&v80=Learn%20%7C%20Content&v82=na_na_na&v89=77976185627842768858804708773911694344&v143=true&v152=PHX&v164=1280x720&s=1280x720&c=24&j=1.6&v=N&k=Y&bw=1280&bh=720&mcorgid=AA6F3BC75245B3970A490D4D%40AdobeOrg&AQE=1",
+    "status": 200,
+    "content_type": "image/gif;charset=utf-8",
+    "length": 0
+  },
+  {
+    "url": "https://l-dev.hrzn-nxt.com/pxl?stm=1796689248522&e=pv&url=https%3A%2F%2Fwww.siriusxm.com%2Fsports%2Fcollege-football&page=Today%27s%20College%20Football%20Games%3A%20Listen%20Live%20on%20SiriusXM&tv=js-2.12.0&tna=nf00&aid=siriusxm-6542f182-3b65-4441-b262-2c691314a59a&p=web&tz=UTC&lang=en-US&cs=UTF-8&res=1280x720&cd=24&eid=635b19ed-72e8-41e0-9b53-efa5a522209c&dtm=1796689248521&vp=1280x720&ds=1280x3879&vid=1&sid=8b86b2b0-4617-4cb5-8450-6adb0ca3df3a&duid=c817e65d-4575-44a9-aad6-5e2978e6aec8&fp=2876729029",
+    "status": 200,
+    "content_type": "image/gif",
     "length": 0
   },
   {
@@ -1410,33 +1374,111 @@
     "length": 908
   },
   {
-    "url": "https://apps.rokt-api.com/wsdk/controller/services.2.30764.0.js",
+    "url": "https://apps.rokt-api.com/wsdk/controller/services.2.31128.0.js",
     "status": 200,
     "content_type": "application/javascript; charset=utf-8",
-    "length": 113457
+    "length": 116958
   },
   {
-    "url": "https://apps.rokt-api.com/webevents/v3/JS/us2-7978a58b69d80940a19b7521195c1341/events",
-    "status": 202,
-    "content_type": "application/json",
-    "length": 41
+    "url": "https://assets.adobedtm.com/98980a4572ae/f15a11e17c97/ef079846def4/RCdbe7726476a24710b91d5febe9613cc9-source.min.js",
+    "status": 200,
+    "content_type": "application/x-javascript",
+    "length": 966
   },
   {
-    "url": "https://apps.rokt-api.com/wsdk/plugins/dcui/global-reporter.79cf1d9bf293b27a8a4a.js",
+    "url": "https://apps.rokt-api.com/wsdk/plugins/dcui/global-reporter.5f0bb736466bce419b24.js",
     "status": 200,
     "content_type": "application/javascript; charset=utf-8",
     "length": 13348
   },
   {
-    "url": "https://assets.adobedtm.com/98980a4572ae/f15a11e17c97/ef079846def4/RC76a971dfbb9f4d2dad6cfaed0dbdf23d-source.min.js",
+    "url": "https://apps.rokt.com/icons/rokt-icons.woff",
     "status": 200,
-    "content_type": "application/x-javascript",
-    "length": 1455
+    "content_type": "font/woff",
+    "length": 0
   },
   {
-    "url": "https://www.facebook.com/tr/",
+    "url": "https://browser-intake-datadoghq.com/api/v2/rum?ddsource=browser&ddtags=sdk_version%3A5.35.1%2Capi%3Afetch%2Cenv%3Aproddelv%2Cservice%3Asxm-cecm-web-www%2Cversion%3Arelease%2FMX_6800&dd-api-key=pub2efebd86de973d3161e20023ac07e68a&dd-evp-origin-version=5.35.1&dd-evp-origin=browser&dd-request-id=1c33fd5a-a42c-4e2a-ac4d-0a18afd030bd&batch_time=1796689248601",
+    "status": 202,
+    "content_type": "application/json",
+    "length": 53
+  },
+  {
+    "url": "https://apps.rokt-api.com/identity/v1/identify",
     "status": 200,
+    "content_type": "application/json; charset=utf-8",
+    "length": 176
+  },
+  {
+    "url": "https://apps.rokt-api.com/wsdk/plugins/dcui/index.60e735bdb236e854db32.js",
+    "status": 200,
+    "content_type": "application/javascript; charset=utf-8",
+    "length": 796086
+  },
+  {
+    "url": "https://googleads.g.doubleclick.net/pagead/viewthroughconversion/1066622487/?random=1796689248820&cv=11&fst=1796689248820&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6c70h2v873651601za208zb869737875zd869737875xecxf1&gcd=13l3l3l3l1l1&dma=0&tag_exp=115938466~115938468~117776795~118131809~120213116~120385423~123322203~124324574~124324582&u_w=1280&u_h=720&url=https%3A%2F%2Fwww.siriusxm.com%2Fsports%2Fcollege-football&rcb=19&frm=0&tiba=Today%27s%20College%20Football%20Games%3A%20Listen%20Live%20on%20SiriusXM&did=dYWJhMj&gdid=dYWJhMj&hn=www.googleadservices.com&rdp=0&npa=0&pscdl=noapi&auid=1406658113.1796689247&uaa=x86&uab=64&uafvl=HeadlessChrome%3B153.0.8010.12%7CNot_A%2520Brand%3B8.0.0.0%7CChromium%3B153.0.8010.12&uamb=0&uam=&uap=Windows&uapv=10.0&uaw=0&_tu=AAI&data=event%3Dgtag.config&ept=9&rfmt=3&fmt=4",
+    "status": 200,
+    "content_type": "text/javascript; charset=UTF-8",
+    "length": 6707
+  },
+  {
+    "url": "https://apps.rokt.com/sync?redir=https%3A%2F%2Fcookiesync.us2.mparticle.com%2Fv1%2Fsync%3Fesid%3D11723%26MPID%3D-1636635879107212048%26ID%3D%24%7BRoktRecogniser%7D%26Key%3Dus2-7978a58b69d80940a19b7521195c1341%26env%3D2",
+    "status": 302,
+    "content_type": "text/html",
+    "length": 0
+  },
+  {
+    "url": "https://www.google.com/rmkt/collect/1066622487/?random=1796689248820&cv=11&fst=1796689248820&fmt=8&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6c70h2v873651601za208zb869737875zd869737875xecxf1&gcd=13l3l3l3l1l1&dma=0&tag_exp=115938466~115938468~117776795~118131809~120213116~120385423~123322203~124324574~124324582&u_w=1280&u_h=720&url=https%3A%2F%2Fwww.siriusxm.com%2Fsports%2Fcollege-football&rcb=19&frm=0&tiba=Today%27s%20College%20Football%20Games%3A%20Listen%20Live%20on%20SiriusXM&did=dYWJhMj&gdid=dYWJhMj&hn=www.googleadservices.com&rdp=0&npa=0&pscdl=noapi&auid=1406658113.1796689247&uaa=x86&uab=64&uafvl=HeadlessChrome%3B153.0.8010.12%7CNot_A%2520Brand%3B8.0.0.0%7CChromium%3B153.0.8010.12&uamb=0&uam=&uap=Windows&uapv=10.0&uaw=0&_tu=AAI&data=event%3Dgtag.config&ept=68&gcp=5",
+    "status": 200,
+    "content_type": null,
+    "length": 0
+  },
+  {
+    "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-GCXHT89C8T&gtm=45be6c70h2v873651601za200zb869737875zd869737875xf1&_p=1796689246082&gcd=13l3l3l3l1l1&npa=0&dma=0&gdid=dYWJhMj&_eu=AEAAAAQ&ae=a&cid=2106605531.1796689248&frm=0&ngs=1&pscdl=noapi&rcb=19&sr=1280x720&uaa=x86&uab=64&uafvl=HeadlessChrome%3B153.0.8010.12%7CNot_A%2520Brand%3B8.0.0.0%7CChromium%3B153.0.8010.12&uam=&uamb=0&uap=Windows&uapv=10.0&uaw=0&ul=en-us&_s=2&tag_exp=115938466~115938468~117776795~118131809~120213116~120385423~123322203~124324574~124324582&sid=1796689247&sct=1&seg=0&dl=https%3A%2F%2Fwww.siriusxm.com%2Fsports%2Fcollege-football&dt=Today%27s%20College%20Football%20Games%3A%20Listen%20Live%20on%20SiriusXM&_tu=AAI&en=scroll&epn.percent_scrolled=90&_et=37&tfd=3877",
+    "status": 204,
     "content_type": "text/plain",
+    "length": 0
+  },
+  {
+    "url": "https://apps.rokt.com/wsdk/session-transfer/index.2.31128.0.html",
+    "status": 200,
+    "content_type": "text/html; charset=utf-8",
+    "length": 16715
+  },
+  {
+    "url": "https://www.google.com/ccm/collect?rcb=19&frm=0&apvc=0&auid=1406658113.1796689247&dt=Today%27s%20College%20Football%20Games%3A%20Listen%20Live%20on%20SiriusXM&tid=AW-1066622487&en=page_view&dl=https%3A%2F%2Fwww.siriusxm.com%2Fsports%2Fcollege-football&scrsrc=www.googletagmanager.com&rnd=1184130409.1796689247&navt=n&npa=0&did=dYWJhMj&gdid=dYWJhMj&_tu=AAI&gtm=45be6c70h2v873651601za208zb869737875zd869737875xecxf1&gcd=13l3l3l3l1l1&dma=0&tag_exp=115938466~115938468~117776795~118131809~120213116~120385423~123322203~124324574~124324582&tft=1796689248884&tfd=3899&_gsid=CdYj8d-GiQnEx53BADlgSauHIDQN3U9wmg&tids=AW-1066622487&fmt=8",
+    "status": 200,
+    "content_type": null,
+    "length": 0
+  },
+  {
+    "url": "https://connect.facebook.net/signals/config/1225677084239985?v=2.9.444&r=stable&domain=www.siriusxm.com&hme=520755091a26c01ca1286305fa9b29af6c497bb0eb26570c772d7916674b2633&ex_mb=________________________________4AAMgf_9-YAAOCL___EAAAAAAAeAA4ABBP__IEA",
+    "status": 200,
+    "content_type": "application/x-javascript; charset=utf-8",
+    "length": 422896
+  },
+  {
+    "url": "https://www.google.com/pagead/1p-user-list/1066622487/?random=1796689248820&cv=11&fst=1796688000000&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6c70h2v873651601za208zb869737875zd869737875xecxf1&gcd=13l3l3l3l1l1&dma=0&tag_exp=115938466~115938468~117776795~118131809~120213116~120385423~123322203~124324574~124324582&u_w=1280&u_h=720&url=https%3A%2F%2Fwww.siriusxm.com%2Fsports%2Fcollege-football&rcb=19&frm=0&tiba=Today%27s%20College%20Football%20Games%3A%20Listen%20Live%20on%20SiriusXM&did=dYWJhMj&gdid=dYWJhMj&hn=www.googleadservices.com&rdp=0&npa=0&pscdl=noapi&auid=1406658113.1796689247&uaa=x86&uab=64&uafvl=HeadlessChrome%3B153.0.8010.12%7CNot_A%2520Brand%3B8.0.0.0%7CChromium%3B153.0.8010.12&uamb=0&uam=&uap=Windows&uapv=10.0&uaw=0&_tu=AAI&data=event%3Dgtag.config&ept=9&rfmt=3&fmt=3&is_vtc=1&cid=CAQS4gEAogo4dQML1KRlTTSUKmPcMNkM0SyIrdmvPPEgwUO-qRSKT-TzpKmmmJFk_LRaNNuVepHcuogFqGlWL0p3y4prLdJX1AOLefrdwrFpigLUdnyxO1DVN6uw-caAC1_cFQjXY9uu7fPKtG0u3fCaTJio79P6pN35rTcbfcAmGxICgZ1nQxo4Lm2SCLKsre-IeczaDpPnwvbXpZUcUly1TSbQf_vTQJ4gvicorZM-1v_vjpoypXuQGqlE7d10Upg1bn1bfGsG4SuXmC9yZbJs4qc3zH42AQD4e5PsjI5QuvL58ZAu&random=2079737045&rmt_tld=0&ipr=y",
+    "status": 200,
+    "content_type": "image/gif",
+    "length": 0
+  },
+  {
+    "url": "https://apps.rokt-api.com/webevents/v3/JS/us2-7978a58b69d80940a19b7521195c1341/events",
+    "status": 202,
+    "content_type": "application/json",
+    "length": 42
+  },
+  {
+    "url": "https://apps.rokt-api.com/webevents/v3/JS/us2-7978a58b69d80940a19b7521195c1341/events",
+    "status": 202,
+    "content_type": "application/json",
+    "length": 42
+  },
+  {
+    "url": "https://cookiesync.us2.mparticle.com/v1/sync?esid=11723&MPID=-1636635879107212048&ID=58e184ba-151e-4c49-81ed-f431fff8d2d7&Key=us2-7978a58b69d80940a19b7521195c1341&env=2",
+    "status": 204,
+    "content_type": null,
     "length": 0
   },
   {
@@ -1446,79 +1488,37 @@
     "length": 0
   },
   {
-    "url": "https://apps.rokt-api.com/wsdk/plugins/dcui/index.1334e5deeae26997e195.js",
+    "url": "https://www.facebook.com/tr/?id=1568087270153240&ev=PageView&dl=https%3A%2F%2Fwww.siriusxm.com&rl=&if=false&ts=1796689249136&iw=false&sw=1280&sh=720&v=2.9.444&r=stable&ec=0&o=69662&aems=0%3B0&fbp=fb.1.1796689249133.654798337512425123&pm=1&hrl=94b8db&ler=empty&plt=644&ups[pv]=%7B%7D&ups[rpv]=%7B%7D&it=1796689248304&coo=false&cs_cc=1&cas=1313112115444652%2C1331775646914282%2C1175231442604230%2C29035830609412811%2C27925763907095976%2C27589162074048205%2C32473461002300984%2C8863323160428962%2C8915292338552897%2C8394134470614040%2C7103430986451982%2C7439106376154512%2C8411249828903491%2C7182887261838687%2C7503679319668180%2C28305177402468353%2C9980382442066358%2C8913209118753865%2C8833976973377626%2C29199906402943260%2C10077553238940864%2C3754944767919850&dlc=1&expv2[0]=pl0&expv2[1]=el3&expv2[2]=bc1&expv2[3]=ra0&expv2[4]=rp0&expv2[5]=ct3&expv2[6]=hf1&expv2[7]=ot1&expv2[8]=hv1&expv2[9]=rh0&expv2[10]=ah0&expv2[11]=nv0&expv2[12]=oq0&rqm=GET",
     "status": 200,
-    "content_type": "application/javascript; charset=utf-8",
-    "length": 795005
-  },
-  {
-    "url": "https://assets.adobedtm.com/98980a4572ae/f15a11e17c97/ef079846def4/RCeafe253eaa134f8f9711a58c411fbe36-source.min.js",
-    "status": 200,
-    "content_type": "application/x-javascript",
-    "length": 341
-  },
-  {
-    "url": "https://apps.rokt.com/wsdk/session-transfer/index.2.30764.0.html",
-    "status": 200,
-    "content_type": "text/html; charset=utf-8",
-    "length": 16715
-  },
-  {
-    "url": "https://assets.adobedtm.com/98980a4572ae/f15a11e17c97/ef079846def4/RCdbe7726476a24710b91d5febe9613cc9-source.min.js",
-    "status": 200,
-    "content_type": "application/x-javascript",
-    "length": 966
-  },
-  {
-    "url": "https://browser-intake-datadoghq.com/api/v2/rum?ddsource=browser&ddtags=sdk_version%3A5.35.1%2Capi%3Afetch%2Cenv%3Aproddelv%2Cservice%3Asxm-cecm-web-www%2Cversion%3Arelease%2FMX_6800&dd-api-key=pub2efebd86de973d3161e20023ac07e68a&dd-evp-origin-version=5.35.1&dd-evp-origin=browser&dd-request-id=1cf1b7aa-f6f1-4014-950e-d1cee6f360d1&batch_time=1796583852725",
-    "status": 202,
-    "content_type": "application/json",
-    "length": 53
-  },
-  {
-    "url": "https://browser-intake-datadoghq.com/api/v2/rum?ddsource=browser&ddtags=sdk_version%3A5.35.1%2Capi%3Afetch%2Cenv%3Aproddelv%2Cservice%3Asxm-cecm-web-www%2Cversion%3Arelease%2FMX_6800&dd-api-key=pub2efebd86de973d3161e20023ac07e68a&dd-evp-origin-version=5.35.1&dd-evp-origin=browser&dd-request-id=f934523a-6ae7-4d76-92d4-2c0246b8e10b&batch_time=1796583852722",
-    "status": 202,
-    "content_type": "application/json",
-    "length": 53
-  },
-  {
-    "url": "https://googleads.g.doubleclick.net/pagead/viewthroughconversion/1066622487/?random=1796583852771&cv=11&fst=1796583852771&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6c21v873651601za208zb869737875zd869737875xecxf1&gcd=13l3l3l3l1l1&dma=0&tag_exp=115938465~115938468~118012008~120213116~120385422~123322203~124324574~124324582~124689246~124706730~124706738&u_w=1280&u_h=720&url=https%3A%2F%2Fwww.siriusxm.com%2Fsports%2Fcollege-football&rcb=14&frm=0&tiba=Today%27s%20College%20Football%20Games%3A%20Listen%20Live%20on%20SiriusXM&did=dYWJhMj&gdid=dYWJhMj&hn=www.googleadservices.com&rdp=0&npa=0&pscdl=noapi&auid=815173437.1796583851&uaa=x86&uab=64&uafvl=HeadlessChrome%3B153.0.8010.12%7CNot_A%2520Brand%3B8.0.0.0%7CChromium%3B153.0.8010.12&uamb=0&uam=&uap=Windows&uapv=10.0&uaw=0&_tu=AAI&data=event%3Dgtag.config&ept=9&rfmt=3&fmt=4",
-    "status": 200,
-    "content_type": "text/javascript; charset=UTF-8",
-    "length": 6723
-  },
-  {
-    "url": "https://www.google.com/rmkt/collect/1066622487/?random=1796583852771&cv=11&fst=1796583852771&fmt=8&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6c21v873651601za208zb869737875zd869737875xecxf1&gcd=13l3l3l3l1l1&dma=0&tag_exp=115938465~115938468~118012008~120213116~120385422~123322203~124324574~124324582~124689246~124706730~124706738&u_w=1280&u_h=720&url=https%3A%2F%2Fwww.siriusxm.com%2Fsports%2Fcollege-football&rcb=14&frm=0&tiba=Today%27s%20College%20Football%20Games%3A%20Listen%20Live%20on%20SiriusXM&did=dYWJhMj&gdid=dYWJhMj&hn=www.googleadservices.com&rdp=0&npa=0&pscdl=noapi&auid=815173437.1796583851&uaa=x86&uab=64&uafvl=HeadlessChrome%3B153.0.8010.12%7CNot_A%2520Brand%3B8.0.0.0%7CChromium%3B153.0.8010.12&uamb=0&uam=&uap=Windows&uapv=10.0&uaw=0&_tu=AAI&data=event%3Dgtag.config&ept=68&gcp=5",
-    "status": 200,
-    "content_type": null,
-    "length": 0
-  },
-  {
-    "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-GCXHT89C8T&gtm=45be6c21v873651601za200zb869737875zd869737875xf1&_p=1796583849513&gcd=13l3l3l3l1l1&npa=0&dma=0&gdid=dYWJhMj&_eu=AEAAAAQ&ae=a&cid=869293336.1796583851&frm=0&ngs=1&pscdl=noapi&rcb=14&sr=1280x720&uaa=x86&uab=64&uafvl=HeadlessChrome%3B153.0.8010.12%7CNot_A%2520Brand%3B8.0.0.0%7CChromium%3B153.0.8010.12&uam=&uamb=0&uap=Windows&uapv=10.0&uaw=0&ul=en-us&_s=2&tag_exp=115938465~115938468~118012008~120213116~120385422~123322203~124324574~124324582~124689246~124706730~124706738&sid=1796583851&sct=1&seg=0&dl=https%3A%2F%2Fwww.siriusxm.com%2Fsports%2Fcollege-football&dt=Today%27s%20College%20Football%20Games%3A%20Listen%20Live%20on%20SiriusXM&_tu=AAI&en=scroll&epn.percent_scrolled=90&_et=28&tfd=4190",
-    "status": 204,
     "content_type": "text/plain",
     "length": 0
   },
   {
-    "url": "https://www.google.com/ccm/collect?rcb=14&frm=0&apvc=0&auid=815173437.1796583851&dt=Today%27s%20College%20Football%20Games%3A%20Listen%20Live%20on%20SiriusXM&tid=AW-1066622487&en=page_view&dl=https%3A%2F%2Fwww.siriusxm.com%2Fsports%2Fcollege-football&scrsrc=www.googletagmanager.com&rnd=1918314168.1796583851&navt=n&npa=0&did=dYWJhMj&gdid=dYWJhMj&_tu=AAI&gtm=45be6c21v873651601za208zb869737875zd869737875xecxf1&gcd=13l3l3l3l1l1&dma=0&tag_exp=115938465~115938468~118012008~120213116~120385422~123322203~124324574~124324582~124689246~124706730~124706738&tft=1796583852829&tfd=4210&tids=AW-1066622487&fmt=8",
+    "url": "https://www.facebook.com/tr/",
     "status": 200,
-    "content_type": null,
+    "content_type": "text/plain",
     "length": 0
   },
   {
-    "url": "https://www.google.com/pagead/1p-user-list/1066622487/?random=1796583852771&cv=11&fst=1796583600000&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6c21v873651601za208zb869737875zd869737875xecxf1&gcd=13l3l3l3l1l1&dma=0&tag_exp=115938465~115938468~118012008~120213116~120385422~123322203~124324574~124324582~124689246~124706730~124706738&u_w=1280&u_h=720&url=https%3A%2F%2Fwww.siriusxm.com%2Fsports%2Fcollege-football&rcb=14&frm=0&tiba=Today%27s%20College%20Football%20Games%3A%20Listen%20Live%20on%20SiriusXM&did=dYWJhMj&gdid=dYWJhMj&hn=www.googleadservices.com&rdp=0&npa=0&pscdl=noapi&auid=815173437.1796583851&uaa=x86&uab=64&uafvl=HeadlessChrome%3B153.0.8010.12%7CNot_A%2520Brand%3B8.0.0.0%7CChromium%3B153.0.8010.12&uamb=0&uam=&uap=Windows&uapv=10.0&uaw=0&_tu=AAI&data=event%3Dgtag.config&ept=9&rfmt=3&fmt=3&is_vtc=1&cid=CAQS4QEAogo4dZ8tG21OaRyX-vICkoJlW_cNa-5k1w90CkDxirtb-tOoCCu50QBGG2XoGwIRuIO7BHVZMmbBcSagn9buc0L2egUPJ0Ja2KvyYfClbX1gPKrm_li5uLI7dEIXa3-LEM8z6P_5Uw_J2tjsymtWHE0UzpS-KaB1LE1OWw2R2vbULbL0bWkZyTy-H9HhJ80Ig2jsrzOdm9ObZrmMWUByiGVnUWVm7IglarYF13b5YnpZLcKTlrKl71dz31gjaL1XsjqfKCyZQnqejK0B6UTxRu3XGFT-Ba7_nowZmm6jD3s&random=1410377941&rmt_tld=0&ipr=y",
-    "status": 200,
-    "content_type": "image/gif",
-    "length": 0
-  },
-  {
-    "url": "https://browser-intake-datadoghq.com/api/v2/rum?ddsource=browser&ddtags=sdk_version%3A5.35.1%2Capi%3Afetch%2Cenv%3Aproddelv%2Cservice%3Asxm-cecm-web-www%2Cversion%3Arelease%2FMX_6800&dd-api-key=pub2efebd86de973d3161e20023ac07e68a&dd-evp-origin-version=5.35.1&dd-evp-origin=browser&dd-request-id=0cd12102-cbf4-4c73-8083-bc20600211ca&batch_time=1796583852884",
+    "url": "https://browser-intake-datadoghq.com/api/v2/rum?ddsource=browser&ddtags=sdk_version%3A5.35.1%2Capi%3Afetch%2Cenv%3Aproddelv%2Cservice%3Asxm-cecm-web-www%2Cversion%3Arelease%2FMX_6800&dd-api-key=pub2efebd86de973d3161e20023ac07e68a&dd-evp-origin-version=5.35.1&dd-evp-origin=browser&dd-request-id=f232adec-9749-4bc6-b269-5e918db614a2&batch_time=1796689249215",
     "status": 202,
     "content_type": "application/json",
     "length": 53
   },
   {
-    "url": "https://t.co/i/adsct?bci=4&cv=100%261&dv=UTC%26en-US%26Google%20Inc.%26Linux%20x86_64%26255%261280%26720%262%2624%261280%26720%260%26na%261&eci=2&event_id=4e9ebe25-9198-4a3a-a7eb-4b800db162c4&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Dec%2010%20-%2016%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=b5dc5350-cda0-4539-ad7e-4a203b109a15&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_ch_pv=10.0&tw_document_href=https%3A%2F%2Fwww.siriusxm.com%2Fsports%2Fcollege-football&tw_engaged_ms=3712&tw_iframe_status=0&tw_pid_src=1&tw_session_count=1&tw_session_id=1796583850187-374942154&twpid=tw.1796583850187.359209476228705538&txn_id=o37dn&type=javascript&version=2.4.12",
+    "url": "https://browser-intake-datadoghq.com/api/v2/rum?ddsource=browser&ddtags=sdk_version%3A5.35.1%2Capi%3Afetch%2Cenv%3Aproddelv%2Cservice%3Asxm-cecm-web-www%2Cversion%3Arelease%2FMX_6800&dd-api-key=pub2efebd86de973d3161e20023ac07e68a&dd-evp-origin-version=5.35.1&dd-evp-origin=browser&dd-request-id=d32b451b-d766-4a3a-86f7-bf0bb1721f8b&batch_time=1796689249209",
+    "status": 202,
+    "content_type": "application/json",
+    "length": 53
+  },
+  {
+    "url": "https://t.co/i/adsct?bci=4&cv=100%261&dv=UTC%26en-US%26Google%20Inc.%26Linux%20x86_64%26255%261280%26720%262%2624%261280%26720%260%26na%261&eci=2&event_id=78cd932a-1087-46d0-94f7-9399af24d5fe&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Dec%2010%20-%2016%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=0daaba88-ede7-4871-ba6d-8c55c48fffcf&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_ch_pv=10.0&tw_document_href=https%3A%2F%2Fwww.siriusxm.com%2Fsports%2Fcollege-football&tw_engaged_ms=3813&tw_iframe_status=0&tw_pid_src=1&tw_session_count=1&tw_session_id=1796689246366-47461991&twpid=tw.1796689246366.103472172545563901&txn_id=o37dn&type=javascript&version=2.4.12",
+    "status": 200,
+    "content_type": "image/gif;charset=utf-8",
+    "length": 0
+  },
+  {
+    "url": "https://analytics.twitter.com/i/adsct?bci=4&cv=100%261&dv=UTC%26en-US%26Google%20Inc.%26Linux%20x86_64%26255%261280%26720%262%2624%261280%26720%260%26na%261&eci=2&event_id=78cd932a-1087-46d0-94f7-9399af24d5fe&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Dec%2010%20-%2016%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=0daaba88-ede7-4871-ba6d-8c55c48fffcf&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_ch_pv=10.0&tw_document_href=https%3A%2F%2Fwww.siriusxm.com%2Fsports%2Fcollege-football&tw_engaged_ms=3813&tw_iframe_status=0&tw_pid_src=1&tw_session_count=1&tw_session_id=1796689246366-47461991&twpid=tw.1796689246366.103472172545563901&txn_id=o37dn&type=javascript&version=2.4.12",
     "status": 200,
     "content_type": "image/gif;charset=utf-8",
     "length": 0
@@ -1530,43 +1530,37 @@
     "length": 0
   },
   {
-    "url": "https://analytics.twitter.com/i/adsct?bci=4&cv=100%261&dv=UTC%26en-US%26Google%20Inc.%26Linux%20x86_64%26255%261280%26720%262%2624%261280%26720%260%26na%261&eci=2&event_id=4e9ebe25-9198-4a3a-a7eb-4b800db162c4&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Dec%2010%20-%2016%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=b5dc5350-cda0-4539-ad7e-4a203b109a15&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_ch_pv=10.0&tw_document_href=https%3A%2F%2Fwww.siriusxm.com%2Fsports%2Fcollege-football&tw_engaged_ms=3712&tw_iframe_status=0&tw_pid_src=1&tw_session_count=1&tw_session_id=1796583850187-374942154&twpid=tw.1796583850187.359209476228705538&txn_id=o37dn&type=javascript&version=2.4.12",
+    "url": "https://smetrics.siriusxm.com/b/ss/sxmr.prod/1/JS-2.27.0-LGU4/s05680907932798?AQB=1&ndh=1&pf=1&t=8%2F11%2F2026%200%3A20%3A50%202%200&mid=77976185627842768858804708773911694344&aamlh=9&ce=UTF-8&pageName=www%3Asports%3Acollege-football&g=https%3A%2F%2Fwww.siriusxm.com%2Fsports%2Fcollege-football&cc=USD&events=event3&c6=www%3Asports%3Acollege-football&c7=filter%20games%20by%20date&c8=www%3Asports%3Acollege-football%20%7C%20filter%20games%20by%20date&c9=contextualComponent&c10=www%3Asports%3Acollege-football%20%7C%20filter%20games%20by%20date%20%7C%20contextualComponent&v10=www%3Asports%3Acollege-football&pe=lnk_o&pev2=filter%20games%20by%20date&s=1280x720&c=24&j=1.6&v=N&k=Y&bw=1280&bh=720&mcorgid=AA6F3BC75245B3970A490D4D%40AdobeOrg&lrt=301&AQE=1",
     "status": 200,
     "content_type": "image/gif;charset=utf-8",
     "length": 0
   },
   {
-    "url": "https://smetrics.siriusxm.com/b/ss/sxmr.prod/1/JS-2.27.0-LGU4/s07765071857716?AQB=1&ndh=1&pf=1&t=6%2F11%2F2026%2019%3A4%3A13%200%200&mid=23642755024344460626888948192783192261&aamlh=7&ce=UTF-8&pageName=www%3Asports%3Acollege-football&g=https%3A%2F%2Fwww.siriusxm.com%2Fsports%2Fcollege-football&cc=USD&events=event3&c6=www%3Asports%3Acollege-football&c7=filter%20games%20by%20date&c8=www%3Asports%3Acollege-football%20%7C%20filter%20games%20by%20date&c9=contextualComponent&c10=www%3Asports%3Acollege-football%20%7C%20filter%20games%20by%20date%20%7C%20contextualComponent&v10=www%3Asports%3Acollege-football&pe=lnk_o&pev2=filter%20games%20by%20date&s=1280x720&c=24&j=1.6&v=N&k=Y&bw=1280&bh=720&mcorgid=AA6F3BC75245B3970A490D4D%40AdobeOrg&lrt=123&AQE=1",
-    "status": 200,
-    "content_type": "image/gif;charset=utf-8",
-    "length": 0
-  },
-  {
-    "url": "https://ingest.quantummetric.com/horizon/siriusxm?T=B&u=https%3A%2F%2Fwww.siriusxm.com%2Fsports%2Fcollege-football&t=1796583850408&v=1796583853913&H=aab1156b4d297ab206cc7ba2&s=73f7b5bd291a4dda83ff186774edb7c1&P=2&N=2&S=1889&b=35277&z=1",
+    "url": "https://ingest.quantummetric.com/horizon/siriusxm?T=B&u=https%3A%2F%2Fwww.siriusxm.com%2Fsports%2Fcollege-football&t=1796689246594&v=1796689250101&H=5f4d176b3485f610300cfbf3&s=9cf3138333a747049dea9f9efe0fe54b&N=2&Q=2&S=1732&b=12446&z=1",
     "status": 200,
     "content_type": "application/json",
     "length": 0
   },
   {
-    "url": "https://ingest.quantummetric.com/horizon/siriusxm?T=B&u=https%3A%2F%2Fwww.siriusxm.com%2Fsports%2Fcollege-football&t=1796583850408&v=1796583853914&H=aab1156b4d297ab206cc7ba2&s=73f7b5bd291a4dda83ff186774edb7c1&N=2&Q=2&S=2382&b=11671&z=1",
+    "url": "https://ingest.quantummetric.com/horizon/siriusxm?T=B&u=https%3A%2F%2Fwww.siriusxm.com%2Fsports%2Fcollege-football&t=1796689246594&v=1796689250100&H=5f4d176b3485f610300cfbf3&s=9cf3138333a747049dea9f9efe0fe54b&P=2&N=2&S=850&b=60958&z=1",
     "status": 200,
     "content_type": "application/json",
     "length": 0
   },
   {
-    "url": "https://t.co/i/adsct?bci=4&cv=100%261&dv=UTC%26en-US%26Google%20Inc.%26Linux%20x86_64%26255%261280%26720%262%2624%261280%26720%260%26na%261&eci=2&event_id=2bb3946d-282f-4266-9328-5bae891c1987&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Deny%20Non-Essential%20Cookies%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=b5dc5350-cda0-4539-ad7e-4a203b109a15&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_ch_pv=10.0&tw_document_href=https%3A%2F%2Fwww.siriusxm.com%2Fsports%2Fcollege-football&tw_engaged_ms=5117&tw_iframe_status=0&tw_pid_src=1&tw_session_count=1&tw_session_id=1796583850187-374942154&twpid=tw.1796583850187.359209476228705538&txn_id=o37dn&type=javascript&version=2.4.12",
+    "url": "https://t.co/i/adsct?bci=4&cv=100%261&dv=UTC%26en-US%26Google%20Inc.%26Linux%20x86_64%26255%261280%26720%262%2624%261280%26720%260%26na%261&eci=2&event_id=9fa6327d-6764-4b03-a1fe-06a237c337dc&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Deny%20Non-Essential%20Cookies%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=0daaba88-ede7-4871-ba6d-8c55c48fffcf&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_ch_pv=10.0&tw_document_href=https%3A%2F%2Fwww.siriusxm.com%2Fsports%2Fcollege-football&tw_engaged_ms=5163&tw_iframe_status=0&tw_pid_src=1&tw_session_count=1&tw_session_id=1796689246366-47461991&twpid=tw.1796689246366.103472172545563901&txn_id=o37dn&type=javascript&version=2.4.12",
     "status": 200,
     "content_type": "image/gif;charset=utf-8",
     "length": 0
   },
   {
-    "url": "https://analytics.twitter.com/i/adsct?bci=4&cv=100%261&dv=UTC%26en-US%26Google%20Inc.%26Linux%20x86_64%26255%261280%26720%262%2624%261280%26720%260%26na%261&eci=2&event_id=2bb3946d-282f-4266-9328-5bae891c1987&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Deny%20Non-Essential%20Cookies%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=b5dc5350-cda0-4539-ad7e-4a203b109a15&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_ch_pv=10.0&tw_document_href=https%3A%2F%2Fwww.siriusxm.com%2Fsports%2Fcollege-football&tw_engaged_ms=5117&tw_iframe_status=0&tw_pid_src=1&tw_session_count=1&tw_session_id=1796583850187-374942154&twpid=tw.1796583850187.359209476228705538&txn_id=o37dn&type=javascript&version=2.4.12",
+    "url": "https://analytics.twitter.com/i/adsct?bci=4&cv=100%261&dv=UTC%26en-US%26Google%20Inc.%26Linux%20x86_64%26255%261280%26720%262%2624%261280%26720%260%26na%261&eci=2&event_id=9fa6327d-6764-4b03-a1fe-06a237c337dc&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Deny%20Non-Essential%20Cookies%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=0daaba88-ede7-4871-ba6d-8c55c48fffcf&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_ch_pv=10.0&tw_document_href=https%3A%2F%2Fwww.siriusxm.com%2Fsports%2Fcollege-football&tw_engaged_ms=5163&tw_iframe_status=0&tw_pid_src=1&tw_session_count=1&tw_session_id=1796689246366-47461991&twpid=tw.1796689246366.103472172545563901&txn_id=o37dn&type=javascript&version=2.4.12",
     "status": 200,
     "content_type": "image/gif;charset=utf-8",
     "length": 0
   },
   {
-    "url": "https://smetrics.siriusxm.com/b/ss/sxmr.prod/1/JS-2.27.0-LGU4/s09690207121432?AQB=1&ndh=1&pf=1&t=6%2F11%2F2026%2019%3A4%3A15%200%200&mid=23642755024344460626888948192783192261&aamlh=7&ce=UTF-8&pageName=www%3Asports%3Acollege-football&g=https%3A%2F%2Fwww.siriusxm.com%2Fsports%2Fcollege-football&cc=USD&events=event3&c6=www%3Asports%3Acollege-football&c7=Deny%20Non-Essential%20Cookies&c8=www%3Asports%3Acollege-football%20%7C%20Deny%20Non-Essential%20Cookies&c9=OneTrust%20Banner&c10=www%3Asports%3Acollege-football%20%7C%20Deny%20Non-Essential%20Cookies%20%7C%20OneTrust%20Banner&v10=www%3Asports%3Acollege-football&pe=lnk_o&pev2=Deny%20Non-Essential%20Cookies&c.&a.&activitymap.&page=www%3Asports%3Acollege-football&link=Deny%20Non-Essential%20Cookies&region=onetrust-button-group&pageIDType=1&.activitymap&.a&.c&pid=www%3Asports%3Acollege-football&pidt=1&oid=Deny%20Non-Essential%20Cookies&oidt=3&ot=SUBMIT&s=1280x720&c=24&j=1.6&v=N&k=Y&bw=1280&bh=720&mcorgid=AA6F3BC75245B3970A490D4D%40AdobeOrg&lrt=54&AQE=1",
+    "url": "https://smetrics.siriusxm.com/b/ss/sxmr.prod/1/JS-2.27.0-LGU4/s05153946380453?AQB=1&ndh=1&pf=1&t=8%2F11%2F2026%200%3A20%3A51%202%200&mid=77976185627842768858804708773911694344&aamlh=9&ce=UTF-8&pageName=www%3Asports%3Acollege-football&g=https%3A%2F%2Fwww.siriusxm.com%2Fsports%2Fcollege-football&cc=USD&events=event3&c6=www%3Asports%3Acollege-football&c7=Deny%20Non-Essential%20Cookies&c8=www%3Asports%3Acollege-football%20%7C%20Deny%20Non-Essential%20Cookies&c9=OneTrust%20Banner&c10=www%3Asports%3Acollege-football%20%7C%20Deny%20Non-Essential%20Cookies%20%7C%20OneTrust%20Banner&v10=www%3Asports%3Acollege-football&pe=lnk_o&pev2=Deny%20Non-Essential%20Cookies&c.&a.&activitymap.&page=www%3Asports%3Acollege-football&link=Deny%20Non-Essential%20Cookies&region=onetrust-button-group&pageIDType=1&.activitymap&.a&.c&pid=www%3Asports%3Acollege-football&pidt=1&oid=Deny%20Non-Essential%20Cookies&oidt=3&ot=SUBMIT&s=1280x720&c=24&j=1.6&v=N&k=Y&bw=1280&bh=720&mcorgid=AA6F3BC75245B3970A490D4D%40AdobeOrg&lrt=58&AQE=1",
     "status": 200,
     "content_type": "image/gif;charset=utf-8",
     "length": 0
@@ -1578,91 +1572,49 @@
     "length": 0
   },
   {
-    "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-GCXHT89C8T&gtm=45be6c21v873651601za208zb869737875zd869737875xf1&_p=1796583849513&gcd=13l3l3l3l1l1&npa=0&dma=0&gdid=dYWJhMj&_eu=AAACAAQ&cid=869293336.1796583851&frm=0&ngs=1&pscdl=noapi&rcb=14&sr=1280x720&uaa=x86&uab=64&uafvl=HeadlessChrome%3B153.0.8010.12%7CNot_A%2520Brand%3B8.0.0.0%7CChromium%3B153.0.8010.12&uam=&uamb=0&uap=Windows&uapv=10.0&uaw=0&ul=en-us&_s=3&tag_exp=115938465~115938468~118012008~120213116~120385422~123322203~124324574~124324582~124689246~124706730~124706738&sid=1796583851&sct=1&seg=1&dl=https%3A%2F%2Fwww.siriusxm.com%2Fsports%2Fcollege-football&dt=Today%27s%20College%20Football%20Games%3A%20Listen%20Live%20on%20SiriusXM&_tu=AAI&en=page_view&_ee=1&_et=1757&tfd=6781",
+    "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-GCXHT89C8T&gtm=45be6c70h2v873651601za208zb869737875zd869737875xf1&_p=1796689246082&gcd=13l3l3l3l1l1&npa=0&dma=0&gdid=dYWJhMj&_eu=AAACAAQ&cid=2106605531.1796689248&frm=0&ngs=1&pscdl=noapi&rcb=19&sr=1280x720&uaa=x86&uab=64&uafvl=HeadlessChrome%3B153.0.8010.12%7CNot_A%2520Brand%3B8.0.0.0%7CChromium%3B153.0.8010.12&uam=&uamb=0&uap=Windows&uapv=10.0&uaw=0&ul=en-us&_s=3&tag_exp=115938466~115938468~117776795~118131809~120213116~120385423~123322203~124324574~124324582&sid=1796689247&sct=1&seg=1&dl=https%3A%2F%2Fwww.siriusxm.com%2Fsports%2Fcollege-football&dt=Today%27s%20College%20Football%20Games%3A%20Listen%20Live%20on%20SiriusXM&_tu=AAI&en=page_view&_ee=1&_et=1230&tfd=6607",
     "status": 204,
     "content_type": "text/plain",
     "length": 0
   },
   {
-    "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-GCXHT89C8T&gtm=45be6c21v873651601za208zb869737875zd869737875xf1&_p=1796583849513&gcs=G100&gcd=13m3m3m3m5l1&npa=1&dma_cps=-&dma=0&gdid=dYWJhMj&_eu=AAAC&cid=1755159160.1796583855&frm=0&ngs=1&pscdl=denied&rcb=14&sr=1280x720&uaa=x86&uab=64&uafvl=HeadlessChrome%3B153.0.8010.12%7CNot_A%2520Brand%3B8.0.0.0%7CChromium%3B153.0.8010.12&uam=&uamb=0&uap=Windows&uapv=10.0&uaw=0&ul=en-us&_s=4&tag_exp=115938465~115938468~118012008~120213116~120385422~123322203~124324574~124324582~124689246~124706730~124706738&sid=1796583855&sct=1&seg=0&dl=https%3A%2F%2Fwww.siriusxm.com%2Fsports%2Fcollege-football&dt=Today%27s%20College%20Football%20Games%3A%20Listen%20Live%20on%20SiriusXM&_tu=AAI&en=page_view&_fv=1&_nsi=1&_ss=1&_ee=1&tfd=6783",
+    "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-GCXHT89C8T&gtm=45be6c70h2v873651601za208zb869737875zd869737875xf1&_p=1796689246082&gcs=G100&gcd=13m3m3m3m5l1&npa=1&dma_cps=-&dma=0&gdid=dYWJhMj&_eu=AAAC&cid=258384299.1796689252&frm=0&ngs=1&pscdl=denied&rcb=19&sr=1280x720&uaa=x86&uab=64&uafvl=HeadlessChrome%3B153.0.8010.12%7CNot_A%2520Brand%3B8.0.0.0%7CChromium%3B153.0.8010.12&uam=&uamb=0&uap=Windows&uapv=10.0&uaw=0&ul=en-us&_s=4&tag_exp=115938466~115938468~117776795~118131809~120213116~120385423~123322203~124324574~124324582&sid=1796689251&sct=1&seg=0&dl=https%3A%2F%2Fwww.siriusxm.com%2Fsports%2Fcollege-football&dt=Today%27s%20College%20Football%20Games%3A%20Listen%20Live%20on%20SiriusXM&_tu=AAI&en=page_view&_fv=1&_nsi=1&_ss=1&_ee=1&tfd=6608",
     "status": 204,
     "content_type": "text/plain",
     "length": 0
   },
   {
-    "url": "https://pagead2.googlesyndication.com/ccm/collect?rcb=14&frm=0&apvc=0&tid=AW-1066622487&en=page_view&dl=https%3A%2F%2Fwww.siriusxm.com%2Fsports%2Fcollege-football&scrsrc=www.googletagmanager.com&rnd=1918314168.1796583851&navt=n&npa=1&did=dYWJhMj&gdid=dYWJhMj&_tu=AAI&gtm=45be6c21v873651601za208zb869737875zd869737875xecxf1&gcs=G100&gcd=13m3m3m3m5l1&dma_cps=-&dma=0&tag_exp=115938465~115938468~118012008~120213116~120385422~123322203~124324574~124324582~124689246~124706730~124706738&tft=1796583855412&tfd=6794&tids=AW-1066622487&fmt=8",
+    "url": "https://pagead2.googlesyndication.com/ccm/collect?rcb=19&frm=0&apvc=0&tid=AW-1066622487&en=page_view&dl=https%3A%2F%2Fwww.siriusxm.com%2Fsports%2Fcollege-football&scrsrc=www.googletagmanager.com&rnd=1184130409.1796689247&navt=n&npa=1&did=dYWJhMj&gdid=dYWJhMj&_tu=AAI&gtm=45be6c70h2v873651601za208zb869737875zd869737875xecxf1&gcs=G100&gcd=13m3m3m3m5l1&dma_cps=-&dma=0&tag_exp=115938466~115938468~117776795~118131809~120213116~120385423~123322203~124324574~124324582&tft=1796689251604&tfd=6618&tids=AW-1066622487&fmt=8",
     "status": 200,
     "content_type": null,
     "length": 0
   },
   {
-    "url": "https://browser-intake-datadoghq.com/api/v2/rum?ddsource=browser&ddtags=sdk_version%3A5.35.1%2Capi%3Afetch%2Cenv%3Aproddelv%2Cservice%3Asxm-cecm-web-www%2Cversion%3Arelease%2FMX_6800&dd-api-key=pub2efebd86de973d3161e20023ac07e68a&dd-evp-origin-version=5.35.1&dd-evp-origin=browser&dd-request-id=8f0bcb6d-22f5-466d-8d3e-33a653c04943&batch_time=1796583855460",
+    "url": "https://browser-intake-datadoghq.com/api/v2/rum?ddsource=browser&ddtags=sdk_version%3A5.35.1%2Capi%3Afetch%2Cenv%3Aproddelv%2Cservice%3Asxm-cecm-web-www%2Cversion%3Arelease%2FMX_6800&dd-api-key=pub2efebd86de973d3161e20023ac07e68a&dd-evp-origin-version=5.35.1&dd-evp-origin=browser&dd-request-id=f12b7300-cd2b-4424-9bd2-0bcb5293ef9b&batch_time=1796689251619",
     "status": 202,
     "content_type": "application/json",
     "length": 53
   },
   {
-    "url": "https://siriusxmradioinc.us-6.evergage.com/api2/event/prod_us?event=eyJpbnRlcmFjdGlvbiI6eyJuYW1lIjoiU2FsZXNmbG93IERhdGEgQ2FwdHVyZSJ9LCJ1c2VyIjp7ImF0dHJpYnV0ZXMiOnt9LCJpZGVudGl0aWVzIjp7fSwiYW5vbnltb3VzSWQiOiJlZWFkOWRiN2Y3MWY5Njk2In0sInNvdXJjZSI6eyJwYWdlVHlwZSI6IkxlYWd1ZSBQYWdlIiwidXJsIjoiaHR0cHM6Ly93d3cuc2lyaXVzeG0uY29tL3Nwb3J0cy9jb2xsZWdlLWZvb3RiYWxsIiwidXJsUmVmZXJyZXIiOiIiLCJjaGFubmVsIjoiV2ViIiwiYmVhY29uVmVyc2lvbiI6MTYsImNvbmZpZ1ZlcnNpb24iOiI0MDAiLCJjb250ZW50Wm9uZXMiOltdfSwiY29uc2VudHMiOltdLCJhY2NvdW50Ijp7fSwicGVyZm9ybWFuY2UiOnsic2RrUGFyc2VUaW1lIjo1LCJzZGtMb2FkVGltZSI6NDZ9LCJfdG9vbHNFdmVudExpbmtJZCI6Ijg3MzcwMTk0NTA2NDQxODkiLCJleHBsYWluIjp0cnVlfQ%3D%3D",
+    "url": "https://siriusxmradioinc.us-6.evergage.com/api2/event/prod_us?event=eyJpbnRlcmFjdGlvbiI6eyJuYW1lIjoiU2FsZXNmbG93IERhdGEgQ2FwdHVyZSJ9LCJ1c2VyIjp7ImF0dHJpYnV0ZXMiOnt9LCJpZGVudGl0aWVzIjp7fSwiYW5vbnltb3VzSWQiOiI2NWEyYzI2NWMxZjY3M2M3In0sInNvdXJjZSI6eyJwYWdlVHlwZSI6IkxlYWd1ZSBQYWdlIiwidXJsIjoiaHR0cHM6Ly93d3cuc2lyaXVzeG0uY29tL3Nwb3J0cy9jb2xsZWdlLWZvb3RiYWxsIiwidXJsUmVmZXJyZXIiOiIiLCJjaGFubmVsIjoiV2ViIiwiYmVhY29uVmVyc2lvbiI6MTYsImNvbmZpZ1ZlcnNpb24iOiI0MDAiLCJjb250ZW50Wm9uZXMiOltdfSwiY29uc2VudHMiOltdLCJhY2NvdW50Ijp7fSwicGVyZm9ybWFuY2UiOnsic2RrUGFyc2VUaW1lIjozLCJzZGtMb2FkVGltZSI6MTM2fSwiX3Rvb2xzRXZlbnRMaW5rSWQiOiI1OTk4MjI1MDU1MDI3MDg3IiwiZXhwbGFpbiI6dHJ1ZX0%3D",
     "status": 200,
     "content_type": "application/json;charset=UTF-8",
     "length": 137
   },
   {
-    "url": "https://browser-intake-datadoghq.com/api/v2/rum?ddsource=browser&ddtags=sdk_version%3A5.35.1%2Capi%3Afetch%2Cenv%3Aproddelv%2Cservice%3Asxm-cecm-web-www%2Cversion%3Arelease%2FMX_6800&dd-api-key=pub2efebd86de973d3161e20023ac07e68a&dd-evp-origin-version=5.35.1&dd-evp-origin=browser&dd-request-id=8de52e96-648c-48bf-80a0-49ab82ae5a2a&batch_time=1796583856298",
+    "url": "https://browser-intake-datadoghq.com/api/v2/rum?ddsource=browser&ddtags=sdk_version%3A5.35.1%2Capi%3Afetch%2Cenv%3Aproddelv%2Cservice%3Asxm-cecm-web-www%2Cversion%3Arelease%2FMX_6800&dd-api-key=pub2efebd86de973d3161e20023ac07e68a&dd-evp-origin-version=5.35.1&dd-evp-origin=browser&dd-request-id=9b56d193-3a8e-49d7-a707-b962bdd429ff&batch_time=1796689252526",
     "status": 202,
     "content_type": "application/json",
     "length": 53
   },
   {
-    "url": "https://analytics.twitter.com/i/adsct?bci=4&cv=100%261&dv=UTC%26en-US%26Google%20Inc.%26Linux%20x86_64%26255%261280%26720%262%2624%261280%26720%260%26na%261&eci=2&event_id=b028d054-3f63-4a91-9ff5-48fdc29db6c9&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Dec%2010%20-%2016%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=b5dc5350-cda0-4539-ad7e-4a203b109a15&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_ch_pv=10.0&tw_document_href=https%3A%2F%2Fwww.siriusxm.com%2Fsports%2Fcollege-football&tw_engaged_ms=6578&tw_iframe_status=0&tw_pid_src=1&tw_session_count=1&tw_session_id=1796583850187-374942154&twpid=tw.1796583850187.359209476228705538&txn_id=o37dn&type=javascript&version=2.4.12",
+    "url": "https://analytics.twitter.com/i/adsct?bci=4&cv=100%261&dv=UTC%26en-US%26Google%20Inc.%26Linux%20x86_64%26255%261280%26720%262%2624%261280%26720%260%26na%261&eci=2&event_id=9f078f38-b133-45ea-93cc-db813b1c0434&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Dec%2010%20-%2016%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=0daaba88-ede7-4871-ba6d-8c55c48fffcf&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_ch_pv=10.0&tw_document_href=https%3A%2F%2Fwww.siriusxm.com%2Fsports%2Fcollege-football&tw_engaged_ms=6581&tw_iframe_status=0&tw_pid_src=1&tw_session_count=1&tw_session_id=1796689246366-47461991&twpid=tw.1796689246366.103472172545563901&txn_id=o37dn&type=javascript&version=2.4.12",
     "status": 200,
     "content_type": "image/gif;charset=utf-8",
     "length": 0
   },
   {
-    "url": "https://t.co/i/adsct?bci=4&cv=100%261&dv=UTC%26en-US%26Google%20Inc.%26Linux%20x86_64%26255%261280%26720%262%2624%261280%26720%260%26na%261&eci=2&event_id=b028d054-3f63-4a91-9ff5-48fdc29db6c9&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Dec%2010%20-%2016%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=b5dc5350-cda0-4539-ad7e-4a203b109a15&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_ch_pv=10.0&tw_document_href=https%3A%2F%2Fwww.siriusxm.com%2Fsports%2Fcollege-football&tw_engaged_ms=6578&tw_iframe_status=0&tw_pid_src=1&tw_session_count=1&tw_session_id=1796583850187-374942154&twpid=tw.1796583850187.359209476228705538&txn_id=o37dn&type=javascript&version=2.4.12",
-    "status": 200,
-    "content_type": "image/gif;charset=utf-8",
-    "length": 0
-  },
-  {
-    "url": "https://www.facebook.com/tr/",
-    "status": 200,
-    "content_type": "text/plain",
-    "length": 0
-  },
-  {
-    "url": "https://smetrics.siriusxm.com/b/ss/sxmr.prod/1/JS-2.27.0-LGU4/s08472566414834?AQB=1&ndh=1&pf=1&t=6%2F11%2F2026%2019%3A4%3A16%200%200&mid=23642755024344460626888948192783192261&aamlh=7&ce=UTF-8&pageName=www%3Asports%3Acollege-football&g=https%3A%2F%2Fwww.siriusxm.com%2Fsports%2Fcollege-football&cc=USD&events=event3&c6=www%3Asports%3Acollege-football&c7=filter%20games%20by%20date&c8=www%3Asports%3Acollege-football%20%7C%20filter%20games%20by%20date&c9=contextualComponent&c10=www%3Asports%3Acollege-football%20%7C%20filter%20games%20by%20date%20%7C%20contextualComponent&v10=www%3Asports%3Acollege-football&pe=lnk_o&pev2=filter%20games%20by%20date&s=1280x720&c=24&j=1.6&v=N&k=Y&bw=1280&bh=720&mcorgid=AA6F3BC75245B3970A490D4D%40AdobeOrg&lrt=100&AQE=1",
-    "status": 200,
-    "content_type": "image/gif;charset=utf-8",
-    "length": 0
-  },
-  {
-    "url": "https://ingest.quantummetric.com/horizon/siriusxm?T=B&u=https%3A%2F%2Fwww.siriusxm.com%2Fsports%2Fcollege-football&t=1796583850408&v=1796583857415&H=aab1156b4d297ab206cc7ba2&s=73f7b5bd291a4dda83ff186774edb7c1&N=3&Q=2&S=14053&b=5137&z=1",
-    "status": 200,
-    "content_type": "application/json",
-    "length": 0
-  },
-  {
-    "url": "https://ingest.quantummetric.com/horizon/siriusxm?T=B&u=https%3A%2F%2Fwww.siriusxm.com%2Fsports%2Fcollege-football&t=1796583850408&v=1796583857414&H=aab1156b4d297ab206cc7ba2&s=73f7b5bd291a4dda83ff186774edb7c1&P=3&N=3&S=37166&b=12664&z=1",
-    "status": 200,
-    "content_type": "application/json",
-    "length": 0
-  },
-  {
-    "url": "https://t.co/i/adsct?bci=4&cv=100%261&dv=UTC%26en-US%26Google%20Inc.%26Linux%20x86_64%26255%261280%26720%262%2624%261280%26720%260%26na%261&eci=2&event_id=d69bb2ff-1fe2-44c6-8e88-f7be955954ba&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Dec%2010%20-%2016%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=b5dc5350-cda0-4539-ad7e-4a203b109a15&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_ch_pv=10.0&tw_document_href=https%3A%2F%2Fwww.siriusxm.com%2Fsports%2Fcollege-football&tw_engaged_ms=7928&tw_iframe_status=0&tw_pid_src=1&tw_session_count=1&tw_session_id=1796583850187-374942154&twpid=tw.1796583850187.359209476228705538&txn_id=o37dn&type=javascript&version=2.4.12",
-    "status": 200,
-    "content_type": "image/gif;charset=utf-8",
-    "length": 0
-  },
-  {
-    "url": "https://analytics.twitter.com/i/adsct?bci=4&cv=100%261&dv=UTC%26en-US%26Google%20Inc.%26Linux%20x86_64%26255%261280%26720%262%2624%261280%26720%260%26na%261&eci=2&event_id=d69bb2ff-1fe2-44c6-8e88-f7be955954ba&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Dec%2010%20-%2016%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=b5dc5350-cda0-4539-ad7e-4a203b109a15&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_ch_pv=10.0&tw_document_href=https%3A%2F%2Fwww.siriusxm.com%2Fsports%2Fcollege-football&tw_engaged_ms=7928&tw_iframe_status=0&tw_pid_src=1&tw_session_count=1&tw_session_id=1796583850187-374942154&twpid=tw.1796583850187.359209476228705538&txn_id=o37dn&type=javascript&version=2.4.12",
-    "status": 200,
-    "content_type": "image/gif;charset=utf-8",
-    "length": 0
-  },
-  {
-    "url": "https://smetrics.siriusxm.com/b/ss/sxmr.prod/1/JS-2.27.0-LGU4/s03155225327802?AQB=1&ndh=1&pf=1&t=6%2F11%2F2026%2019%3A4%3A18%200%200&mid=23642755024344460626888948192783192261&aamlh=7&ce=UTF-8&pageName=www%3Asports%3Acollege-football&g=https%3A%2F%2Fwww.siriusxm.com%2Fsports%2Fcollege-football&cc=USD&events=event3&c6=www%3Asports%3Acollege-football&c7=filter%20games%20by%20date&c8=www%3Asports%3Acollege-football%20%7C%20filter%20games%20by%20date&c9=contextualComponent&c10=www%3Asports%3Acollege-football%20%7C%20filter%20games%20by%20date%20%7C%20contextualComponent&v10=www%3Asports%3Acollege-football&pe=lnk_o&pev2=filter%20games%20by%20date&s=1280x720&c=24&j=1.6&v=N&k=Y&bw=1280&bh=720&mcorgid=AA6F3BC75245B3970A490D4D%40AdobeOrg&lrt=79&AQE=1",
+    "url": "https://t.co/i/adsct?bci=4&cv=100%261&dv=UTC%26en-US%26Google%20Inc.%26Linux%20x86_64%26255%261280%26720%262%2624%261280%26720%260%26na%261&eci=2&event_id=9f078f38-b133-45ea-93cc-db813b1c0434&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Dec%2010%20-%2016%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=0daaba88-ede7-4871-ba6d-8c55c48fffcf&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_ch_pv=10.0&tw_document_href=https%3A%2F%2Fwww.siriusxm.com%2Fsports%2Fcollege-football&tw_engaged_ms=6581&tw_iframe_status=0&tw_pid_src=1&tw_session_count=1&tw_session_id=1796689246366-47461991&twpid=tw.1796689246366.103472172545563901&txn_id=o37dn&type=javascript&version=2.4.12",
     "status": 200,
     "content_type": "image/gif;charset=utf-8",
     "length": 0
@@ -1674,43 +1626,85 @@
     "length": 0
   },
   {
-    "url": "https://browser-intake-datadoghq.com/api/v2/rum?ddsource=browser&ddtags=sdk_version%3A5.35.1%2Capi%3Afetch%2Cenv%3Aproddelv%2Cservice%3Asxm-cecm-web-www%2Cversion%3Arelease%2FMX_6800&dd-api-key=pub2efebd86de973d3161e20023ac07e68a&dd-evp-origin-version=5.35.1&dd-evp-origin=browser&dd-request-id=7aa631b2-93b8-4591-b9ed-977754f62ba9&batch_time=1796583859301",
+    "url": "https://smetrics.siriusxm.com/b/ss/sxmr.prod/1/JS-2.27.0-LGU4/s06107165523688?AQB=1&ndh=1&pf=1&t=8%2F11%2F2026%200%3A20%3A52%202%200&mid=77976185627842768858804708773911694344&aamlh=9&ce=UTF-8&pageName=www%3Asports%3Acollege-football&g=https%3A%2F%2Fwww.siriusxm.com%2Fsports%2Fcollege-football&cc=USD&events=event3&c6=www%3Asports%3Acollege-football&c7=filter%20games%20by%20date&c8=www%3Asports%3Acollege-football%20%7C%20filter%20games%20by%20date&c9=contextualComponent&c10=www%3Asports%3Acollege-football%20%7C%20filter%20games%20by%20date%20%7C%20contextualComponent&v10=www%3Asports%3Acollege-football&pe=lnk_o&pev2=filter%20games%20by%20date&s=1280x720&c=24&j=1.6&v=N&k=Y&bw=1280&bh=720&mcorgid=AA6F3BC75245B3970A490D4D%40AdobeOrg&lrt=72&AQE=1",
+    "status": 200,
+    "content_type": "image/gif;charset=utf-8",
+    "length": 0
+  },
+  {
+    "url": "https://ingest.quantummetric.com/horizon/siriusxm?T=B&u=https%3A%2F%2Fwww.siriusxm.com%2Fsports%2Fcollege-football&t=1796689246594&v=1796689253601&H=5f4d176b3485f610300cfbf3&s=9cf3138333a747049dea9f9efe0fe54b&P=3&N=3&S=61808&b=12593&z=1",
+    "status": 200,
+    "content_type": "application/json",
+    "length": 0
+  },
+  {
+    "url": "https://ingest.quantummetric.com/horizon/siriusxm?T=B&u=https%3A%2F%2Fwww.siriusxm.com%2Fsports%2Fcollege-football&t=1796689246594&v=1796689253602&H=5f4d176b3485f610300cfbf3&s=9cf3138333a747049dea9f9efe0fe54b&N=3&Q=2&S=14178&b=5071&z=1",
+    "status": 200,
+    "content_type": "application/json",
+    "length": 0
+  },
+  {
+    "url": "https://t.co/i/adsct?bci=4&cv=100%261&dv=UTC%26en-US%26Google%20Inc.%26Linux%20x86_64%26255%261280%26720%262%2624%261280%26720%260%26na%261&eci=2&event_id=e886cc3b-3810-4932-ab5b-c47b8ff48239&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Dec%2010%20-%2016%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=0daaba88-ede7-4871-ba6d-8c55c48fffcf&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_ch_pv=10.0&tw_document_href=https%3A%2F%2Fwww.siriusxm.com%2Fsports%2Fcollege-football&tw_engaged_ms=7945&tw_iframe_status=0&tw_pid_src=1&tw_session_count=1&tw_session_id=1796689246366-47461991&twpid=tw.1796689246366.103472172545563901&txn_id=o37dn&type=javascript&version=2.4.12",
+    "status": 200,
+    "content_type": "image/gif;charset=utf-8",
+    "length": 0
+  },
+  {
+    "url": "https://analytics.twitter.com/i/adsct?bci=4&cv=100%261&dv=UTC%26en-US%26Google%20Inc.%26Linux%20x86_64%26255%261280%26720%262%2624%261280%26720%260%26na%261&eci=2&event_id=e886cc3b-3810-4932-ab5b-c47b8ff48239&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Dec%2010%20-%2016%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=0daaba88-ede7-4871-ba6d-8c55c48fffcf&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_ch_pv=10.0&tw_document_href=https%3A%2F%2Fwww.siriusxm.com%2Fsports%2Fcollege-football&tw_engaged_ms=7945&tw_iframe_status=0&tw_pid_src=1&tw_session_count=1&tw_session_id=1796689246366-47461991&twpid=tw.1796689246366.103472172545563901&txn_id=o37dn&type=javascript&version=2.4.12",
+    "status": 200,
+    "content_type": "image/gif;charset=utf-8",
+    "length": 0
+  },
+  {
+    "url": "https://www.facebook.com/tr/",
+    "status": 200,
+    "content_type": "text/plain",
+    "length": 0
+  },
+  {
+    "url": "https://smetrics.siriusxm.com/b/ss/sxmr.prod/1/JS-2.27.0-LGU4/s07251877893102?AQB=1&ndh=1&pf=1&t=8%2F11%2F2026%200%3A20%3A54%202%200&mid=77976185627842768858804708773911694344&aamlh=9&ce=UTF-8&pageName=www%3Asports%3Acollege-football&g=https%3A%2F%2Fwww.siriusxm.com%2Fsports%2Fcollege-football&cc=USD&events=event3&c6=www%3Asports%3Acollege-football&c7=filter%20games%20by%20date&c8=www%3Asports%3Acollege-football%20%7C%20filter%20games%20by%20date&c9=contextualComponent&c10=www%3Asports%3Acollege-football%20%7C%20filter%20games%20by%20date%20%7C%20contextualComponent&v10=www%3Asports%3Acollege-football&pe=lnk_o&pev2=filter%20games%20by%20date&s=1280x720&c=24&j=1.6&v=N&k=Y&bw=1280&bh=720&mcorgid=AA6F3BC75245B3970A490D4D%40AdobeOrg&lrt=67&AQE=1",
+    "status": 200,
+    "content_type": "image/gif;charset=utf-8",
+    "length": 0
+  },
+  {
+    "url": "https://analytics.twitter.com/i/adsct?bci=4&cv=100%261&dv=UTC%26en-US%26Google%20Inc.%26Linux%20x86_64%26255%261280%26720%262%2624%261280%26720%260%26na%261&eci=2&event_id=9398daa2-bc22-41fa-bc54-5be835b04872&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Dec%2010%20-%2016%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=0daaba88-ede7-4871-ba6d-8c55c48fffcf&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_ch_pv=10.0&tw_document_href=https%3A%2F%2Fwww.siriusxm.com%2Fsports%2Fcollege-football&tw_engaged_ms=9310&tw_iframe_status=0&tw_pid_src=1&tw_session_count=1&tw_session_id=1796689246366-47461991&twpid=tw.1796689246366.103472172545563901&txn_id=o37dn&type=javascript&version=2.4.12",
+    "status": 200,
+    "content_type": "image/gif;charset=utf-8",
+    "length": 0
+  },
+  {
+    "url": "https://t.co/i/adsct?bci=4&cv=100%261&dv=UTC%26en-US%26Google%20Inc.%26Linux%20x86_64%26255%261280%26720%262%2624%261280%26720%260%26na%261&eci=2&event_id=9398daa2-bc22-41fa-bc54-5be835b04872&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Dec%2010%20-%2016%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=0daaba88-ede7-4871-ba6d-8c55c48fffcf&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_ch_pv=10.0&tw_document_href=https%3A%2F%2Fwww.siriusxm.com%2Fsports%2Fcollege-football&tw_engaged_ms=9310&tw_iframe_status=0&tw_pid_src=1&tw_session_count=1&tw_session_id=1796689246366-47461991&twpid=tw.1796689246366.103472172545563901&txn_id=o37dn&type=javascript&version=2.4.12",
+    "status": 200,
+    "content_type": "image/gif;charset=utf-8",
+    "length": 0
+  },
+  {
+    "url": "https://www.facebook.com/tr/",
+    "status": 200,
+    "content_type": "text/plain",
+    "length": 0
+  },
+  {
+    "url": "https://smetrics.siriusxm.com/b/ss/sxmr.prod/1/JS-2.27.0-LGU4/s02446029001200?AQB=1&ndh=1&pf=1&t=8%2F11%2F2026%200%3A20%3A55%202%200&mid=77976185627842768858804708773911694344&aamlh=9&ce=UTF-8&pageName=www%3Asports%3Acollege-football&g=https%3A%2F%2Fwww.siriusxm.com%2Fsports%2Fcollege-football&cc=USD&events=event3&c6=www%3Asports%3Acollege-football&c7=filter%20games%20by%20date&c8=www%3Asports%3Acollege-football%20%7C%20filter%20games%20by%20date&c9=contextualComponent&c10=www%3Asports%3Acollege-football%20%7C%20filter%20games%20by%20date%20%7C%20contextualComponent&v10=www%3Asports%3Acollege-football&pe=lnk_o&pev2=filter%20games%20by%20date&s=1280x720&c=24&j=1.6&v=N&k=Y&bw=1280&bh=720&mcorgid=AA6F3BC75245B3970A490D4D%40AdobeOrg&lrt=64&AQE=1",
+    "status": 200,
+    "content_type": "image/gif;charset=utf-8",
+    "length": 0
+  },
+  {
+    "url": "https://browser-intake-datadoghq.com/api/v2/rum?ddsource=browser&ddtags=sdk_version%3A5.35.1%2Capi%3Afetch%2Cenv%3Aproddelv%2Cservice%3Asxm-cecm-web-www%2Cversion%3Arelease%2FMX_6800&dd-api-key=pub2efebd86de973d3161e20023ac07e68a&dd-evp-origin-version=5.35.1&dd-evp-origin=browser&dd-request-id=63d9976b-aa7c-46f9-b6db-37d6a8290b69&batch_time=1796689255527",
     "status": 202,
     "content_type": "application/json",
     "length": 53
   },
   {
-    "url": "https://t.co/i/adsct?bci=4&cv=100%261&dv=UTC%26en-US%26Google%20Inc.%26Linux%20x86_64%26255%261280%26720%262%2624%261280%26720%260%26na%261&eci=2&event_id=95ff49e6-1396-47bb-b0be-61029b65c35a&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Dec%2010%20-%2016%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=b5dc5350-cda0-4539-ad7e-4a203b109a15&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_ch_pv=10.0&tw_document_href=https%3A%2F%2Fwww.siriusxm.com%2Fsports%2Fcollege-football&tw_engaged_ms=9270&tw_iframe_status=0&tw_pid_src=1&tw_session_count=1&tw_session_id=1796583850187-374942154&twpid=tw.1796583850187.359209476228705538&txn_id=o37dn&type=javascript&version=2.4.12",
+    "url": "https://t.co/i/adsct?bci=4&cv=100%261&dv=UTC%26en-US%26Google%20Inc.%26Linux%20x86_64%26255%261280%26720%262%2624%261280%26720%260%26na%261&eci=2&event_id=b5119bc8-c4c3-488b-94da-90583cc4d512&events=%5B%5B%22auto_long_site_dwell%22%2C%7B%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=0daaba88-ede7-4871-ba6d-8c55c48fffcf&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_ch_pv=10.0&tw_document_href=https%3A%2F%2Fwww.siriusxm.com%2Fsports%2Fcollege-football&tw_engaged_ms=10002&tw_iframe_status=0&tw_pid_src=1&tw_session_count=1&tw_session_id=1796689246366-47461991&twpid=tw.1796689246366.103472172545563901&txn_id=o37dn&type=javascript&version=2.4.12",
     "status": 200,
     "content_type": "image/gif;charset=utf-8",
     "length": 0
   },
   {
-    "url": "https://analytics.twitter.com/i/adsct?bci=4&cv=100%261&dv=UTC%26en-US%26Google%20Inc.%26Linux%20x86_64%26255%261280%26720%262%2624%261280%26720%260%26na%261&eci=2&event_id=95ff49e6-1396-47bb-b0be-61029b65c35a&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Dec%2010%20-%2016%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=b5dc5350-cda0-4539-ad7e-4a203b109a15&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_ch_pv=10.0&tw_document_href=https%3A%2F%2Fwww.siriusxm.com%2Fsports%2Fcollege-football&tw_engaged_ms=9270&tw_iframe_status=0&tw_pid_src=1&tw_session_count=1&tw_session_id=1796583850187-374942154&twpid=tw.1796583850187.359209476228705538&txn_id=o37dn&type=javascript&version=2.4.12",
-    "status": 200,
-    "content_type": "image/gif;charset=utf-8",
-    "length": 0
-  },
-  {
-    "url": "https://smetrics.siriusxm.com/b/ss/sxmr.prod/1/JS-2.27.0-LGU4/s09152936141154?AQB=1&ndh=1&pf=1&t=6%2F11%2F2026%2019%3A4%3A19%200%200&mid=23642755024344460626888948192783192261&aamlh=7&ce=UTF-8&pageName=www%3Asports%3Acollege-football&g=https%3A%2F%2Fwww.siriusxm.com%2Fsports%2Fcollege-football&cc=USD&events=event3&c6=www%3Asports%3Acollege-football&c7=filter%20games%20by%20date&c8=www%3Asports%3Acollege-football%20%7C%20filter%20games%20by%20date&c9=contextualComponent&c10=www%3Asports%3Acollege-football%20%7C%20filter%20games%20by%20date%20%7C%20contextualComponent&v10=www%3Asports%3Acollege-football&pe=lnk_o&pev2=filter%20games%20by%20date&s=1280x720&c=24&j=1.6&v=N&k=Y&bw=1280&bh=720&mcorgid=AA6F3BC75245B3970A490D4D%40AdobeOrg&lrt=41&AQE=1",
-    "status": 200,
-    "content_type": "image/gif;charset=utf-8",
-    "length": 0
-  },
-  {
-    "url": "https://www.facebook.com/tr/",
-    "status": 200,
-    "content_type": "text/plain",
-    "length": 0
-  },
-  {
-    "url": "https://t.co/i/adsct?bci=4&cv=100%261&dv=UTC%26en-US%26Google%20Inc.%26Linux%20x86_64%26255%261280%26720%262%2624%261280%26720%260%26na%261&eci=2&event_id=3ba846ca-5054-41e9-a874-6667b709d48f&events=%5B%5B%22auto_long_site_dwell%22%2C%7B%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=b5dc5350-cda0-4539-ad7e-4a203b109a15&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_ch_pv=10.0&tw_document_href=https%3A%2F%2Fwww.siriusxm.com%2Fsports%2Fcollege-football&tw_engaged_ms=10001&tw_iframe_status=0&tw_pid_src=1&tw_session_count=1&tw_session_id=1796583850187-374942154&twpid=tw.1796583850187.359209476228705538&txn_id=o37dn&type=javascript&version=2.4.12",
-    "status": 200,
-    "content_type": "image/gif;charset=utf-8",
-    "length": 0
-  },
-  {
-    "url": "https://analytics.twitter.com/i/adsct?bci=4&cv=100%261&dv=UTC%26en-US%26Google%20Inc.%26Linux%20x86_64%26255%261280%26720%262%2624%261280%26720%260%26na%261&eci=2&event_id=3ba846ca-5054-41e9-a874-6667b709d48f&events=%5B%5B%22auto_long_site_dwell%22%2C%7B%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=b5dc5350-cda0-4539-ad7e-4a203b109a15&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_ch_pv=10.0&tw_document_href=https%3A%2F%2Fwww.siriusxm.com%2Fsports%2Fcollege-football&tw_engaged_ms=10001&tw_iframe_status=0&tw_pid_src=1&tw_session_count=1&tw_session_id=1796583850187-374942154&twpid=tw.1796583850187.359209476228705538&txn_id=o37dn&type=javascript&version=2.4.12",
+    "url": "https://analytics.twitter.com/i/adsct?bci=4&cv=100%261&dv=UTC%26en-US%26Google%20Inc.%26Linux%20x86_64%26255%261280%26720%262%2624%261280%26720%260%26na%261&eci=2&event_id=b5119bc8-c4c3-488b-94da-90583cc4d512&events=%5B%5B%22auto_long_site_dwell%22%2C%7B%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=0daaba88-ede7-4871-ba6d-8c55c48fffcf&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_ch_pv=10.0&tw_document_href=https%3A%2F%2Fwww.siriusxm.com%2Fsports%2Fcollege-football&tw_engaged_ms=10002&tw_iframe_status=0&tw_pid_src=1&tw_session_count=1&tw_session_id=1796689246366-47461991&twpid=tw.1796689246366.103472172545563901&txn_id=o37dn&type=javascript&version=2.4.12",
     "status": 200,
     "content_type": "image/gif;charset=utf-8",
     "length": 0
