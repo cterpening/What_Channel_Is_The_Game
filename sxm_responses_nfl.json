@@ -6,24 +6,6 @@
     "length": 362248
   },
   {
-    "url": "https://cdn.cookielaw.org/scripttemplates/otSDKStub.js",
-    "status": 200,
-    "content_type": "application/javascript",
-    "length": 27863
-  },
-  {
-    "url": "https://www.datadoghq-browser-agent.com/us1/v5/datadog-rum.js",
-    "status": 200,
-    "content_type": "text/javascript",
-    "length": 165701
-  },
-  {
-    "url": "https://www.siriusxm.com/_next/static/chunks/2-du3jgiigrlo.css",
-    "status": 200,
-    "content_type": "text/css; charset=UTF-8",
-    "length": 71916
-  },
-  {
     "url": "https://www.siriusxm.com/_next/static/chunks/3-8y40bug54wn.css",
     "status": 200,
     "content_type": "text/css; charset=UTF-8",
@@ -42,16 +24,16 @@
     "length": 114576
   },
   {
+    "url": "https://www.siriusxm.com/_next/static/chunks/0pxh4og6lkzq0.css",
+    "status": 200,
+    "content_type": "text/css; charset=UTF-8",
+    "length": 116675
+  },
+  {
     "url": "https://www.siriusxm.com/_next/static/chunks/3xsq2ldt5wve2.css",
     "status": 200,
     "content_type": "text/css; charset=UTF-8",
     "length": 4713
-  },
-  {
-    "url": "https://www.siriusxm.com/_next/static/chunks/19z-rvzkj94cj.css",
-    "status": 200,
-    "content_type": "text/css; charset=UTF-8",
-    "length": 62785
   },
   {
     "url": "https://www.siriusxm.com/_next/static/chunks/2fqt_eyeuso66.css",
@@ -60,10 +42,10 @@
     "length": 690
   },
   {
-    "url": "https://www.siriusxm.com/_next/static/chunks/1u6rbvufkk-r9.css",
+    "url": "https://www.siriusxm.com/_next/static/chunks/19z-rvzkj94cj.css",
     "status": 200,
     "content_type": "text/css; charset=UTF-8",
-    "length": 359
+    "length": 62785
   },
   {
     "url": "https://www.siriusxm.com/_next/static/chunks/3bokp49if6wo6.css",
@@ -78,10 +60,28 @@
     "length": 1433
   },
   {
-    "url": "https://www.siriusxm.com/_next/static/chunks/0pxh4og6lkzq0.css",
+    "url": "https://cdn.cookielaw.org/scripttemplates/otSDKStub.js",
+    "status": 200,
+    "content_type": "application/javascript",
+    "length": 27863
+  },
+  {
+    "url": "https://www.datadoghq-browser-agent.com/us1/v5/datadog-rum.js",
+    "status": 200,
+    "content_type": "text/javascript",
+    "length": 165701
+  },
+  {
+    "url": "https://www.siriusxm.com/_next/static/chunks/2-du3jgiigrlo.css",
     "status": 200,
     "content_type": "text/css; charset=UTF-8",
-    "length": 116675
+    "length": 71916
+  },
+  {
+    "url": "https://www.siriusxm.com/_next/static/chunks/1u6rbvufkk-r9.css",
+    "status": 200,
+    "content_type": "text/css; charset=UTF-8",
+    "length": 359
   },
   {
     "url": "https://www.siriusxm.com/_next/static/chunks/19rpu1bb7_0pt.css",
@@ -108,10 +108,22 @@
     "length": 0
   },
   {
-    "url": "https://www.siriusxm.com/content/dam/sxm-com/hero-background/sports/NFL-Hero-Image.jpg",
+    "url": "https://www.siriusxm.com/app-download/fonts/geist/Geist-SemiBold.woff2",
     "status": 200,
-    "content_type": "image/jpeg",
+    "content_type": "font/woff2",
     "length": 0
+  },
+  {
+    "url": "https://www.siriusxm.com/app-download/fonts/geist/Geist-Bold.woff2",
+    "status": 200,
+    "content_type": "font/woff2",
+    "length": 0
+  },
+  {
+    "url": "https://assets.adobedtm.com/98980a4572ae/f15a11e17c97/launch-fa4d8a34177c.min.js",
+    "status": 200,
+    "content_type": "application/x-javascript",
+    "length": 448878
   },
   {
     "url": "https://www.siriusxm.com/ns/optimizations/ot/OneTrustCookieConsolidator.v1.0.min.js",
@@ -120,7 +132,13 @@
     "length": 1596
   },
   {
-    "url": "https://www.siriusxm.com/app-download/fonts/geist/Geist-SemiBold.woff2",
+    "url": "https://www.siriusxm.com/content/dam/sxm-com/hero-background/sports/NFL-Hero-Image.jpg",
+    "status": 200,
+    "content_type": "image/jpeg",
+    "length": 0
+  },
+  {
+    "url": "https://www.siriusxm.com/app-download/fonts/geist/Geist-Black.woff2",
     "status": 200,
     "content_type": "font/woff2",
     "length": 0
@@ -132,40 +150,16 @@
     "length": 1793
   },
   {
-    "url": "https://www.siriusxm.com/app-download/fonts/geist/Geist-Bold.woff2",
-    "status": 200,
-    "content_type": "font/woff2",
-    "length": 0
-  },
-  {
-    "url": "https://www.siriusxm.com/app-download/fonts/geist/Geist-Black.woff2",
-    "status": 200,
-    "content_type": "font/woff2",
-    "length": 0
-  },
-  {
-    "url": "https://www.siriusxm.com/resources/js/sxm.js",
-    "status": 200,
-    "content_type": "application/javascript; charset=UTF-8",
-    "length": 1447
-  },
-  {
     "url": "https://www.siriusxm.com/_next/static/chunks/29uttfmx10cvu.js",
     "status": 200,
     "content_type": "application/javascript; charset=UTF-8",
     "length": 7877
   },
   {
-    "url": "https://assets.adobedtm.com/98980a4572ae/f15a11e17c97/launch-fa4d8a34177c.min.js",
-    "status": 200,
-    "content_type": "application/x-javascript",
-    "length": 448878
-  },
-  {
-    "url": "https://www.siriusxm.com/_next/static/chunks/turbopack-0hk-bigsin20q.js",
+    "url": "https://www.siriusxm.com/_next/static/chunks/414co70o53-ht.js",
     "status": 200,
     "content_type": "application/javascript; charset=UTF-8",
-    "length": 10073
+    "length": 38221
   },
   {
     "url": "https://www.siriusxm.com/_next/static/chunks/2cxyu_xwcy7x8.js",
@@ -174,22 +168,40 @@
     "length": 41209
   },
   {
-    "url": "https://www.siriusxm.com/_next/static/chunks/13p2f-9_mhnt7.js",
-    "status": 200,
-    "content_type": "application/javascript; charset=UTF-8",
-    "length": 29676
-  },
-  {
     "url": "https://www.siriusxm.com/_next/static/chunks/0z8bjs0vnv5oa.js",
     "status": 200,
     "content_type": "application/javascript; charset=UTF-8",
     "length": 32607
   },
   {
-    "url": "https://www.siriusxm.com/_next/static/chunks/28_vy8c4jfd3h.js",
+    "url": "https://www.siriusxm.com/_next/static/chunks/turbopack-0hk-bigsin20q.js",
     "status": 200,
     "content_type": "application/javascript; charset=UTF-8",
-    "length": 26868
+    "length": 10073
+  },
+  {
+    "url": "https://www.siriusxm.com/_next/static/chunks/13p2f-9_mhnt7.js",
+    "status": 200,
+    "content_type": "application/javascript; charset=UTF-8",
+    "length": 29676
+  },
+  {
+    "url": "https://www.siriusxm.com/_next/static/chunks/0yw3qr5uo9pmj.js",
+    "status": 200,
+    "content_type": "application/javascript; charset=UTF-8",
+    "length": 30005
+  },
+  {
+    "url": "https://www.siriusxm.com/_next/static/chunks/1jdlrzk8nof7u.js",
+    "status": 200,
+    "content_type": "application/javascript; charset=UTF-8",
+    "length": 19721
+  },
+  {
+    "url": "https://www.siriusxm.com/_next/static/chunks/10s2hz9hl_gwr.js",
+    "status": 200,
+    "content_type": "application/javascript; charset=UTF-8",
+    "length": 76547
   },
   {
     "url": "https://www.siriusxm.com/_next/static/chunks/3ttnro6_mreir.js",
@@ -198,22 +210,46 @@
     "length": 228679
   },
   {
-    "url": "https://www.siriusxm.com/_next/static/chunks/1vau8d1iy6s79.js",
+    "url": "https://www.siriusxm.com/resources/js/sxm.js",
     "status": 200,
     "content_type": "application/javascript; charset=UTF-8",
-    "length": 70187
+    "length": 1447
   },
   {
-    "url": "https://www.siriusxm.com/_next/static/chunks/2d6od2_bqxwse.js",
+    "url": "https://www.siriusxm.com/_next/static/chunks/1n8ds7-ftu4lk.js",
     "status": 200,
     "content_type": "application/javascript; charset=UTF-8",
-    "length": 79126
+    "length": 150300
   },
   {
-    "url": "https://www.siriusxm.com/_next/static/chunks/10s2hz9hl_gwr.js",
+    "url": "https://www.siriusxm.com/_next/static/chunks/2lyhdgjytere_.js",
     "status": 200,
     "content_type": "application/javascript; charset=UTF-8",
-    "length": 76547
+    "length": 165899
+  },
+  {
+    "url": "https://www.siriusxm.com/content/dam/sxm-com/logos/sports/nfl/pat_mark_1_web.svg",
+    "status": 200,
+    "content_type": "image/svg+xml",
+    "length": 1895
+  },
+  {
+    "url": "https://www.siriusxm.com/content/dam/sxm-com/channel-logos/SportsChannels/SiriusXM-NFL-Radio/SXMNFLRadio-126-500x400-P.svg",
+    "status": 200,
+    "content_type": "image/svg+xml",
+    "length": 6763
+  },
+  {
+    "url": "https://www.siriusxm.com/imgo/eyJrZXkiOiJjb250ZW50L2RhbS9zeG0tY29tL3Byb2dyYW1taW5nLWNvbnRlbnQvc3BvcnRzL25mbC9UaGVTdW5kYXlEcml2ZS0xMTE5MTZ4OS5qcGciLCJlZGl0cyI6W3sicmVzaXplIjp7IndpZHRoIjo2MDAsImhlaWdodCI6MzM4fX0seyJmb3JtYXQiOnsidHlwZSI6ImF2aWYifX1dfQ==",
+    "status": 200,
+    "content_type": "image/avif",
+    "length": 0
+  },
+  {
+    "url": "https://www.siriusxm.com/_next/static/chunks/2zaq5mlbicn12.js",
+    "status": 200,
+    "content_type": "application/javascript; charset=UTF-8",
+    "length": 49145
   },
   {
     "url": "https://www.siriusxm.com/_next/static/chunks/3ddti4-plmpx3.js",
@@ -228,10 +264,10 @@
     "length": 39396
   },
   {
-    "url": "https://www.siriusxm.com/content/dam/sxm-com/logos/sports/nfl/pat_mark_1_web.svg",
+    "url": "https://www.siriusxm.com/_next/static/chunks/28_vy8c4jfd3h.js",
     "status": 200,
-    "content_type": "image/svg+xml",
-    "length": 1895
+    "content_type": "application/javascript; charset=UTF-8",
+    "length": 26868
   },
   {
     "url": "https://www.siriusxm.com/content/dam/sxm-com/logos/sports/nfl/vik_mark_1_web.svg",
@@ -240,10 +276,34 @@
     "length": 29757
   },
   {
-    "url": "https://www.siriusxm.com/content/dam/sxm-com/channel-logos/SportsChannels/SiriusXM-NFL-Radio/SXMNFLRadio-126-500x400-P.svg",
+    "url": "https://www.siriusxm.com/content/dam/sxm-com/channel-logos/SportsPlayByPlay/x-NFL-Teams-SVG/september-2026-nfl-logo-updates/PhiladelphiaEagles-126-500x400-P.svg",
     "status": 200,
     "content_type": "image/svg+xml",
-    "length": 6763
+    "length": 7914
+  },
+  {
+    "url": "https://www.siriusxm.com/content/dam/sxm-com/logos/sports/nfl/col_mark_1_web.svg",
+    "status": 200,
+    "content_type": "image/svg+xml",
+    "length": 2967
+  },
+  {
+    "url": "https://www.siriusxm.com/content/dam/sxm-com/logos/sports/nfl/updated-nfl-logos-2024/HoustonTexans-Logo-CECM-28007-v1.svg",
+    "status": 200,
+    "content_type": "image/svg+xml",
+    "length": 1121
+  },
+  {
+    "url": "https://www.siriusxm.com/_next/static/chunks/1vau8d1iy6s79.js",
+    "status": 200,
+    "content_type": "application/javascript; charset=UTF-8",
+    "length": 70187
+  },
+  {
+    "url": "https://www.siriusxm.com/_next/static/chunks/1l3rlva27kok-.js",
+    "status": 200,
+    "content_type": "application/javascript; charset=UTF-8",
+    "length": 41391
   },
   {
     "url": "https://www.siriusxm.com/content/dam/sxm-com/channel-logos/SportsPlayByPlay/x-NFL-Teams-SVG/september-2026-nfl-logo-updates/DetroitLions-126-500x400-P.svg",
@@ -252,10 +312,64 @@
     "length": 11375
   },
   {
-    "url": "https://www.siriusxm.com/content/dam/sxm-com/channel-logos/SportsPlayByPlay/x-NFL-Teams-SVG/september-2026-nfl-logo-updates/PhiladelphiaEagles-126-500x400-P.svg",
+    "url": "https://www.siriusxm.com/content/dam/sxm-com/logos/sports/nfl/bro_mark_1_web.svg",
     "status": 200,
     "content_type": "image/svg+xml",
-    "length": 7914
+    "length": 3659
+  },
+  {
+    "url": "https://www.siriusxm.com/_next/static/chunks/2bxcdr8epy8mx.js",
+    "status": 200,
+    "content_type": "application/javascript; charset=UTF-8",
+    "length": 79063
+  },
+  {
+    "url": "https://www.siriusxm.com/_next/static/chunks/2d6od2_bqxwse.js",
+    "status": 200,
+    "content_type": "application/javascript; charset=UTF-8",
+    "length": 79126
+  },
+  {
+    "url": "https://www.siriusxm.com/content/dam/sxm-com/logos/sports/nfl/fal_mark_1_web.svg",
+    "status": 200,
+    "content_type": "image/svg+xml",
+    "length": 2552
+  },
+  {
+    "url": "https://www.siriusxm.com/content/dam/sxm-com/logos/sports/nfl/updated-nfl-logos-2024/NewYorkJets-BallLogo-CECM-28007-v1.svg",
+    "status": 200,
+    "content_type": "image/svg+xml",
+    "length": 1838
+  },
+  {
+    "url": "https://www.siriusxm.com/content/dam/sxm-com/logos/sports/nfl/updated-nfl-logos-2024/ClevelandBrowns-Logo-CECM-28007-v1.svg",
+    "status": 200,
+    "content_type": "image/svg+xml",
+    "length": 35015
+  },
+  {
+    "url": "https://www.siriusxm.com/content/dam/sxm-com/logos/sports/nfl/rav_mark_1_web.svg",
+    "status": 200,
+    "content_type": "image/svg+xml",
+    "length": 7265
+  },
+  {
+    "url": "https://www.siriusxm.com/content/dam/sxm-com/channel-logos/SportsPlayByPlay/x-NFL-Teams-SVG/september-2026-nfl-logo-updates/TampaBayBucs-126-500x400-P.svg",
+    "status": 200,
+    "content_type": "image/svg+xml",
+    "length": 41866
+  },
+  {
+    "url": "https://www.siriusxm.com/content/dam/sxm-com/logos/sports/nfl/gia_mark_1a_web.svg",
+    "status": 200,
+    "content_type": "image/svg+xml",
+    "length": 1268
+  },
+  {
+    "url": "https://www.siriusxm.com/content/dam/sxm-com/channel-logos/SportsPlayByPlay/x-NFL-Teams-SVG/chicago-bears/ChicagoBears-126-500x400-P.svg",
+    "status": 200,
+    "content_type": "image/svg+xml",
+    "length": 24576
   },
   {
     "url": "https://www.siriusxm.com/content/dam/sxm-com/logos/sports/nfl/TennesseeTitans-126-500x400-P.svg",
@@ -270,148 +384,10 @@
     "length": 8593
   },
   {
-    "url": "https://www.siriusxm.com/content/dam/sxm-com/logos/sports/nfl/updated-nfl-logos-2024/HoustonTexans-Logo-CECM-28007-v1.svg",
-    "status": 200,
-    "content_type": "image/svg+xml",
-    "length": 1121
-  },
-  {
-    "url": "https://www.siriusxm.com/content/dam/sxm-com/logos/sports/nfl/rav_mark_1_web.svg",
-    "status": 200,
-    "content_type": "image/svg+xml",
-    "length": 7265
-  },
-  {
-    "url": "https://www.siriusxm.com/content/dam/sxm-com/logos/sports/nfl/updated-nfl-logos-2024/NewYorkJets-BallLogo-CECM-28007-v1.svg",
-    "status": 200,
-    "content_type": "image/svg+xml",
-    "length": 1838
-  },
-  {
-    "url": "https://www.siriusxm.com/content/dam/sxm-com/logos/sports/nfl/sai_mark_1_web.svg",
-    "status": 200,
-    "content_type": "image/svg+xml",
-    "length": 3392
-  },
-  {
-    "url": "https://www.siriusxm.com/imgo/eyJrZXkiOiJjb250ZW50L2RhbS9zeG0tY29tL3Byb2dyYW1taW5nLWNvbnRlbnQvc3BvcnRzL25mbC9UaGVTdW5kYXlEcml2ZS0xMTE5MTZ4OS5qcGciLCJlZGl0cyI6W3sicmVzaXplIjp7IndpZHRoIjo2MDAsImhlaWdodCI6MzM4fX0seyJmb3JtYXQiOnsidHlwZSI6ImF2aWYifX1dfQ==",
-    "status": 200,
-    "content_type": "image/avif",
-    "length": 0
-  },
-  {
-    "url": "https://www.siriusxm.com/content/dam/sxm-com/logos/sports/nfl/col_mark_1_web.svg",
-    "status": 200,
-    "content_type": "image/svg+xml",
-    "length": 2967
-  },
-  {
-    "url": "https://www.siriusxm.com/content/dam/sxm-com/logos/sports/nfl/updated-nfl-logos-2024/ClevelandBrowns-Logo-CECM-28007-v1.svg",
-    "status": 200,
-    "content_type": "image/svg+xml",
-    "length": 35015
-  },
-  {
-    "url": "https://www.siriusxm.com/content/dam/sxm-com/channel-logos/SportsPlayByPlay/x-NFL-Teams-SVG/september-2026-nfl-logo-updates/TampaBayBucs-126-500x400-P.svg",
-    "status": 200,
-    "content_type": "image/svg+xml",
-    "length": 41866
-  },
-  {
-    "url": "https://www.siriusxm.com/content/dam/sxm-com/channel-logos/SportsPlayByPlay/x-NFL-Teams-SVG/september-2026-nfl-logo-updates/LasVegasRaiders-126-500x400-P.svg",
-    "status": 200,
-    "content_type": "image/svg+xml",
-    "length": 12696
-  },
-  {
-    "url": "https://www.siriusxm.com/content/dam/sxm-com/logos/sports/nfl/gia_mark_1a_web.svg",
-    "status": 200,
-    "content_type": "image/svg+xml",
-    "length": 1268
-  },
-  {
-    "url": "https://www.siriusxm.com/content/dam/sxm-com/logos/sports/nfl/panthers_mark_web.svg",
-    "status": 200,
-    "content_type": "image/svg+xml",
-    "length": 6872
-  },
-  {
-    "url": "https://www.siriusxm.com/content/dam/sxm-com/logos/sports/nfl/ben_mark_1_web.svg",
-    "status": 200,
-    "content_type": "image/svg+xml",
-    "length": 1563
-  },
-  {
-    "url": "https://www.siriusxm.com/content/dam/sxm-com/channel-logos/SportsPlayByPlay/x-NFL-Teams-SVG/september-2026-nfl-logo-updates/LosAngelesChargers-126-500x400-P.svg",
-    "status": 200,
-    "content_type": "image/svg+xml",
-    "length": 1284
-  },
-  {
-    "url": "https://www.siriusxm.com/content/dam/sxm-com/channel-logos/SportsPlayByPlay/x-NFL-Teams-SVG/september-2026-nfl-logo-updates/WashingtonCommanders-127-500x400-N.svg",
-    "status": 200,
-    "content_type": "image/svg+xml",
-    "length": 876
-  },
-  {
-    "url": "https://www.siriusxm.com/content/dam/sxm-com/logos/sports/nfl/bro_mark_1_web.svg",
-    "status": 200,
-    "content_type": "image/svg+xml",
-    "length": 3659
-  },
-  {
-    "url": "https://www.siriusxm.com/content/dam/sxm-com/logos/sports/nfl/fal_mark_1_web.svg",
-    "status": 200,
-    "content_type": "image/svg+xml",
-    "length": 2552
-  },
-  {
-    "url": "https://www.siriusxm.com/content/dam/sxm-com/logos/sports/nfl/sea_mark_1_web.svg",
-    "status": 200,
-    "content_type": "image/svg+xml",
-    "length": 2627
-  },
-  {
     "url": "https://www.siriusxm.com/content/dam/sxm-com/channel-logos/SportsChannels/la-rams/LosAngelesRams-126-500x400-P.svg",
     "status": 200,
     "content_type": "image/svg+xml",
     "length": 1234
-  },
-  {
-    "url": "https://www.siriusxm.com/content/dam/sxm-com/logos/sports/nfl/for_mark_1_web.svg",
-    "status": 200,
-    "content_type": "image/svg+xml",
-    "length": 3223
-  },
-  {
-    "url": "https://www.siriusxm.com/content/dam/sxm-com/logos/sports/nfl/bil_mark_1_web.svg",
-    "status": 200,
-    "content_type": "image/svg+xml",
-    "length": 2569
-  },
-  {
-    "url": "https://www.siriusxm.com/content/dam/sxm-com/logos/sports/nfl/dol_mark_1_WEB.svg",
-    "status": 200,
-    "content_type": "image/svg+xml",
-    "length": 12539
-  },
-  {
-    "url": "https://www.siriusxm.com/content/dam/sxm-com/logos/sports/nfl/jag_mark_1_web.svg",
-    "status": 200,
-    "content_type": "image/svg+xml",
-    "length": 65133
-  },
-  {
-    "url": "https://www.siriusxm.com/content/dam/sxm-com/logos/sports/nfl/steel_mark_1_web.svg",
-    "status": 200,
-    "content_type": "image/svg+xml",
-    "length": 4008
-  },
-  {
-    "url": "https://www.siriusxm.com/content/dam/sxm-com/logos/sports/nfl/pac_mark_1_web.svg",
-    "status": 200,
-    "content_type": "image/svg+xml",
-    "length": 1140
   },
   {
     "url": "https://www.siriusxm.com/content/dam/sxm-com/icons/sports/AddtoCalendar.svg",
@@ -420,10 +396,82 @@
     "length": 1096
   },
   {
-    "url": "https://www.siriusxm.com/content/dam/sxm-com/channel-logos/SportsPlayByPlay/x-NFL-Teams-SVG/chicago-bears/ChicagoBears-126-500x400-P.svg",
+    "url": "https://www.siriusxm.com/content/dam/sxm-com/logos/sports/nfl/steel_mark_1_web.svg",
     "status": 200,
     "content_type": "image/svg+xml",
-    "length": 24576
+    "length": 4008
+  },
+  {
+    "url": "https://www.siriusxm.com/content/dam/sxm-com/logos/sports/nfl/bil_mark_1_web.svg",
+    "status": 200,
+    "content_type": "image/svg+xml",
+    "length": 2569
+  },
+  {
+    "url": "https://www.siriusxm.com/content/dam/sxm-com/channel-logos/SportsPlayByPlay/x-NFL-Teams-SVG/september-2026-nfl-logo-updates/LosAngelesChargers-126-500x400-P.svg",
+    "status": 200,
+    "content_type": "image/svg+xml",
+    "length": 1284
+  },
+  {
+    "url": "https://www.siriusxm.com/content/dam/sxm-com/logos/sports/nfl/jag_mark_1_web.svg",
+    "status": 200,
+    "content_type": "image/svg+xml",
+    "length": 65133
+  },
+  {
+    "url": "https://www.siriusxm.com/content/dam/sxm-com/logos/sports/nfl/ben_mark_1_web.svg",
+    "status": 200,
+    "content_type": "image/svg+xml",
+    "length": 1563
+  },
+  {
+    "url": "https://www.siriusxm.com/content/dam/sxm-com/logos/sports/nfl/sea_mark_1_web.svg",
+    "status": 200,
+    "content_type": "image/svg+xml",
+    "length": 2627
+  },
+  {
+    "url": "https://www.siriusxm.com/content/dam/sxm-com/logos/sports/nfl/sai_mark_1_web.svg",
+    "status": 200,
+    "content_type": "image/svg+xml",
+    "length": 3392
+  },
+  {
+    "url": "https://www.siriusxm.com/content/dam/sxm-com/channel-logos/SportsPlayByPlay/x-NFL-Teams-SVG/september-2026-nfl-logo-updates/LasVegasRaiders-126-500x400-P.svg",
+    "status": 200,
+    "content_type": "image/svg+xml",
+    "length": 12696
+  },
+  {
+    "url": "https://www.siriusxm.com/content/dam/sxm-com/logos/sports/nfl/panthers_mark_web.svg",
+    "status": 200,
+    "content_type": "image/svg+xml",
+    "length": 6872
+  },
+  {
+    "url": "https://www.siriusxm.com/content/dam/sxm-com/logos/sports/nfl/dol_mark_1_WEB.svg",
+    "status": 200,
+    "content_type": "image/svg+xml",
+    "length": 12539
+  },
+  {
+    "url": "https://www.siriusxm.com/content/dam/sxm-com/channel-logos/SportsPlayByPlay/x-NFL-Teams-SVG/september-2026-nfl-logo-updates/WashingtonCommanders-127-500x400-N.svg",
+    "status": 200,
+    "content_type": "image/svg+xml",
+    "length": 876
+  },
+  {
+    "url": "https://www.siriusxm.com/content/dam/sxm-com/logos/sports/nfl/for_mark_1_web.svg",
+    "status": 200,
+    "content_type": "image/svg+xml",
+    "length": 3223
+  },
+  {
+    "url": "https://www.siriusxm.com/content/dam/sxm-com/logos/sports/nfl/pac_mark_1_web.svg",
+    "status": 200,
+    "content_type": "image/svg+xml",
+    "length": 1140
   },
   {
     "url": "https://blog-admin.siriusxm.com/wp-content/uploads/2026/09/NFL-SiriusXM-2026.jpeg",
@@ -432,82 +480,10 @@
     "length": 0
   },
   {
-    "url": "https://www.siriusxm.com/_next/static/chunks/1jdlrzk8nof7u.js",
-    "status": 200,
-    "content_type": "application/javascript; charset=UTF-8",
-    "length": 19721
-  },
-  {
-    "url": "https://www.siriusxm.com/_next/static/chunks/414co70o53-ht.js",
-    "status": 200,
-    "content_type": "application/javascript; charset=UTF-8",
-    "length": 38221
-  },
-  {
-    "url": "https://www.siriusxm.com/_next/static/chunks/0yw3qr5uo9pmj.js",
-    "status": 200,
-    "content_type": "application/javascript; charset=UTF-8",
-    "length": 30005
-  },
-  {
-    "url": "https://www.siriusxm.com/_next/static/chunks/1n8ds7-ftu4lk.js",
-    "status": 200,
-    "content_type": "application/javascript; charset=UTF-8",
-    "length": 150300
-  },
-  {
-    "url": "https://www.siriusxm.com/_next/static/chunks/1l3rlva27kok-.js",
-    "status": 200,
-    "content_type": "application/javascript; charset=UTF-8",
-    "length": 41391
-  },
-  {
-    "url": "https://www.siriusxm.com/_next/static/chunks/2bxcdr8epy8mx.js",
-    "status": 200,
-    "content_type": "application/javascript; charset=UTF-8",
-    "length": 79063
-  },
-  {
-    "url": "https://www.siriusxm.com/_next/static/chunks/2zaq5mlbicn12.js",
-    "status": 200,
-    "content_type": "application/javascript; charset=UTF-8",
-    "length": 49145
-  },
-  {
-    "url": "https://www.siriusxm.com/_next/static/chunks/2lyhdgjytere_.js",
-    "status": 200,
-    "content_type": "application/javascript; charset=UTF-8",
-    "length": 165899
-  },
-  {
-    "url": "https://www.siriusxm.com/content/dam/sxm-com/logos/banners/Download_on_the_App_Store_Badge.svg",
-    "status": 200,
-    "content_type": "image/svg+xml",
-    "length": 12353
-  },
-  {
-    "url": "https://www.siriusxm.com/content/dam/sxm-com/logos/banners/Google_Play_Store_badge_EN.svg",
-    "status": 200,
-    "content_type": "image/svg+xml",
-    "length": 7145
-  },
-  {
-    "url": "https://www.siriusxm.com/api/mountain/61Vlq87jRu48x9I1HRACQs",
-    "status": 200,
-    "content_type": "application/json",
-    "length": 288
-  },
-  {
     "url": "https://www.siriusxm.com/_next/static/chunks/1_re2mw1h8x_m.js",
     "status": 200,
     "content_type": "application/javascript; charset=UTF-8",
     "length": 499128
-  },
-  {
-    "url": "https://assets.adobedtm.com/extensions/EP31dbb9c60e404ba1aa6e746d49be6f29/AppMeasurement.min.js",
-    "status": 200,
-    "content_type": "application/x-javascript",
-    "length": 36178
   },
   {
     "url": "https://assets.adobedtm.com/extensions/EP31dbb9c60e404ba1aa6e746d49be6f29/AppMeasurement_Module_ActivityMap.min.js",
@@ -516,22 +492,28 @@
     "length": 3284
   },
   {
+    "url": "https://assets.adobedtm.com/extensions/EP31dbb9c60e404ba1aa6e746d49be6f29/AppMeasurement.min.js",
+    "status": 200,
+    "content_type": "application/x-javascript",
+    "length": 36178
+  },
+  {
+    "url": "https://www.siriusxm.com/content/dam/sxm-com/logos/banners/Google_Play_Store_badge_EN.svg",
+    "status": 200,
+    "content_type": "image/svg+xml",
+    "length": 7145
+  },
+  {
+    "url": "https://www.siriusxm.com/content/dam/sxm-com/logos/banners/Download_on_the_App_Store_Badge.svg",
+    "status": 200,
+    "content_type": "image/svg+xml",
+    "length": 12353
+  },
+  {
     "url": "https://assets.adobedtm.com/98980a4572ae/f15a11e17c97/ef079846def4/RCa49be69f0b79440d86fc2095dac20537-source.min.js",
     "status": 200,
     "content_type": "application/x-javascript",
     "length": 1047
-  },
-  {
-    "url": "https://static.ads-twitter.com/uwt.js",
-    "status": 200,
-    "content_type": "application/javascript; charset=utf-8",
-    "length": 62052
-  },
-  {
-    "url": "https://js.adsrvr.org/up_loader.1.1.0.js",
-    "status": 200,
-    "content_type": "text/javascript",
-    "length": 47728
   },
   {
     "url": "https://sierra.chat/agent/nulaz9wBijgxP-EBkS6Nez8dnG3Z2ycudo9sHsEgwGA/sxm",
@@ -540,28 +522,34 @@
     "length": 12097
   },
   {
-    "url": "https://cdn.evgnet.com/beacon/siriusxmradioinc/prod_us/scripts/evergage.min.js",
-    "status": 200,
-    "content_type": "application/javascript; charset=utf-8",
-    "length": 274570
-  },
-  {
     "url": "https://cdn.cookielaw.org/consent/a94ca794-e01f-45f7-a5c0-0cae5107e46e/a94ca794-e01f-45f7-a5c0-0cae5107e46e.json",
     "status": 200,
     "content_type": "application/json",
     "length": 5194
   },
   {
-    "url": "https://dpm.demdex.net/id?d_visid_ver=5.5.0&d_fieldgroup=MC&d_rtbd=json&d_ver=2&d_orgid=AA6F3BC75245B3970A490D4D%40AdobeOrg&d_nsid=0&d_coppa=true&ts=1796768072844",
-    "status": 200,
-    "content_type": "application/json;charset=utf-8",
-    "length": 185
-  },
-  {
-    "url": "https://cdn.quantummetric.com/qscripts/quantum-siriusxm.js",
+    "url": "https://js.adsrvr.org/up_loader.1.1.0.js",
     "status": 200,
     "content_type": "text/javascript",
-    "length": 371484
+    "length": 47728
+  },
+  {
+    "url": "https://static.ads-twitter.com/uwt.js",
+    "status": 200,
+    "content_type": "application/javascript; charset=utf-8",
+    "length": 70075
+  },
+  {
+    "url": "https://www.siriusxm.com/api/mountain/61Vlq87jRu48x9I1HRACQs",
+    "status": 200,
+    "content_type": "application/json",
+    "length": 288
+  },
+  {
+    "url": "https://cdn.evgnet.com/beacon/siriusxmradioinc/prod_us/scripts/evergage.min.js",
+    "status": 200,
+    "content_type": "application/javascript; charset=utf-8",
+    "length": 274570
   },
   {
     "url": "https://www.siriusxm.com/resources/js/analytics.js",
@@ -570,70 +558,46 @@
     "length": 7994
   },
   {
+    "url": "https://cdn.quantummetric.com/qscripts/quantum-siriusxm.js",
+    "status": 200,
+    "content_type": "text/javascript",
+    "length": 371496
+  },
+  {
     "url": "https://www.googletagmanager.com/gtag/js?id=G-Q5DE4FXP41&l=dataLayer",
     "status": 200,
     "content_type": "application/javascript; charset=UTF-8",
-    "length": 537035
+    "length": 537048
   },
   {
-    "url": "https://sierra.chat/-/cdn/f-YdNnYtcFKmG59YxbAuKafXV_Q.js",
+    "url": "https://dpm.demdex.net/id?d_visid_ver=5.5.0&d_fieldgroup=MC&d_rtbd=json&d_ver=2&d_orgid=AA6F3BC75245B3970A490D4D%40AdobeOrg&d_nsid=0&d_coppa=true&ts=1796865520786",
     "status": 200,
-    "content_type": "application/javascript",
-    "length": 77
+    "content_type": "application/json;charset=utf-8",
+    "length": 185
   },
   {
-    "url": "https://sierra.chat/-/cdn/QLYtymlIe_KfVo0Wfxb9x0plDy4.js",
+    "url": "https://www.siriusxm.com/imgo/eyJrZXkiOiJpZi8xZi8xZjI2Zjg2MDU2ODgzNDg1Yjc1OGU3NzNkYTE0NjM1Y18xNzkyOTAwNzgxLnBuZyIsImVkaXRzIjpbeyJyZXNpemUiOnsid2lkdGgiOjEyOCwiaGVpZ2h0IjoxMjh9fSx7ImZvcm1hdCI6eyJ0eXBlIjoiYXZpZiJ9fV19",
     "status": 200,
-    "content_type": "application/javascript",
-    "length": 14248
+    "content_type": "image/avif",
+    "length": 0
   },
   {
-    "url": "https://sierra.chat/-/cdn/0pCswZ61_hxKr_KGx3jWNn7OelU.js",
+    "url": "https://www.siriusxm.com/imgo/eyJrZXkiOiJpZi83Yi83YjJmOTMzZjQ4NjMzOWU3YjViNjY4MjM0MjFlODRkZV8xNzgyMTg2NTU2LnBuZyIsImVkaXRzIjpbeyJyZXNpemUiOnsid2lkdGgiOjEyOCwiaGVpZ2h0IjoxMjh9fSx7ImZvcm1hdCI6eyJ0eXBlIjoiYXZpZiJ9fV19",
     "status": 200,
-    "content_type": "application/javascript",
-    "length": 20490
+    "content_type": "image/avif",
+    "length": 0
   },
   {
-    "url": "https://geolocation.onetrust.com/cookieconsentpub/v1/geo/location",
+    "url": "https://www.siriusxm.com/imgo/eyJrZXkiOiJpZi8zMi8zMjBiNDBjMjQ4OTAzNzAyYmNhOWJiNWY4M2YzYzkwN18xNzk0ODM5NzY5LmpwZyIsImVkaXRzIjpbeyJyZXNpemUiOnsid2lkdGgiOjEyOCwiaGVpZ2h0IjoxMjh9fSx7ImZvcm1hdCI6eyJ0eXBlIjoiYXZpZiJ9fV19",
     "status": 200,
-    "content_type": "application/json",
-    "length": 69
+    "content_type": "image/avif",
+    "length": 0
   },
   {
-    "url": "https://sierra.chat/-/cdn/7sq1-TwO3sU7ndhaS8nGhFP-VvI.js",
+    "url": "https://www.siriusxm.com/imgo/eyJrZXkiOiJhZW0vMjUvMjVjOWM5YmQ1YzIxNWMwZTUwMzg4YTdlZTJhNmU5ZTZfMTczODk1MjAxMS5qcGVnIiwiZWRpdHMiOlt7InJlc2l6ZSI6eyJ3aWR0aCI6MTI4LCJoZWlnaHQiOjEyOH19LHsiZm9ybWF0Ijp7InR5cGUiOiJhdmlmIn19XX0=",
     "status": 200,
-    "content_type": "application/javascript",
-    "length": 16483
-  },
-  {
-    "url": "https://sierra.chat/-/cdn/4Zs4f-edO1DJHKCuLuEnp2wJA1c.js",
-    "status": 200,
-    "content_type": "application/javascript",
-    "length": 17616
-  },
-  {
-    "url": "https://sierra.chat/-/cdn/H88we0Az0Wy0Fot87kHhE2KkCUg.js",
-    "status": 200,
-    "content_type": "application/javascript",
-    "length": 859
-  },
-  {
-    "url": "https://sierra.chat/-/cdn/12efKEzIPmMNvmPBnVSm3V93qng.js",
-    "status": 200,
-    "content_type": "application/javascript",
-    "length": 733
-  },
-  {
-    "url": "https://api.edge-gateway.siriusxm.com/device/v1/devices",
-    "status": 201,
-    "content_type": "application/json",
-    "length": 741
-  },
-  {
-    "url": "https://api.edge-gateway.siriusxm.com/time/v1/metronome",
-    "status": 200,
-    "content_type": "application/json; charset=utf-8",
-    "length": 22
+    "content_type": "image/avif",
+    "length": 0
   },
   {
     "url": "https://assets.adobedtm.com/98980a4572ae/f15a11e17c97/ef079846def4/RC7401b0f0a1614681bae0c0cff51ba0b7-source.min.js",
@@ -642,82 +606,142 @@
     "length": 530
   },
   {
-    "url": "https://sierra.chat/-/cdn/wXg4r1-MD6rqorfT62g0-E_Go64.js",
-    "status": 200,
-    "content_type": "application/javascript",
-    "length": 9877
-  },
-  {
-    "url": "https://sierra.chat/-/cdn/69toxoKKcSaLyLGMa7T0LxC_Dsw.js",
-    "status": 200,
-    "content_type": "application/javascript",
-    "length": 156491
-  },
-  {
-    "url": "https://sierra.chat/-/cdn/RnflltvGXKKuUJwVuaMcHLZoBg0.js",
-    "status": 200,
-    "content_type": "application/javascript",
-    "length": 410451
-  },
-  {
-    "url": "https://sierra.chat/-/cdn/wckAfD8edHiChyUpaCHRWRKu7RQ.js",
-    "status": 200,
-    "content_type": "application/javascript",
-    "length": 631818
-  },
-  {
-    "url": "https://sierra.chat/-/cdn/yARY42bxtKYAan0XmO2ALQVukFU.js",
-    "status": 200,
-    "content_type": "application/javascript",
-    "length": 37093
-  },
-  {
-    "url": "https://sierra.chat/-/cdn/849Im_zlEO1fjK4qQLmEFwmQiVw.js",
-    "status": 200,
-    "content_type": "application/javascript",
-    "length": 46851
-  },
-  {
-    "url": "https://sierra.chat/-/cdn/2uyUhAxHNgsOEuPGT_vMHB0N-Zg.js",
-    "status": 200,
-    "content_type": "application/javascript",
-    "length": 846497
-  },
-  {
-    "url": "https://t.co/1/i/adsct?bci=4&dv=UTC%26en-US%26Google%20Inc.%26Linux%20x86_64%26255%261280%26720%262%2624%261280%26720%260%26na%261&eci=3&event=%7B%7D&event_id=8b30d1cb-e4c7-4b61-9171-3cbe2cff79d6&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=254847de-8e74-498a-9b17-051331687210&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_ch_pv=10.0&tw_document_href=https%3A%2F%2Fwww.siriusxm.com%2Fsports%2Fnfl&tw_engaged_ms=4&tw_iframe_status=0&tw_pid_src=1&tw_session_count=1&tw_session_id=1796768073099-845758882&tw_session_start=1&twpid=tw.1796768073098.31903677413373702&txn_id=o37dn&type=javascript&version=2.4.12",
-    "status": 200,
-    "content_type": "image/gif;charset=utf-8",
-    "length": 0
-  },
-  {
-    "url": "https://analytics.twitter.com/1/i/adsct?bci=4&dv=UTC%26en-US%26Google%20Inc.%26Linux%20x86_64%26255%261280%26720%262%2624%261280%26720%260%26na%261&eci=3&event=%7B%7D&event_id=8b30d1cb-e4c7-4b61-9171-3cbe2cff79d6&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=254847de-8e74-498a-9b17-051331687210&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_ch_pv=10.0&tw_document_href=https%3A%2F%2Fwww.siriusxm.com%2Fsports%2Fnfl&tw_engaged_ms=4&tw_iframe_status=0&tw_pid_src=1&tw_session_count=1&tw_session_id=1796768073099-845758882&tw_session_start=1&twpid=tw.1796768073098.31903677413373702&txn_id=o37dn&type=javascript&version=2.4.12",
-    "status": 200,
-    "content_type": "image/gif;charset=utf-8",
-    "length": 0
-  },
-  {
-    "url": "https://api.edge-gateway.siriusxm.com/time/v1/metronome",
-    "status": 200,
-    "content_type": "application/json; charset=utf-8",
-    "length": 22
-  },
-  {
-    "url": "https://cdn.cookielaw.org/scripttemplates/202508.2.0/otBannerSdk.js",
-    "status": 200,
-    "content_type": "application/javascript",
-    "length": 511525
-  },
-  {
-    "url": "https://api.edge-gateway.siriusxm.com/session/v1/sessions/anonymous",
+    "url": "https://geolocation.onetrust.com/cookieconsentpub/v1/geo/location",
     "status": 200,
     "content_type": "application/json",
-    "length": 1221
+    "length": 68
   },
   {
-    "url": "https://api.edge-gateway.siriusxm.com/time/v1/metronome",
+    "url": "https://www.siriusxm.com/imgo/eyJrZXkiOiJhZW0vOTcvOTc4M2EwY2Q3MzkzOWNmYzcyOWIwMTMyYmY3NWVkZmNfMTY5OTM3NjA4MC5qcGVnIiwiZWRpdHMiOlt7InJlc2l6ZSI6eyJ3aWR0aCI6MTI4LCJoZWlnaHQiOjEyOH19LHsiZm9ybWF0Ijp7InR5cGUiOiJhdmlmIn19XX0=",
     "status": 200,
-    "content_type": "application/json; charset=utf-8",
-    "length": 22
+    "content_type": "image/avif",
+    "length": 0
+  },
+  {
+    "url": "https://www.siriusxm.com/imgo/eyJrZXkiOiJpZi8yNC8yNDdkNzJjZWNhNDUzMmYwODM4YTExOTViNGQxMjEzOF8xNzU0MDM1NDUzLmpwZyIsImVkaXRzIjpbeyJyZXNpemUiOnsid2lkdGgiOjEyOCwiaGVpZ2h0IjoxMjh9fSx7ImZvcm1hdCI6eyJ0eXBlIjoiYXZpZiJ9fV19",
+    "status": 200,
+    "content_type": "image/avif",
+    "length": 0
+  },
+  {
+    "url": "https://sierra.chat/-/cdn/Ket6fOewKMeqWuG4iDjuII6XG-s.js",
+    "status": 200,
+    "content_type": "application/javascript",
+    "length": 859
+  },
+  {
+    "url": "https://sierra.chat/-/cdn/bRyMPGlqDAMuAK9C33ZuRLXE6LQ.js",
+    "status": 200,
+    "content_type": "application/javascript",
+    "length": 16483
+  },
+  {
+    "url": "https://sierra.chat/-/cdn/Mur7vJ1zhb49yAJng1p7km5vpdc.js",
+    "status": 200,
+    "content_type": "application/javascript",
+    "length": 14248
+  },
+  {
+    "url": "https://sierra.chat/-/cdn/WlDD1xtVFqUP54g3ctJszKceFy8.js",
+    "status": 200,
+    "content_type": "application/javascript",
+    "length": 733
+  },
+  {
+    "url": "https://sierra.chat/-/cdn/f-YdNnYtcFKmG59YxbAuKafXV_Q.js",
+    "status": 200,
+    "content_type": "application/javascript",
+    "length": 77
+  },
+  {
+    "url": "https://sierra.chat/-/cdn/G_a4NO9YywHuFgio-rFzR9hgm9E.js",
+    "status": 200,
+    "content_type": "application/javascript",
+    "length": 17616
+  },
+  {
+    "url": "https://sierra.chat/-/cdn/V9vLcz03wvT0-nxA4Rp6qpV3Z5A.js",
+    "status": 200,
+    "content_type": "application/javascript",
+    "length": 10271
+  },
+  {
+    "url": "https://sierra.chat/-/cdn/4fMLLTXoO7mkWL4M94eGvMDfBlk.js",
+    "status": 200,
+    "content_type": "application/javascript",
+    "length": 20488
+  },
+  {
+    "url": "https://www.siriusxm.com/imgo/eyJrZXkiOiJhZW0vMGMvMGMzZjM0ZjgyZDdlYzk5MGM1ZGVkZDE1MGM1OWIzNmRfMTcxOTUwMzE2OS5qcGVnIiwiZWRpdHMiOlt7InJlc2l6ZSI6eyJ3aWR0aCI6MTI4LCJoZWlnaHQiOjEyOH19LHsiZm9ybWF0Ijp7InR5cGUiOiJhdmlmIn19XX0=",
+    "status": 200,
+    "content_type": "image/avif",
+    "length": 0
+  },
+  {
+    "url": "https://www.siriusxm.com/imgo/eyJrZXkiOiJhZW0vY2YvY2Y5MGVhZGRjNGVkMDc0Zjk5OWYyYmE4OGQyZGIyMTdfMTcwMTM2MTI5Ny5qcGVnIiwiZWRpdHMiOlt7InJlc2l6ZSI6eyJ3aWR0aCI6MTI4LCJoZWlnaHQiOjEyOH19LHsiZm9ybWF0Ijp7InR5cGUiOiJhdmlmIn19XX0=",
+    "status": 200,
+    "content_type": "image/avif",
+    "length": 0
+  },
+  {
+    "url": "https://www.siriusxm.com/imgo/eyJrZXkiOiJpZi82Ni82NjliNjZmNzM0MWIzYzYyYTI2MDk1YTk3ZmQ5OGI2MV8xNzgzMTEyNzI4LmpwZyIsImVkaXRzIjpbeyJyZXNpemUiOnsid2lkdGgiOjEyOCwiaGVpZ2h0IjoxMjh9fSx7ImZvcm1hdCI6eyJ0eXBlIjoiYXZpZiJ9fV19",
+    "status": 200,
+    "content_type": "image/avif",
+    "length": 0
+  },
+  {
+    "url": "https://www.siriusxm.com/imgo/eyJrZXkiOiJpZi82Mi82MjNlOGIwNDQ3YjIzMDJjOWU4ZTUxZWE2YzMwMDI0MF8xNzgyMDU0MTQ0LnBuZyIsImVkaXRzIjpbeyJyZXNpemUiOnsid2lkdGgiOjEyOCwiaGVpZ2h0IjoxMjh9fSx7ImZvcm1hdCI6eyJ0eXBlIjoiYXZpZiJ9fV19",
+    "status": 200,
+    "content_type": "image/avif",
+    "length": 0
+  },
+  {
+    "url": "https://www.siriusxm.com/imgo/eyJrZXkiOiJhZW0vMTUvMTU0MzY0ZWEwOWM0NWU5ODBkYmQ0M2RkYjU5NWIyMzlfMTY5OTM2NjY4MC5qcGVnIiwiZWRpdHMiOlt7InJlc2l6ZSI6eyJ3aWR0aCI6MTI4LCJoZWlnaHQiOjEyOH19LHsiZm9ybWF0Ijp7InR5cGUiOiJhdmlmIn19XX0=",
+    "status": 200,
+    "content_type": "image/avif",
+    "length": 0
+  },
+  {
+    "url": "https://www.siriusxm.com/imgo/eyJrZXkiOiJjb250ZW50L2RhbS9zeG0tY29tL3Byb2dyYW1taW5nLWNvbnRlbnQvcG9kY2FzdC9yb3R0ZW4vcm90dGVuLmpwZyIsImVkaXRzIjpbeyJyZXNpemUiOnsid2lkdGgiOjEyOCwiaGVpZ2h0IjoxMjh9fSx7ImZvcm1hdCI6eyJ0eXBlIjoiYXZpZiJ9fV19",
+    "status": 200,
+    "content_type": "image/avif",
+    "length": 0
+  },
+  {
+    "url": "https://www.siriusxm.com/imgo/eyJrZXkiOiJjb250ZW50L2RhbS9zeG0tY29tL3Byb2dyYW1taW5nLWNvbnRlbnQvcG9kY2FzdC9jYWxsLWhlci1kYWRkeS9DYWxsSGVyRGFkeVBvZGNhc3RGUE8uanBlZyIsImVkaXRzIjpbeyJyZXNpemUiOnsid2lkdGgiOjEyOCwiaGVpZ2h0IjoxMjh9fSx7ImZvcm1hdCI6eyJ0eXBlIjoiYXZpZiJ9fV19",
+    "status": 200,
+    "content_type": "image/avif",
+    "length": 0
+  },
+  {
+    "url": "https://www.siriusxm.com/imgo/eyJrZXkiOiJjb250ZW50L2RhbS9zeG0tY29tL2NhbXBhaWducy9ob2xpZGF5cy93aW50ZXIvaG9saWRheS0yMDI2L0VudGl0eS1HZW5lcmljSG9saWRheS0xeDEtQ0VDTS00NzM5OC12MS5qcGciLCJlZGl0cyI6W3sicmVzaXplIjp7IndpZHRoIjo0NTAsImhlaWdodCI6NDUwfX0seyJmb3JtYXQiOnsidHlwZSI6ImF2aWYifX1dfQ==",
+    "status": 200,
+    "content_type": "image/avif",
+    "length": 0
+  },
+  {
+    "url": "https://www.siriusxm.com/imgo/eyJrZXkiOiJhZW0vNGUvNGU2YjViNDQ0NmU1YjBhZTRhOTI5NTQ4MjYyMTk1MDVfMTcyNDg4MTg1MS5qcGVnIiwiZWRpdHMiOlt7InJlc2l6ZSI6eyJ3aWR0aCI6MTI4LCJoZWlnaHQiOjEyOH19LHsiZm9ybWF0Ijp7InR5cGUiOiJhdmlmIn19XX0=",
+    "status": 200,
+    "content_type": "image/avif",
+    "length": 0
+  },
+  {
+    "url": "https://www.siriusxm.com/imgo/eyJrZXkiOiJhZW0vNWMvNWM2MmFjNDFmNDg2Yzc0OGE2YzU1MmI1Yzk0ZmQxMjFfMTczOTIwMzIxNy5wbmciLCJlZGl0cyI6W3sicmVzaXplIjp7IndpZHRoIjoxMjgsImhlaWdodCI6MTI4fX0seyJmb3JtYXQiOnsidHlwZSI6ImF2aWYifX1dfQ==",
+    "status": 200,
+    "content_type": "image/avif",
+    "length": 0
+  },
+  {
+    "url": "https://analytics.twitter.com/1/i/adsct?bci=4&dv=UTC%26en-US%26Google%20Inc.%26Linux%20x86_64%26255%261280%26720%262%2624%261280%26720%260%26na%261&eci=3&event=%7B%7D&event_id=7a89db86-12a5-487d-a398-ac99b5bcb7af&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=cf6bba7f-ad5e-4c53-8034-24112cb4f199&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_ch_pv=10.0&tw_document_href=https%3A%2F%2Fwww.siriusxm.com%2Fsports%2Fnfl&tw_engaged_ms=4&tw_iframe_status=0&tw_pid_src=1&tw_session_count=1&tw_session_id=1796865521087-782415780&tw_session_start=1&twpid=tw.1796865521087.269270908411532810&txn_id=o37dn&type=javascript&version=2.4.14",
+    "status": 200,
+    "content_type": "image/gif;charset=utf-8",
+    "length": 0
+  },
+  {
+    "url": "https://t.co/1/i/adsct?bci=4&dv=UTC%26en-US%26Google%20Inc.%26Linux%20x86_64%26255%261280%26720%262%2624%261280%26720%260%26na%261&eci=3&event=%7B%7D&event_id=7a89db86-12a5-487d-a398-ac99b5bcb7af&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=cf6bba7f-ad5e-4c53-8034-24112cb4f199&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_ch_pv=10.0&tw_document_href=https%3A%2F%2Fwww.siriusxm.com%2Fsports%2Fnfl&tw_engaged_ms=4&tw_iframe_status=0&tw_pid_src=1&tw_session_count=1&tw_session_id=1796865521087-782415780&tw_session_start=1&twpid=tw.1796865521087.269270908411532810&txn_id=o37dn&type=javascript&version=2.4.14",
+    "status": 200,
+    "content_type": "image/gif;charset=utf-8",
+    "length": 0
   },
   {
     "url": "https://insight.adsrvr.org/track/cei?advertiser_id=hf70aa0&cookie_sync=1&upv=3.0.0&upid=wabf9tv&ref=https%3A%2F%2Fwww.siriusxm.com%2Fsports%2Fnfl",
@@ -726,20 +750,116 @@
     "length": 0
   },
   {
-    "url": "https://siriusxmradioinc.us-6.evergage.com/api2/event/prod_us?event=eyJzb3VyY2UiOnsicGFnZVR5cGUiOiJMZWFndWUgUGFnZSIsInVybCI6Imh0dHBzOi8vd3d3LnNpcml1c3htLmNvbS9zcG9ydHMvbmZsIiwidXJsUmVmZXJyZXIiOiIiLCJjaGFubmVsIjoiV2ViIiwiYmVhY29uVmVyc2lvbiI6MTYsImNvbmZpZ1ZlcnNpb24iOiI0MDAiLCJjb250ZW50Wm9uZXMiOlsiY2FfaW5mb2Jhcl90b3Bfb2ZfcGFnZSIsImNhX2luZm9iYXJfYWNjb3VudGNlbnRlcl9sb2dpbiIsIlRhYiBMaXN0IiwiR2xvYmFsIE5hdiBUZXN0IiwiUHJpbWFyeSBQYWNrYWdlIENhcmQgT2ZmZXIiXX0sInVzZXIiOnsiYW5vbnltb3VzSWQiOiI0MzZkZDIxYWE3M2ZiMzNmIiwiaWRlbnRpdGllcyI6e30sImF0dHJpYnV0ZXMiOnt9fSwiaW50ZXJhY3Rpb24iOnsibmFtZSI6IlZpZXcgQ2F0YWxvZyBPYmplY3QiLCJjYXRhbG9nT2JqZWN0Ijp7InR5cGUiOiJMZWFndWUiLCJpZCI6Ik5GTCIsImF0dHJpYnV0ZXMiOnsibmFtZSI6Ik5GTCIsInVybCI6Imh0dHBzOi8vd3d3LnNpcml1c3htLmNvbS9zcG9ydHMvbmZsIiwiaW1hZ2VVcmwiOiJodHRwczovL3d3dy5zaXJpdXN4bS5jb21odHRwczovL3d3dy5zaXJpdXN4bS5jb20vY29udGVudC9kYW0vc3htLWNvbS9sb2dvcy9zeG0vU1hNR2VuZXJpYy1PcGVuR3JhcGgtdjEuanBnIiwiZGVzY3JpcHRpb24iOiJOZXZlciBtaXNzIGEgZm9vdGJhbGwgZ2FtZSBhZ2FpbiEgR2V0IGxpdmUgcGxheS1ieS1wbGF5IGZvciBldmVyeSBnYW1lLCBldmVyeSBnYW1lZGF5LiJ9fX0sInBhZ2VWaWV3Ijp0cnVlLCJjb25zZW50cyI6W10sImFjY291bnQiOnt9LCJfdG9vbHNFdmVudExpbmtJZCI6Ijc1ODg3MDkxMzMxODY4MzEiLCJleHBsYWluIjp0cnVlfQ%3D%3D",
+    "url": "https://sierra.chat/-/cdn/4OKz8OvKZFlOE95Kv6PVa5-TsIc.js",
+    "status": 200,
+    "content_type": "application/javascript",
+    "length": 37093
+  },
+  {
+    "url": "https://api.edge-gateway.siriusxm.com/time/v1/metronome",
+    "status": 200,
+    "content_type": "application/json; charset=utf-8",
+    "length": 22
+  },
+  {
+    "url": "https://sierra.chat/-/cdn/XFz8qOLGR-W7mcjtYKtsbHLb4dA.js",
+    "status": 200,
+    "content_type": "application/javascript",
+    "length": 46851
+  },
+  {
+    "url": "https://sierra.chat/-/cdn/-G5qD5fpG5YAK-n_LkAgUtBkrHI.js",
+    "status": 200,
+    "content_type": "application/javascript",
+    "length": 411300
+  },
+  {
+    "url": "https://api.edge-gateway.siriusxm.com/device/v1/devices",
+    "status": 201,
+    "content_type": "application/json",
+    "length": 741
+  },
+  {
+    "url": "https://cdn.cookielaw.org/scripttemplates/202508.2.0/otBannerSdk.js",
+    "status": 200,
+    "content_type": "application/javascript",
+    "length": 511525
+  },
+  {
+    "url": "https://sierra.chat/-/cdn/Qp333M4Fz4Ohthjac0UGJoGj_eA.js",
+    "status": 200,
+    "content_type": "application/javascript",
+    "length": 156552
+  },
+  {
+    "url": "https://sierra.chat/-/cdn/o0QAMS6096dis5ptAnyEZWd0nmA.js",
+    "status": 200,
+    "content_type": "application/javascript",
+    "length": 632164
+  },
+  {
+    "url": "https://sierra.chat/-/cdn/d_FrYxu6uwZmL8e7YMH0rFEz5oM.js",
+    "status": 200,
+    "content_type": "application/javascript",
+    "length": 847677
+  },
+  {
+    "url": "https://api.edge-gateway.siriusxm.com/time/v1/metronome",
+    "status": 200,
+    "content_type": "application/json; charset=utf-8",
+    "length": 22
+  },
+  {
+    "url": "https://api.edge-gateway.siriusxm.com/time/v1/metronome",
+    "status": 200,
+    "content_type": "application/json; charset=utf-8",
+    "length": 22
+  },
+  {
+    "url": "https://siriusxmradioinc.us-6.evergage.com/api2/event/prod_us?event=eyJzb3VyY2UiOnsicGFnZVR5cGUiOiJMZWFndWUgUGFnZSIsInVybCI6Imh0dHBzOi8vd3d3LnNpcml1c3htLmNvbS9zcG9ydHMvbmZsIiwidXJsUmVmZXJyZXIiOiIiLCJjaGFubmVsIjoiV2ViIiwiYmVhY29uVmVyc2lvbiI6MTYsImNvbmZpZ1ZlcnNpb24iOiI0MDAiLCJjb250ZW50Wm9uZXMiOlsiY2FfaW5mb2Jhcl90b3Bfb2ZfcGFnZSIsImNhX2luZm9iYXJfYWNjb3VudGNlbnRlcl9sb2dpbiIsIlRhYiBMaXN0IiwiR2xvYmFsIE5hdiBUZXN0IiwiUHJpbWFyeSBQYWNrYWdlIENhcmQgT2ZmZXIiXX0sInVzZXIiOnsiYW5vbnltb3VzSWQiOiI0NzlhMzM0NThlOTMxNTJhIiwiaWRlbnRpdGllcyI6e30sImF0dHJpYnV0ZXMiOnt9fSwiaW50ZXJhY3Rpb24iOnsibmFtZSI6IlZpZXcgQ2F0YWxvZyBPYmplY3QiLCJjYXRhbG9nT2JqZWN0Ijp7InR5cGUiOiJMZWFndWUiLCJpZCI6Ik5GTCIsImF0dHJpYnV0ZXMiOnsibmFtZSI6Ik5GTCIsInVybCI6Imh0dHBzOi8vd3d3LnNpcml1c3htLmNvbS9zcG9ydHMvbmZsIiwiaW1hZ2VVcmwiOiJodHRwczovL3d3dy5zaXJpdXN4bS5jb21odHRwczovL3d3dy5zaXJpdXN4bS5jb20vY29udGVudC9kYW0vc3htLWNvbS9sb2dvcy9zeG0vU1hNR2VuZXJpYy1PcGVuR3JhcGgtdjEuanBnIiwiZGVzY3JpcHRpb24iOiJOZXZlciBtaXNzIGEgZm9vdGJhbGwgZ2FtZSBhZ2FpbiEgR2V0IGxpdmUgcGxheS1ieS1wbGF5IGZvciBldmVyeSBnYW1lLCBldmVyeSBnYW1lZGF5LiJ9fX0sInBhZ2VWaWV3Ijp0cnVlLCJjb25zZW50cyI6W10sImFjY291bnQiOnt9LCJfdG9vbHNFdmVudExpbmtJZCI6IjI3NDY3NDg3OTk0MTI5MjI1IiwiZXhwbGFpbiI6dHJ1ZX0%3D",
     "status": 200,
     "content_type": "application/json;charset=UTF-8",
     "length": 137
   },
   {
-    "url": "https://dpm.demdex.net/ibs:dpid=903&dpuuid=0356e572-3dc7-49a4-a214-351efc89d4f9&gdpr=0&gdpr_consent=&redir=https%3A%2F%2Fmatch.adsrvr.org%2Ftrack%2Fcmf%2Fgeneric%3Fttd_pid%3Daam",
-    "status": 302,
+    "url": "https://match.adsrvr.org/track/cei?advertiser_id=hf70aa0&cookie_sync=1&upv=3.0.0&upid=wabf9tv&ref=https%3a%2f%2fwww.siriusxm.com&redirect=1",
+    "status": 200,
+    "content_type": "text/html",
+    "length": 1298
+  },
+  {
+    "url": "https://api.edge-gateway.siriusxm.com/session/v1/sessions/anonymous",
+    "status": 200,
+    "content_type": "application/json",
+    "length": 1217
+  },
+  {
+    "url": "https://js.adsrvr.org/universal_pixel.js",
+    "status": 200,
+    "content_type": "text/javascript",
+    "length": 482
+  },
+  {
+    "url": "https://idsync.rlcdn.com/361776.gif?partner_uid=d74d6518-83b8-465e-9ddd-40a3a8e32808&_redir=https%3A%2F%2Fmatch.adsrvr.org%2Ftrack%2Fcmf%2Fgeneric%3Fttd_pid%3Dliveramp%26ttd_tpi%3D1",
+    "status": 307,
     "content_type": null,
     "length": 0
   },
   {
-    "url": "https://siriusxmradioinc.us-6.evergage.com/pr?.top=137&item=%7B%22type%22%3A%22League%22%2C%22_id%22%3A%22NFL%22%7D&action=View%20Catalog%20Object&.tt=75&.ttdns=1&.dt=475&.lt=825&.btdns=1&.bv=16&_ak=siriusxmradioinc&_ds=prod_us&.scv=400&channel=Web&_r=002145&.anonId=436dd21aa73fb33f&_anon=true",
+    "url": "https://idsync.rlcdn.com/1000.gif?memo=CLCKFhIvCisIARCKERokZDc0ZDY1MTgtODNiOC00NjVlLTlkZGQtNDBhM2E4ZTMyODA4EAAaDQjx--fYBhIFCOgHEABCAEoA",
+    "status": 307,
+    "content_type": null,
+    "length": 0
+  },
+  {
+    "url": "https://siriusxmradioinc.us-6.evergage.com/pr?.top=296&item=%7B%22type%22%3A%22League%22%2C%22_id%22%3A%22NFL%22%7D&action=View%20Catalog%20Object&.tt=208&.ttdns=4&.dt=686&.lt=944&.btdns=1&.bv=16&_ak=siriusxmradioinc&_ds=prod_us&.scv=400&channel=Web&_r=533039&.anonId=479a33458e93152a&_anon=true",
     "status": 204,
+    "content_type": null,
+    "length": 0
+  },
+  {
+    "url": "https://match.sync.ad.cpe.dotomi.com/w/user.sync?ptrid=13&gdpr=0&userid=d74d6518-83b8-465e-9ddd-40a3a8e32808&redirect=https%3A%2F%2Fmatch.adsrvr.org%2Ftrack%2Fcmf%2Fgeneric%3Fttd_pid%3D6szhitj",
+    "status": 302,
     "content_type": null,
     "length": 0
   },
@@ -750,26 +870,68 @@
     "length": 0
   },
   {
-    "url": "https://match.adsrvr.org/track/cei?advertiser_id=hf70aa0&cookie_sync=1&upv=3.0.0&upid=wabf9tv&ref=https%3a%2f%2fwww.siriusxm.com&redirect=1",
+    "url": "https://secure-gl.imrworldwide.com/cgi-bin/m?ci=tradedesk&cg=d74d6518-83b8-465e-9ddd-40a3a8e32808",
     "status": 200,
-    "content_type": "text/html",
-    "length": 1364
-  },
-  {
-    "url": "https://js.adsrvr.org/universal_pixel.js",
-    "status": 200,
-    "content_type": "text/javascript",
-    "length": 482
-  },
-  {
-    "url": "https://cm.g.doubleclick.net/pixel?google_nid=TheTradeDesk&google_cm&google_sc&google_hm=MDM1NmU1NzItM2RjNy00OWE0LWEyMTQtMzUxZWZjODlkNGY5&gdpr=0&gdpr_consent=&ttd_tdid=0356e572-3dc7-49a4-a214-351efc89d4f9",
-    "status": 302,
-    "content_type": "text/html; charset=UTF-8",
+    "content_type": "image/gif",
     "length": 0
   },
   {
-    "url": "https://dpm.demdex.net/demconf.jpg?et:ibs%7cdata:dpid=903&dpuuid=0356e572-3dc7-49a4-a214-351efc89d4f9&gdpr=0&gdpr_consent=&redir=https%3A%2F%2Fmatch.adsrvr.org%2Ftrack%2Fcmf%2Fgeneric%3Fttd_pid%3Daam",
+    "url": "https://pippio.com/api/sync?pid=5324&it=1&iv=cba934de8841bd262ad945fdd48be1f7445fada16eef6d907ae1b98f135d849c791426b5417dce21&_=2",
+    "status": 307,
+    "content_type": null,
+    "length": 0
+  },
+  {
+    "url": "https://match.adsrvr.org/track/cmf/generic?ttd_pid=6szhitj",
+    "status": 200,
+    "content_type": "image/gif",
+    "length": 0
+  },
+  {
+    "url": "https://assets.adobedtm.com/98980a4572ae/f15a11e17c97/ef079846def4/RCd14bbfe5793148748e8a012912e7e0ea-source.min.js",
+    "status": 200,
+    "content_type": "application/x-javascript",
+    "length": 767
+  },
+  {
+    "url": "https://px.ads.linkedin.com/db_sync?pid=10339&puuid=cba934de8841bd262ad945fdd48be1f7445fada16eef6d907ae1b98f135d849c791426b5417dce21&rand=04674696",
     "status": 302,
+    "content_type": null,
+    "length": 0
+  },
+  {
+    "url": "https://www.googletagmanager.com/gtag/js?id=DC-9170879&cx=c&gtm=4e6c81",
+    "status": 200,
+    "content_type": "application/javascript; charset=UTF-8",
+    "length": 431312
+  },
+  {
+    "url": "https://assets.adobedtm.com/98980a4572ae/f15a11e17c97/ef079846def4/RCd09af1cb32ab407f9e9820e0dbf0c629-source.min.js",
+    "status": 200,
+    "content_type": "application/x-javascript",
+    "length": 2844
+  },
+  {
+    "url": "https://www.googletagmanager.com/gtag/js?id=AW-1066622487&cx=c&gtm=4e6c81",
+    "status": 200,
+    "content_type": "application/javascript; charset=UTF-8",
+    "length": 602824
+  },
+  {
+    "url": "https://www.googletagmanager.com/gtag/js?id=AW-808791726&cx=c&gtm=4e6c81",
+    "status": 200,
+    "content_type": "application/javascript; charset=UTF-8",
+    "length": 521426
+  },
+  {
+    "url": "https://cdn.cookielaw.org/consent/a94ca794-e01f-45f7-a5c0-0cae5107e46e/019987be-da81-75ee-902e-b1dc56a7e4ef/en.json",
+    "status": 200,
+    "content_type": "application/json",
+    "length": 140538
+  },
+  {
+    "url": "https://px.ads.linkedin.com/db_sync?pid=10339&puuid=cba934de8841bd262ad945fdd48be1f7445fada16eef6d907ae1b98f135d849c791426b5417dce21&rand=04674696&expected_cookie=22e540a8-e622-4b63-a5fb-dbba5cf002b3",
+    "status": 200,
     "content_type": null,
     "length": 0
   },
@@ -780,70 +942,10 @@
     "length": 409
   },
   {
-    "url": "https://assets.adobedtm.com/98980a4572ae/f15a11e17c97/ef079846def4/RCd14bbfe5793148748e8a012912e7e0ea-source.min.js",
-    "status": 200,
-    "content_type": "application/x-javascript",
-    "length": 767
-  },
-  {
-    "url": "https://cm.g.doubleclick.net/pixel?google_nid=TheTradeDesk&google_cm=&google_sc=&google_hm=MDM1NmU1NzItM2RjNy00OWE0LWEyMTQtMzUxZWZjODlkNGY5&gdpr=0&gdpr_consent=&ttd_tdid=0356e572-3dc7-49a4-a214-351efc89d4f9&google_tc=",
-    "status": 302,
-    "content_type": "text/html; charset=UTF-8",
-    "length": 0
-  },
-  {
-    "url": "https://www.googletagmanager.com/gtag/js?id=DC-9170879&cx=c&gtm=4e6c71h2",
-    "status": 200,
-    "content_type": "application/javascript; charset=UTF-8",
-    "length": 431299
-  },
-  {
-    "url": "https://ib.adnxs.com/getuid?https%3a%2f%2fmatch.adsrvr.org%2ftrack%2fcmf%2fappnexus%3fttd%3d1%26anid%3d%24UID&ttd_tdid=0356e572-3dc7-49a4-a214-351efc89d4f9",
-    "status": 307,
-    "content_type": "text/html; charset=utf-8",
-    "length": 0
-  },
-  {
-    "url": "https://ib.adnxs.com/bounce?%2Fgetuid%3Fhttps%253a%252f%252fmatch.adsrvr.org%252ftrack%252fcmf%252fappnexus%253fttd%253d1%2526anid%253d%2524UID%26ttd_tdid%3D0356e572-3dc7-49a4-a214-351efc89d4f9",
-    "status": 302,
-    "content_type": "text/html; charset=utf-8",
-    "length": 0
-  },
-  {
-    "url": "https://cdn.cookielaw.org/consent/a94ca794-e01f-45f7-a5c0-0cae5107e46e/019987be-da81-75ee-902e-b1dc56a7e4ef/en.json",
+    "url": "https://ingest.quantummetric.com/horizon/siriusxm?T=B&u=https%3A%2F%2Fwww.siriusxm.com%2Fsports%2Fnfl&t=1796865521264&v=1796865521269&P=0&N=0&S=0&b=1339&z=1",
     "status": 200,
     "content_type": "application/json",
-    "length": 140538
-  },
-  {
-    "url": "https://www.googletagmanager.com/gtag/js?id=AW-1066622487&cx=c&gtm=4e6c71h2",
-    "status": 200,
-    "content_type": "application/javascript; charset=UTF-8",
-    "length": 602754
-  },
-  {
-    "url": "https://assets.adobedtm.com/98980a4572ae/f15a11e17c97/ef079846def4/RCd09af1cb32ab407f9e9820e0dbf0c629-source.min.js",
-    "status": 200,
-    "content_type": "application/x-javascript",
-    "length": 2844
-  },
-  {
-    "url": "https://match.adsrvr.org/track/cmf/generic?ttd_pid=aam",
-    "status": 200,
-    "content_type": "image/gif",
-    "length": 0
-  },
-  {
-    "url": "https://match.adsrvr.org/track/cmf/google?g_uuid=&gdpr=0&gdpr_consent=&ttd_tdid=0356e572-3dc7-49a4-a214-351efc89d4f9&google_gid=CAESELiiArj6saCJAD6vuYqxl5E&google_cver=1",
-    "status": 200,
-    "content_type": "image/gif",
-    "length": 0
-  },
-  {
-    "url": "https://cdn.cookielaw.org/scripttemplates/202508.2.0/assets/v2/otPcPanel.json",
-    "status": 200,
-    "content_type": "application/json",
-    "length": 70088
+    "length": 90
   },
   {
     "url": "https://cdn.cookielaw.org/scripttemplates/202508.2.0/assets/otFlat.json",
@@ -852,10 +954,10 @@
     "length": 15345
   },
   {
-    "url": "https://www.googletagmanager.com/gtag/js?id=AW-808791726&cx=c&gtm=4e6c71h2",
+    "url": "https://cdn.cookielaw.org/scripttemplates/202508.2.0/assets/v2/otPcPanel.json",
     "status": 200,
-    "content_type": "application/javascript; charset=UTF-8",
-    "length": 521356
+    "content_type": "application/json",
+    "length": 70088
   },
   {
     "url": "https://cdn.cookielaw.org/scripttemplates/202508.2.0/assets/otCommonStyles.css",
@@ -870,12 +972,6 @@
     "length": 651
   },
   {
-    "url": "https://match.adsrvr.org/track/cmf/appnexus?ttd=1&anid=2740750056282578672&ttd_tdid=0356e572-3dc7-49a4-a214-351efc89d4f9",
-    "status": 200,
-    "content_type": "image/gif",
-    "length": 0
-  },
-  {
     "url": "https://cdn.cookielaw.org/logos/static/powered_by_logo.svg",
     "status": 200,
     "content_type": "image/svg+xml",
@@ -888,135 +984,27 @@
     "length": 0
   },
   {
+    "url": "https://ingest.quantummetric.com/horizon/siriusxm?T=B&u=https%3A%2F%2Fwww.siriusxm.com%2Fsports%2Fnfl&t=1796865521264&v=1796865521386&H=f1fd196b47b82d8273b8aabc&s=5fb8dea0f7224b39bad77077cc3e1376&P=1&N=1&S=0&b=849&z=1",
+    "status": 200,
+    "content_type": "application/json",
+    "length": 0
+  },
+  {
+    "url": "https://ingest.quantummetric.com/horizon/siriusxm?T=B&u=https%3A%2F%2Fwww.siriusxm.com%2Fsports%2Fnfl&t=1796865521264&v=1796865521374&H=f1fd196b47b82d8273b8aabc&s=5fb8dea0f7224b39bad77077cc3e1376&U=41e889e2088baff18392da81d297637b&Q=1&Y=1&X=4bc759ad4b754b1a880b775ed00377ad&S=0&b=516256&z=1",
+    "status": 200,
+    "content_type": "application/json",
+    "length": 0
+  },
+  {
     "url": "https://cdn.cookielaw.org/logos/static/ot_guard_logo.svg",
     "status": 200,
     "content_type": "image/svg+xml",
     "length": 497
   },
   {
-    "url": "https://www.googletagmanager.com/a?id=DC-9170879&v=3&t=t&pid=1616069864&gtm=45fe6c71h2v9181637395za200zb869737875zd869737875xf1&cv=2&rv=6c71&tc=7&x=2&tag_exp=115616985~115938465~115938469~119404696~120213116~120385423~123785232~124324574~124324582~124664543&es=1&e=gtm.init&eid=2&u=AAAAAAAAAAAAAAAAAAAAAABA&h=Ag&tr=1ogtautoevents.1ogt1pdatav2.1ccdflfirst.1ccdfllast&ti=2ogtautoevents.2ogt1pdatav2.2ccdflfirst.2ccdfllast&z=0",
-    "status": 200,
-    "content_type": "text/html",
-    "length": 0
-  },
-  {
-    "url": "https://www.googletagmanager.com/a?id=DC-9170879&v=3&t=t&pid=1616069864&gtm=45fe6c71h2v9181637395za200zb869737875zd869737875xf1&cv=2&rv=6c71&tc=7&x=2&tag_exp=115616985~115938465~115938469~119404696~120213116~120385423~123785232~124324574~124324582~124664543&es=1&e=gtm.js&eid=3&u=AAAAAAAAAAAAAAAAAAAAAABA&h=Ag&tr=1rep&ti=2rep&z=0",
-    "status": 200,
-    "content_type": "text/html",
-    "length": 0
-  },
-  {
-    "url": "https://www.googletagmanager.com/a?id=DC-9170879&v=3&t=t&pid=1616069864&gtm=45fe6c71h2v9181637395za200zb869737875zd869737875xf1&cv=2&rv=6c71&tc=7&x=2&tag_exp=115616985~115938465~115938469~119404696~120213116~120385423~123785232~124324574~124324582~124664543&es=1&e=gtag.config&eid=4&u=AAAAAAAAAAAAAAAAAAAAAABA&h=Ag&z=0",
-    "status": 200,
-    "content_type": "text/html",
-    "length": 0
-  },
-  {
-    "url": "https://www.googletagmanager.com/a?id=DC-9170879&v=3&t=t&pid=1616069864&gtm=45fe6c71h2v9181637395za200zb869737875zd869737875xf1&cv=2&rv=6c71&tc=7&x=2&tag_exp=115616985~115938465~115938469~117628655~119404696~120213116~120385423~123322203~123785232~124324574~124324582~124664543&es=1&e=gtag.config&eid=5&u=AAAAAAAAAAAAAAAAAAAAAABA&ut=AgAAgAAB&h=Ag&epr=1DC.2DC&tr=1destdc&ti=2destdc&z=0",
-    "status": 200,
-    "content_type": "text/html",
-    "length": 0
-  },
-  {
-    "url": "https://ingest.quantummetric.com/horizon/siriusxm?T=B&u=https%3A%2F%2Fwww.siriusxm.com%2Fsports%2Fnfl&t=1796768073450&v=1796768073455&P=0&N=0&S=0&b=1389&z=1",
+    "url": "https://ingest.quantummetric.com/horizon/siriusxm?T=B&u=https%3A%2F%2Fwww.siriusxm.com%2Fsports%2Fnfl&t=1796865521264&v=1796865521372&H=f1fd196b47b82d8273b8aabc&s=5fb8dea0f7224b39bad77077cc3e1376&U=41e889e2088baff18392da81d297637b&N=0&Q=2&S=0&b=763&z=1",
     "status": 200,
     "content_type": "application/json",
-    "length": 90
-  },
-  {
-    "url": "https://www.googletagmanager.com/a?id=DC-9170879&v=3&t=t&pid=1616069864&gtm=45fe6c71h2v9181637395za200zb869737875zd869737875xf1&cv=2&rv=6c71&tc=7&x=2&tag_exp=115616985~115938465~115938469~117628655~119404696~120213116~120385423~123322203~123785232~124324574~124324582~124664543&es=1&e=gtag.config&eid=6&u=AAAAAAAAAAAAAAAAAAAAAABA&ut=AgAAgAAB&h=Ag&epr=1DC&z=0",
-    "status": 200,
-    "content_type": "text/html",
-    "length": 0
-  },
-  {
-    "url": "https://www.google.com/ccm/collect?rcb=16&frm=0&apvc=1&auid=2084851847.1796768074&dt=NFL%20Games%20Today%3A%20Live%20Radio%20Play-by-Play%20%26%20Schedule%20%7C%20SiriusXM&tid=DC-9170879&en=page_view&dl=https%3A%2F%2Fwww.siriusxm.com%2Fsports%2Fnfl&scrsrc=www.googletagmanager.com&rnd=248050699.1796768074&navt=n&npa=0&gtm=45fe6c71h2v9181637395za208zb869737875zd869737875xecxf1&gcd=13l3l3l3l1l1&dma=0&tag_exp=115616985~115938465~115938469~117628655~119404696~120213116~120385423~123322203~123785232~124324574~124324582~124664543&tft=1796768074104&tfd=2356&tids=DC-9170879&fmt=8",
-    "status": 200,
-    "content_type": null,
-    "length": 0
-  },
-  {
-    "url": "https://ad.doubleclick.net/ccm/s/collect?auid=2084851847.1796768074&gtm=45fe6c71h2v9181637395za208zb869737875zd869737875xecxf1&fmt=8",
-    "status": 204,
-    "content_type": null,
-    "length": 0
-  },
-  {
-    "url": "https://browser-intake-datadoghq.com/api/v2/rum?ddsource=browser&ddtags=sdk_version%3A5.35.1%2Capi%3Axhr%2Cenv%3Aproddelv%2Cservice%3Asxm-cecm-web-www%2Cversion%3Arelease%2FMX_6800&dd-api-key=pub2efebd86de973d3161e20023ac07e68a&dd-evp-origin-version=5.35.1&dd-evp-origin=browser&dd-request-id=f6be978c-ceae-4410-afa5-5da880e8a051&batch_time=1796768074139",
-    "status": 202,
-    "content_type": "application/json",
-    "length": 53
-  },
-  {
-    "url": "https://ingest.quantummetric.com/horizon/siriusxm?T=B&u=https%3A%2F%2Fwww.siriusxm.com%2Fsports%2Fnfl&t=1796768073450&v=1796768073590&H=4a81186ba3502569645b0299&s=d2178f07a66747adae656122c9b66221&U=7978d055919560173fa218f7cda7bc6f&N=0&Q=2&S=0&b=764&z=1",
-    "status": 200,
-    "content_type": "application/json",
-    "length": 0
-  },
-  {
-    "url": "https://ingest.quantummetric.com/horizon/siriusxm?T=B&u=https%3A%2F%2Fwww.siriusxm.com%2Fsports%2Fnfl&t=1796768073450&v=1796768073602&H=4a81186ba3502569645b0299&s=d2178f07a66747adae656122c9b66221&P=1&N=1&S=0&b=1640&z=1",
-    "status": 200,
-    "content_type": "application/json",
-    "length": 0
-  },
-  {
-    "url": "https://ingest.quantummetric.com/horizon/siriusxm?T=B&u=https%3A%2F%2Fwww.siriusxm.com%2Fsports%2Fnfl&t=1796768073450&v=1796768073592&H=4a81186ba3502569645b0299&s=d2178f07a66747adae656122c9b66221&U=7978d055919560173fa218f7cda7bc6f&Q=1&Y=1&X=4e41016721744e98b16a321f63b34b6d&S=0&b=540243&z=1",
-    "status": 200,
-    "content_type": "application/json",
-    "length": 0
-  },
-  {
-    "url": "https://browser-intake-datadoghq.com/api/v2/rum?ddsource=browser&ddtags=sdk_version%3A5.35.1%2Capi%3Afetch%2Cenv%3Aproddelv%2Cservice%3Asxm-cecm-web-www%2Cversion%3Arelease%2FMX_6800&dd-api-key=pub2efebd86de973d3161e20023ac07e68a&dd-evp-origin-version=5.35.1&dd-evp-origin=browser&dd-request-id=8d761357-2a3e-4f38-956a-0a49aa5eb4b6&batch_time=1796768074116",
-    "status": 202,
-    "content_type": "application/json",
-    "length": 53
-  },
-  {
-    "url": "https://browser-intake-datadoghq.com/api/v2/rum?ddsource=browser&ddtags=sdk_version%3A5.35.1%2Capi%3Afetch%2Cenv%3Aproddelv%2Cservice%3Asxm-cecm-web-www%2Cversion%3Arelease%2FMX_6800&dd-api-key=pub2efebd86de973d3161e20023ac07e68a&dd-evp-origin-version=5.35.1&dd-evp-origin=browser&dd-request-id=eb0e42aa-1635-4db5-b184-f37c09320071&batch_time=1796768074118",
-    "status": 202,
-    "content_type": "application/json",
-    "length": 53
-  },
-  {
-    "url": "https://browser-intake-datadoghq.com/api/v2/rum?ddsource=browser&ddtags=sdk_version%3A5.35.1%2Capi%3Afetch%2Cenv%3Aproddelv%2Cservice%3Asxm-cecm-web-www%2Cversion%3Arelease%2FMX_6800&dd-api-key=pub2efebd86de973d3161e20023ac07e68a&dd-evp-origin-version=5.35.1&dd-evp-origin=browser&dd-request-id=b7961b16-8969-48a1-bb04-60947e1c406f&batch_time=1796768074120",
-    "status": 202,
-    "content_type": "application/json",
-    "length": 53
-  },
-  {
-    "url": "https://browser-intake-datadoghq.com/api/v2/rum?ddsource=browser&ddtags=sdk_version%3A5.35.1%2Capi%3Afetch%2Cenv%3Aproddelv%2Cservice%3Asxm-cecm-web-www%2Cversion%3Arelease%2FMX_6800&dd-api-key=pub2efebd86de973d3161e20023ac07e68a&dd-evp-origin-version=5.35.1&dd-evp-origin=browser&dd-request-id=28e68042-88b4-489b-aa2f-6dfbf4d78e91&batch_time=1796768074113",
-    "status": 202,
-    "content_type": "application/json",
-    "length": 53
-  },
-  {
-    "url": "https://googleads.g.doubleclick.net/pagead/viewthroughconversion/1066622487/?random=1796768074303&cv=11&fst=1796768074303&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6c71h2v873651601za208zb869737875zd869737875xecxf1&gcd=13l3l3l3l1l1&dma=0&tag_exp=115938465~115938468~117628655~120213116~120385422~123322203~124324574~124324582~124334914&u_w=1280&u_h=720&url=https%3A%2F%2Fwww.siriusxm.com%2Fsports%2Fnfl&rcb=1&frm=0&tiba=NFL%20Games%20Today%3A%20Live%20Radio%20Play-by-Play%20%26%20Schedule%20%7C%20SiriusXM&hn=www.googleadservices.com&rdp=0&npa=0&pscdl=noapi&auid=2084851847.1796768074&uaa=x86&uab=64&uafvl=HeadlessChrome%3B153.0.8010.12%7CNot_A%2520Brand%3B8.0.0.0%7CChromium%3B153.0.8010.12&uamb=0&uam=&uap=Windows&uapv=10.0&uaw=0&_tu=AAI&data=event%3Dgtag.config&ept=9&rfmt=3&fmt=4",
-    "status": 200,
-    "content_type": "text/javascript; charset=UTF-8",
-    "length": 6669
-  },
-  {
-    "url": "https://www.google.com/rmkt/collect/1066622487/?random=1796768074303&cv=11&fst=1796768074303&fmt=8&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6c71h2v873651601za208zb869737875zd869737875xecxf1&gcd=13l3l3l3l1l1&dma=0&tag_exp=115938465~115938468~117628655~120213116~120385422~123322203~124324574~124324582~124334914&u_w=1280&u_h=720&url=https%3A%2F%2Fwww.siriusxm.com%2Fsports%2Fnfl&rcb=1&frm=0&tiba=NFL%20Games%20Today%3A%20Live%20Radio%20Play-by-Play%20%26%20Schedule%20%7C%20SiriusXM&hn=www.googleadservices.com&rdp=0&npa=0&pscdl=noapi&auid=2084851847.1796768074&uaa=x86&uab=64&uafvl=HeadlessChrome%3B153.0.8010.12%7CNot_A%2520Brand%3B8.0.0.0%7CChromium%3B153.0.8010.12&uamb=0&uam=&uap=Windows&uapv=10.0&uaw=0&_tu=AAI&data=event%3Dgtag.config&ept=68&gcp=5",
-    "status": 200,
-    "content_type": null,
-    "length": 0
-  },
-  {
-    "url": "https://www.google.com/ccm/collect?rcb=1&frm=0&apvc=0&auid=2084851847.1796768074&dt=NFL%20Games%20Today%3A%20Live%20Radio%20Play-by-Play%20%26%20Schedule%20%7C%20SiriusXM&tid=AW-1066622487&en=page_view&dl=https%3A%2F%2Fwww.siriusxm.com%2Fsports%2Fnfl&scrsrc=www.googletagmanager.com&rnd=248050699.1796768074&navt=n&npa=0&gtm=45be6c71h2v873651601za208zb869737875zd869737875xecxf1&gcd=13l3l3l3l1l1&dma=0&tag_exp=115938465~115938468~117628655~120213116~120385422~123322203~124324574~124324582~124334914&tft=1796768074337&tfd=2590&tids=AW-1066622487&fmt=8",
-    "status": 200,
-    "content_type": null,
-    "length": 0
-  },
-  {
-    "url": "https://www.google.com/ccm/collect?rcb=1&frm=0&apvc=0&auid=2084851847.1796768074&dt=NFL%20Games%20Today%3A%20Live%20Radio%20Play-by-Play%20%26%20Schedule%20%7C%20SiriusXM&tid=AW-1066622487&en=page_view&dl=https%3A%2F%2Fwww.siriusxm.com%2Fsports%2Fnfl&scrsrc=www.googletagmanager.com&rnd=248050699.1796768074&navt=n&npa=0&_tu=AAI&gtm=45be6c71h2v873651601za208zb869737875zd869737875xecxf1&gcd=13l3l3l3l1l1&dma=0&tag_exp=115938465~115938468~117628655~120213116~120385422~123322203~124324574~124324582~124334914&tft=1796768074338&tfd=2591&tids=AW-1066622487&fmt=8",
-    "status": 200,
-    "content_type": null,
-    "length": 0
-  },
-  {
-    "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-GCXHT89C8T&gtm=45be6c71h2v873651601za208zb869737875zd869737875xf1&_p=1796768072863&gcd=13l3l3l3l1l1&npa=0&dma=0&cid=1991137500.1796768074&frm=0&ngs=1&pscdl=noapi&rcb=1&sr=1280x720&uaa=x86&uab=64&uafvl=HeadlessChrome%3B153.0.8010.12%7CNot_A%2520Brand%3B8.0.0.0%7CChromium%3B153.0.8010.12&uam=&uamb=0&uap=Windows&uapv=10.0&uaw=0&ul=en-us&_s=1&tag_exp=115938465~115938468~117628655~120213116~120385422~123322203~124324574~124324582~124334914&sid=1796768074&sct=1&seg=0&dl=https%3A%2F%2Fwww.siriusxm.com%2Fsports%2Fnfl&dt=NFL%20Games%20Today%3A%20Live%20Radio%20Play-by-Play%20%26%20Schedule%20%7C%20SiriusXM&_tu=AAI&en=page_view&_fv=1&_nsi=1&_ss=1&_ee=1&tfd=2583",
-    "status": 204,
-    "content_type": "text/plain",
     "length": 0
   },
   {
@@ -1026,85 +1014,121 @@
     "length": 1824
   },
   {
-    "url": "https://browser-intake-datadoghq.com/api/v2/rum?ddsource=browser&ddtags=sdk_version%3A5.35.1%2Capi%3Axhr%2Cenv%3Aproddelv%2Cservice%3Asxm-cecm-web-www%2Cversion%3Arelease%2FMX_6800&dd-api-key=pub2efebd86de973d3161e20023ac07e68a&dd-evp-origin-version=5.35.1&dd-evp-origin=browser&dd-request-id=4f67321f-f4ab-40b3-843e-18934226783f&batch_time=1796768074402",
-    "status": 202,
-    "content_type": "application/json",
-    "length": 53
-  },
-  {
-    "url": "https://browser-intake-datadoghq.com/api/v2/rum?ddsource=browser&ddtags=sdk_version%3A5.35.1%2Capi%3Axhr%2Cenv%3Aproddelv%2Cservice%3Asxm-cecm-web-www%2Cversion%3Arelease%2FMX_6800&dd-api-key=pub2efebd86de973d3161e20023ac07e68a&dd-evp-origin-version=5.35.1&dd-evp-origin=browser&dd-request-id=147eefbb-fe24-4373-9032-b64c58d40a77&batch_time=1796768074395",
-    "status": 202,
-    "content_type": "application/json",
-    "length": 53
-  },
-  {
-    "url": "https://browser-intake-datadoghq.com/api/v2/rum?ddsource=browser&ddtags=sdk_version%3A5.35.1%2Capi%3Axhr%2Cenv%3Aproddelv%2Cservice%3Asxm-cecm-web-www%2Cversion%3Arelease%2FMX_6800&dd-api-key=pub2efebd86de973d3161e20023ac07e68a&dd-evp-origin-version=5.35.1&dd-evp-origin=browser&dd-request-id=4255ee88-82d7-4df6-85db-7788f00fd210&batch_time=1796768074404",
-    "status": 202,
-    "content_type": "application/json",
-    "length": 53
-  },
-  {
-    "url": "https://browser-intake-datadoghq.com/api/v2/rum?ddsource=browser&ddtags=sdk_version%3A5.35.1%2Capi%3Axhr%2Cenv%3Aproddelv%2Cservice%3Asxm-cecm-web-www%2Cversion%3Arelease%2FMX_6800&dd-api-key=pub2efebd86de973d3161e20023ac07e68a&dd-evp-origin-version=5.35.1&dd-evp-origin=browser&dd-request-id=efd3a38f-7a32-4132-b573-6107e5b4f39b&batch_time=1796768074397",
-    "status": 202,
-    "content_type": "application/json",
-    "length": 53
-  },
-  {
-    "url": "https://browser-intake-datadoghq.com/api/v2/rum?ddsource=browser&ddtags=sdk_version%3A5.35.1%2Capi%3Axhr%2Cenv%3Aproddelv%2Cservice%3Asxm-cecm-web-www%2Cversion%3Arelease%2FMX_6800&dd-api-key=pub2efebd86de973d3161e20023ac07e68a&dd-evp-origin-version=5.35.1&dd-evp-origin=browser&dd-request-id=1f289b35-a0b5-4939-a957-50c41c741d78&batch_time=1796768074400",
-    "status": 202,
-    "content_type": "application/json",
-    "length": 53
-  },
-  {
-    "url": "https://ingest.quantummetric.com/horizon/siriusxm?T=B&u=https%3A%2F%2Fwww.siriusxm.com%2Fsports%2Fnfl&t=1796768073450&v=1796768073788&H=4a81186ba3502569645b0299&s=d2178f07a66747adae656122c9b66221&N=1&Q=2&S=764&b=95356&z=1",
+    "url": "https://ingest.quantummetric.com/horizon/siriusxm?T=B&u=https%3A%2F%2Fwww.siriusxm.com%2Fsports%2Fnfl&t=1796865521264&v=1796865521571&H=f1fd196b47b82d8273b8aabc&s=5fb8dea0f7224b39bad77077cc3e1376&N=1&Q=2&S=763&b=1024&z=1",
     "status": 200,
     "content_type": "application/json",
     "length": 0
   },
   {
-    "url": "https://www.google.com/rmkt/collect/10933071182/?random=1796768074504&cv=11&fst=1796768074504&fmt=8&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6c71h2v895058477za208zb869737875zd869737875xecxf1&gcd=13l3l3l3l1l1&dma=0&tag_exp=115938465~115938469~117628655~120213116~120385423~123322203~123785234~124324574~124324582~124334915&u_w=1280&u_h=720&url=https%3A%2F%2Fwww.siriusxm.com%2Fsports%2Fnfl&rcb=14&frm=0&tiba=NFL%20Games%20Today%3A%20Live%20Radio%20Play-by-Play%20%26%20Schedule%20%7C%20SiriusXM&hn=www.googleadservices.com&rdp=0&npa=0&pscdl=noapi&auid=2084851847.1796768074&uaa=x86&uab=64&uafvl=HeadlessChrome%3B153.0.8010.12%7CNot_A%2520Brand%3B8.0.0.0%7CChromium%3B153.0.8010.12&uamb=0&uam=&uap=Windows&uapv=10.0&uaw=0&_tu=AAI&data=event%3Dgtag.config&ept=68&gcp=5",
+    "url": "https://insight.adsrvr.org/track/realtimeconversion",
+    "status": 200,
+    "content_type": "application/json",
+    "length": 36
+  },
+  {
+    "url": "https://www.google.com/ccm/collect?rcb=8&frm=0&apvc=1&auid=1281010684.1796865522&dt=NFL%20Games%20Today%3A%20Live%20Radio%20Play-by-Play%20%26%20Schedule%20%7C%20SiriusXM&tid=DC-9170879&en=page_view&dl=https%3A%2F%2Fwww.siriusxm.com%2Fsports%2Fnfl&scrsrc=www.googletagmanager.com&rnd=1421649518.1796865522&navt=n&npa=0&gtm=45fe6c81v9181637395za208zb869737875zd869737875xecxf1&gcd=13l3l3l3l1l1&dma=0&tag_exp=115616986~115938466~115938469~119404697~120213116~120385422~123322203~124706729~124706737&tft=1796865522203&tfd=2640&tids=DC-9170879&fmt=8",
     "status": 200,
     "content_type": null,
     "length": 0
   },
   {
-    "url": "https://googleads.g.doubleclick.net/pagead/viewthroughconversion/10933071182/?random=1796768074504&cv=11&fst=1796768074504&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6c71h2v895058477za208zb869737875zd869737875xecxf1&gcd=13l3l3l3l1l1&dma=0&tag_exp=115938465~115938469~117628655~120213116~120385423~123322203~123785234~124324574~124324582~124334915&u_w=1280&u_h=720&url=https%3A%2F%2Fwww.siriusxm.com%2Fsports%2Fnfl&rcb=14&frm=0&tiba=NFL%20Games%20Today%3A%20Live%20Radio%20Play-by-Play%20%26%20Schedule%20%7C%20SiriusXM&hn=www.googleadservices.com&rdp=0&npa=0&pscdl=noapi&auid=2084851847.1796768074&uaa=x86&uab=64&uafvl=HeadlessChrome%3B153.0.8010.12%7CNot_A%2520Brand%3B8.0.0.0%7CChromium%3B153.0.8010.12&uamb=0&uam=&uap=Windows&uapv=10.0&uaw=0&_tu=AAI&data=event%3Dgtag.config&ept=9&rfmt=3&fmt=4",
+    "url": "https://ad.doubleclick.net/ccm/s/collect?auid=1281010684.1796865522&gtm=45fe6c81v9181637395za208zb869737875zd869737875xecxf1&fmt=8",
+    "status": 204,
+    "content_type": null,
+    "length": 0
+  },
+  {
+    "url": "https://www.google.com/rmkt/collect/1066622487/?random=1796865522347&cv=11&fst=1796865522347&fmt=8&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6c81v873651601za208zb869737875zd869737875xecxf1&gcd=13l3l3l3l1l1&dma=0&tag_exp=115938466~115938468~120213116~120385423~123322203~124706729~124706737~124896444&u_w=1280&u_h=720&url=https%3A%2F%2Fwww.siriusxm.com%2Fsports%2Fnfl&rcb=0&frm=0&tiba=NFL%20Games%20Today%3A%20Live%20Radio%20Play-by-Play%20%26%20Schedule%20%7C%20SiriusXM&hn=www.googleadservices.com&rdp=0&npa=0&pscdl=noapi&auid=1281010684.1796865522&uaa=x86&uab=64&uafvl=HeadlessChrome%3B153.0.8010.12%7CNot_A%2520Brand%3B8.0.0.0%7CChromium%3B153.0.8010.12&uamb=0&uam=&uap=Windows&uapv=10.0&uaw=0&_tu=AAI&data=event%3Dgtag.config&ept=68&gcp=5",
+    "status": 200,
+    "content_type": null,
+    "length": 0
+  },
+  {
+    "url": "https://googleads.g.doubleclick.net/pagead/viewthroughconversion/1066622487/?random=1796865522347&cv=11&fst=1796865522347&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6c81v873651601za208zb869737875zd869737875xecxf1&gcd=13l3l3l3l1l1&dma=0&tag_exp=115938466~115938468~120213116~120385423~123322203~124706729~124706737~124896444&u_w=1280&u_h=720&url=https%3A%2F%2Fwww.siriusxm.com%2Fsports%2Fnfl&rcb=0&frm=0&tiba=NFL%20Games%20Today%3A%20Live%20Radio%20Play-by-Play%20%26%20Schedule%20%7C%20SiriusXM&hn=www.googleadservices.com&rdp=0&npa=0&pscdl=noapi&auid=1281010684.1796865522&uaa=x86&uab=64&uafvl=HeadlessChrome%3B153.0.8010.12%7CNot_A%2520Brand%3B8.0.0.0%7CChromium%3B153.0.8010.12&uamb=0&uam=&uap=Windows&uapv=10.0&uaw=0&_tu=AAI&data=event%3Dgtag.config&ept=9&rfmt=3&fmt=4",
     "status": 200,
     "content_type": "text/javascript; charset=UTF-8",
-    "length": 6681
+    "length": 6638
   },
   {
-    "url": "https://www.google.com/rmkt/collect/808791726/?random=1796768074533&cv=11&fst=1796768074533&fmt=8&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6c71h2v895058477za208zb869737875zd869737875xecxf1&gcd=13l3l3l3l1l1&dma=0&tag_exp=115938465~115938469~117628655~120213116~120385423~123322203~123785234~124324574~124324582~124334915&u_w=1280&u_h=720&url=https%3A%2F%2Fwww.siriusxm.com%2Fsports%2Fnfl&rcb=14&frm=0&tiba=NFL%20Games%20Today%3A%20Live%20Radio%20Play-by-Play%20%26%20Schedule%20%7C%20SiriusXM&hn=www.googleadservices.com&rdp=0&npa=0&pscdl=noapi&auid=2084851847.1796768074&uaa=x86&uab=64&uafvl=HeadlessChrome%3B153.0.8010.12%7CNot_A%2520Brand%3B8.0.0.0%7CChromium%3B153.0.8010.12&uamb=0&uam=&uap=Windows&uapv=10.0&uaw=0&_tu=AAI&data=event%3Dgtag.config&ept=68&gcp=5",
+    "url": "https://www.google.com/ccm/collect?rcb=0&frm=0&apvc=0&auid=1281010684.1796865522&dt=NFL%20Games%20Today%3A%20Live%20Radio%20Play-by-Play%20%26%20Schedule%20%7C%20SiriusXM&tid=AW-1066622487&en=page_view&dl=https%3A%2F%2Fwww.siriusxm.com%2Fsports%2Fnfl&scrsrc=www.googletagmanager.com&rnd=1421649518.1796865522&navt=n&npa=0&gtm=45be6c81v873651601za208zb869737875zd869737875xecxf1&gcd=13l3l3l3l1l1&dma=0&tag_exp=115938466~115938468~120213116~120385423~123322203~124706729~124706737~124896444&tft=1796865522372&tfd=2809&tids=AW-1066622487&fmt=8",
     "status": 200,
     "content_type": null,
     "length": 0
   },
   {
-    "url": "https://www.google.com/ccm/collect?rcb=14&frm=0&apvc=0&auid=2084851847.1796768074&dt=NFL%20Games%20Today%3A%20Live%20Radio%20Play-by-Play%20%26%20Schedule%20%7C%20SiriusXM&tid=AW-10933071182&en=page_view&dl=https%3A%2F%2Fwww.siriusxm.com%2Fsports%2Fnfl&scrsrc=www.googletagmanager.com&rnd=248050699.1796768074&navt=n&npa=0&_tu=AAI&gtm=45be6c71h2v895058477za208zb869737875zd869737875xecxf1&gcd=13l3l3l3l1l1&dma=0&tag_exp=115938465~115938469~117628655~120213116~120385423~123322203~123785234~124324574~124324582~124334915&tft=1796768074557&tfd=2809&tids=AW-10933071182~AW-808791726&fmt=8",
+    "url": "https://www.google.com/ccm/collect?rcb=0&frm=0&apvc=0&auid=1281010684.1796865522&dt=NFL%20Games%20Today%3A%20Live%20Radio%20Play-by-Play%20%26%20Schedule%20%7C%20SiriusXM&tid=AW-1066622487&en=page_view&dl=https%3A%2F%2Fwww.siriusxm.com%2Fsports%2Fnfl&scrsrc=www.googletagmanager.com&rnd=1421649518.1796865522&navt=n&npa=0&_tu=AAI&gtm=45be6c81v873651601za208zb869737875zd869737875xecxf1&gcd=13l3l3l3l1l1&dma=0&tag_exp=115938466~115938468~120213116~120385423~123322203~124706729~124706737~124896444&tft=1796865522373&tfd=2810&tids=AW-1066622487&fmt=8",
     "status": 200,
     "content_type": null,
     "length": 0
   },
   {
-    "url": "https://googleads.g.doubleclick.net/pagead/viewthroughconversion/808791726/?random=1796768074533&cv=11&fst=1796768074533&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6c71h2v895058477za208zb869737875zd869737875xecxf1&gcd=13l3l3l3l1l1&dma=0&tag_exp=115938465~115938469~117628655~120213116~120385423~123322203~123785234~124324574~124324582~124334915&u_w=1280&u_h=720&url=https%3A%2F%2Fwww.siriusxm.com%2Fsports%2Fnfl&rcb=14&frm=0&tiba=NFL%20Games%20Today%3A%20Live%20Radio%20Play-by-Play%20%26%20Schedule%20%7C%20SiriusXM&hn=www.googleadservices.com&rdp=0&npa=0&pscdl=noapi&auid=2084851847.1796768074&uaa=x86&uab=64&uafvl=HeadlessChrome%3B153.0.8010.12%7CNot_A%2520Brand%3B8.0.0.0%7CChromium%3B153.0.8010.12&uamb=0&uam=&uap=Windows&uapv=10.0&uaw=0&_tu=AAI&data=event%3Dgtag.config&ept=9&rfmt=3&fmt=4",
+    "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-GCXHT89C8T&gtm=45be6c81v873651601za208zb869737875zd869737875xf1&_p=1796865520805&gcd=13l3l3l3l1l1&npa=0&dma=0&cid=1080446410.1796865522&frm=0&ngs=1&pscdl=noapi&rcb=0&sr=1280x720&uaa=x86&uab=64&uafvl=HeadlessChrome%3B153.0.8010.12%7CNot_A%2520Brand%3B8.0.0.0%7CChromium%3B153.0.8010.12&uam=&uamb=0&uap=Windows&uapv=10.0&uaw=0&ul=en-us&_s=1&tag_exp=115938466~115938468~120213116~120385423~123322203~124706729~124706737~124896444&sid=1796865522&sct=1&seg=0&dl=https%3A%2F%2Fwww.siriusxm.com%2Fsports%2Fnfl&dt=NFL%20Games%20Today%3A%20Live%20Radio%20Play-by-Play%20%26%20Schedule%20%7C%20SiriusXM&_tu=AAI&en=page_view&_fv=1&_nsi=1&_ss=1&_ee=1&tfd=2804",
+    "status": 204,
+    "content_type": "text/plain",
+    "length": 0
+  },
+  {
+    "url": "https://www.google.com/rmkt/collect/10933071182/?random=1796865522482&cv=11&fst=1796865522482&fmt=8&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6c81v895058477za208zb869737875zd869737875xecxf1&gcd=13l3l3l3l1l1&dma=0&tag_exp=115938466~115938468~119404697~120213116~120385422~123322203~124706729~124706737~124896446&u_w=1280&u_h=720&url=https%3A%2F%2Fwww.siriusxm.com%2Fsports%2Fnfl&rcb=8&frm=0&tiba=NFL%20Games%20Today%3A%20Live%20Radio%20Play-by-Play%20%26%20Schedule%20%7C%20SiriusXM&hn=www.googleadservices.com&rdp=0&npa=0&pscdl=noapi&auid=1281010684.1796865522&uaa=x86&uab=64&uafvl=HeadlessChrome%3B153.0.8010.12%7CNot_A%2520Brand%3B8.0.0.0%7CChromium%3B153.0.8010.12&uamb=0&uam=&uap=Windows&uapv=10.0&uaw=0&_tu=AAI&data=event%3Dgtag.config&ept=68&gcp=5",
+    "status": 200,
+    "content_type": null,
+    "length": 0
+  },
+  {
+    "url": "https://googleads.g.doubleclick.net/pagead/viewthroughconversion/10933071182/?random=1796865522482&cv=11&fst=1796865522482&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6c81v895058477za208zb869737875zd869737875xecxf1&gcd=13l3l3l3l1l1&dma=0&tag_exp=115938466~115938468~119404697~120213116~120385422~123322203~124706729~124706737~124896446&u_w=1280&u_h=720&url=https%3A%2F%2Fwww.siriusxm.com%2Fsports%2Fnfl&rcb=8&frm=0&tiba=NFL%20Games%20Today%3A%20Live%20Radio%20Play-by-Play%20%26%20Schedule%20%7C%20SiriusXM&hn=www.googleadservices.com&rdp=0&npa=0&pscdl=noapi&auid=1281010684.1796865522&uaa=x86&uab=64&uafvl=HeadlessChrome%3B153.0.8010.12%7CNot_A%2520Brand%3B8.0.0.0%7CChromium%3B153.0.8010.12&uamb=0&uam=&uap=Windows&uapv=10.0&uaw=0&_tu=AAI&data=event%3Dgtag.config&ept=9&rfmt=3&fmt=4",
     "status": 200,
     "content_type": "text/javascript; charset=UTF-8",
-    "length": 6679
+    "length": 6668
   },
   {
-    "url": "https://www.google.com/pagead/1p-user-list/1066622487/?random=1796768074303&cv=11&fst=1796767200000&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6c71h2v873651601za208zb869737875zd869737875xecxf1&gcd=13l3l3l3l1l1&dma=0&tag_exp=115938465~115938468~117628655~120213116~120385422~123322203~124324574~124324582~124334914&u_w=1280&u_h=720&url=https%3A%2F%2Fwww.siriusxm.com%2Fsports%2Fnfl&rcb=1&frm=0&tiba=NFL%20Games%20Today%3A%20Live%20Radio%20Play-by-Play%20%26%20Schedule%20%7C%20SiriusXM&hn=www.googleadservices.com&rdp=0&npa=0&pscdl=noapi&auid=2084851847.1796768074&uaa=x86&uab=64&uafvl=HeadlessChrome%3B153.0.8010.12%7CNot_A%2520Brand%3B8.0.0.0%7CChromium%3B153.0.8010.12&uamb=0&uam=&uap=Windows&uapv=10.0&uaw=0&_tu=AAI&data=event%3Dgtag.config&ept=9&rfmt=3&fmt=3&is_vtc=1&cid=CAQS4gEAogo4dZGWEKXjVrknIrFlt0JkLhEB8RE7sLeWP5unzlbs3EJDsCwfBMELBMtiJXHOmT7FhgqRXBCfdFSvzlKODFuEIBdWC6m0Xm_tf0K6oee3iiD-t1S1TGdAEcYgvxzJ8hoQ7ftiioVm7qhSU-kgJ401VhWFKBI3KBZWAIa4DMLR1EMUPCaVq8qylFMaE05s6DkLmICigHAQ2kRH6kWULUJOpq8_ze685eWAkqqmod7wXWqm8rSRVrjUSvNcyiBmYDg1Ch1Y6iCREN0gwFhZvp-AGIckJyKtGDYX1GBpX8IZ&random=3375515511&rmt_tld=0&ipr=y",
+    "url": "https://www.google.com/rmkt/collect/808791726/?random=1796865522509&cv=11&fst=1796865522509&fmt=8&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6c81v895058477za208zb869737875zd869737875xecxf1&gcd=13l3l3l3l1l1&dma=0&tag_exp=115938466~115938468~119404697~120213116~120385422~123322203~124706729~124706737~124896446&u_w=1280&u_h=720&url=https%3A%2F%2Fwww.siriusxm.com%2Fsports%2Fnfl&rcb=8&frm=0&tiba=NFL%20Games%20Today%3A%20Live%20Radio%20Play-by-Play%20%26%20Schedule%20%7C%20SiriusXM&hn=www.googleadservices.com&rdp=0&npa=0&pscdl=noapi&auid=1281010684.1796865522&uaa=x86&uab=64&uafvl=HeadlessChrome%3B153.0.8010.12%7CNot_A%2520Brand%3B8.0.0.0%7CChromium%3B153.0.8010.12&uamb=0&uam=&uap=Windows&uapv=10.0&uaw=0&_tu=AAI&data=event%3Dgtag.config&ept=68&gcp=5",
+    "status": 200,
+    "content_type": null,
+    "length": 0
+  },
+  {
+    "url": "https://www.googletagmanager.com/a?id=AW-808791726&v=3&t=t&pid=1290167895&gtm=45be6c81v895058477za200zb869737875zd869737875xf1&cv=4&rv=6c81&tc=20&tag_exp=115938466~115938468~119404697~120213116~120385422~124706729~124706737~124896446&es=1&e=gtm.init&eid=2&u=AAAAAAAAAAAAAAAAAAAAAABA&h=Ag&tr=1ogtautoevents.1ogtadsdatatos.1ogt1pdatav2.1ccdadsfirst.1ccdpreautopii.1ccdemform.1ccdadsfirst.1ccdenablecm.1ccdpreautopii.1ccdadd1pdata.1ccdempageview.1ccdadd1pdata.1ccdadsconvmarking.1ccdadslast.1ccdadslast&ti=2ogtautoevents.2ogtadsdatatos.2ogt1pdatav2.2ccdadsfirst.2ccdpreautopii.2ccdemform.2ccdadsfirst.2ccdenablecm.2ccdpreautopii.2ccdadd1pdata.2ccdempageview.2ccdadd1pdata.2ccdadsconvmarking.2ccdadslast.2ccdadslast&z=0",
+    "status": 200,
+    "content_type": "text/html",
+    "length": 0
+  },
+  {
+    "url": "https://www.googletagmanager.com/a?id=AW-808791726&v=3&t=t&pid=1290167895&gtm=45be6c81v895058477za200zb869737875zd869737875xf1&cv=4&rv=6c81&tc=20&tag_exp=115938466~115938468~119404697~120213116~120385422~124706729~124706737~124896446&es=1&e=gtm.js&eid=3&u=AAAAAAAAAAAAAAAAAAAAAABA&h=Ag&tr=1rep.1rep&ti=2rep.2rep&z=0",
+    "status": 200,
+    "content_type": "text/html",
+    "length": 0
+  },
+  {
+    "url": "https://www.googletagmanager.com/a?id=AW-808791726&v=3&t=t&pid=1290167895&gtm=45be6c81v895058477za200zb869737875zd869737875xf1&cv=4&rv=6c81&tc=20&tag_exp=115938466~115938468~119404697~120213116~120385422~124706729~124706737~124896446&es=1&e=gtag.config&eid=4&u=AAAAAAAAAAAAAAAAAAAAAABA&h=Ag&z=0",
+    "status": 200,
+    "content_type": "text/html",
+    "length": 0
+  },
+  {
+    "url": "https://www.google.com/ccm/collect?rcb=8&frm=0&apvc=0&auid=1281010684.1796865522&dt=NFL%20Games%20Today%3A%20Live%20Radio%20Play-by-Play%20%26%20Schedule%20%7C%20SiriusXM&tid=AW-10933071182&en=page_view&dl=https%3A%2F%2Fwww.siriusxm.com%2Fsports%2Fnfl&scrsrc=www.googletagmanager.com&rnd=1421649518.1796865522&navt=n&npa=0&_tu=AAI&gtm=45be6c81v895058477za208zb869737875zd869737875xecxf1&gcd=13l3l3l3l1l1&dma=0&tag_exp=115938466~115938468~119404697~120213116~120385422~123322203~124706729~124706737~124896446&tft=1796865522530&tfd=2968&tids=AW-10933071182~AW-808791726&fmt=8",
+    "status": 200,
+    "content_type": null,
+    "length": 0
+  },
+  {
+    "url": "https://www.googletagmanager.com/a?id=AW-808791726&v=3&t=t&pid=1290167895&gtm=45be6c81v895058477za200zb869737875zd869737875xf1&cv=4&rv=6c81&tc=20&tag_exp=115938466~115938468~119404697~120213116~120385422~124706729~124706737~124896446&es=1&e=gtag.config&eid=5&u=AAAAAAAAAAAAAAAAAAAAAABA&h=Ag&z=0",
+    "status": 200,
+    "content_type": "text/html",
+    "length": 0
+  },
+  {
+    "url": "https://www.googletagmanager.com/a?id=AW-808791726&v=3&t=t&pid=1290167895&gtm=45be6c81v895058477za200zb869737875zd869737875xf1&cv=4&rv=6c81&tc=20&tag_exp=115938466~115938468~119404697~120213116~120385422~124706729~124706737~124896446&es=1&e=gtag.config&eid=6&u=AAAAAAAAAAAAAAAAAAAAAABA&h=Ag&z=0",
+    "status": 200,
+    "content_type": "text/html",
+    "length": 0
+  },
+  {
+    "url": "https://www.google.com/pagead/1p-user-list/10933071182/?random=1796865522482&cv=11&fst=1796864400000&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6c81v895058477za208zb869737875zd869737875xecxf1&gcd=13l3l3l3l1l1&dma=0&tag_exp=115938466~115938468~119404697~120213116~120385422~123322203~124706729~124706737~124896446&u_w=1280&u_h=720&url=https%3A%2F%2Fwww.siriusxm.com%2Fsports%2Fnfl&rcb=8&frm=0&tiba=NFL%20Games%20Today%3A%20Live%20Radio%20Play-by-Play%20%26%20Schedule%20%7C%20SiriusXM&hn=www.googleadservices.com&rdp=0&npa=0&pscdl=noapi&auid=1281010684.1796865522&uaa=x86&uab=64&uafvl=HeadlessChrome%3B153.0.8010.12%7CNot_A%2520Brand%3B8.0.0.0%7CChromium%3B153.0.8010.12&uamb=0&uam=&uap=Windows&uapv=10.0&uaw=0&_tu=AAI&data=event%3Dgtag.config&ept=9&rfmt=3&fmt=3&is_vtc=1&cid=CAQS4gEAogo4dcbDJ5aNR_-fiINAQyKs-E6fkG-sMQ3zsT29hiUZXWVEJJaEySVUnpN1ktct-3UsR3SzPporqfjU0mkrVOrgzJk5R4-97u_04V48VO3ljzLh-OjH7YyQVThO493BvhGhxNU0hNM5PPgUvYlF0De8WQf7JRO4AUGOxKOULASerJE64XnfRSWUFWAgz0al08qXMtGB92ZRYbBl-6R4FLVxB7pkVTqPzJAEqQ04F0XeojzF5ezScmCBf2g2JeYXKAvvVTkQ2_cn0D3YmKwsFZO09mdeWPzwexw4LCSxU0zu&random=3991326779&rmt_tld=0&ipr=y",
     "status": 200,
     "content_type": "image/gif",
     "length": 0
   },
   {
-    "url": "https://www.google.com/pagead/1p-user-list/808791726/?random=1796768074533&cv=11&fst=1796767200000&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6c71h2v895058477za208zb869737875zd869737875xecxf1&gcd=13l3l3l3l1l1&dma=0&tag_exp=115938465~115938469~117628655~120213116~120385423~123322203~123785234~124324574~124324582~124334915&u_w=1280&u_h=720&url=https%3A%2F%2Fwww.siriusxm.com%2Fsports%2Fnfl&rcb=14&frm=0&tiba=NFL%20Games%20Today%3A%20Live%20Radio%20Play-by-Play%20%26%20Schedule%20%7C%20SiriusXM&hn=www.googleadservices.com&rdp=0&npa=0&pscdl=noapi&auid=2084851847.1796768074&uaa=x86&uab=64&uafvl=HeadlessChrome%3B153.0.8010.12%7CNot_A%2520Brand%3B8.0.0.0%7CChromium%3B153.0.8010.12&uamb=0&uam=&uap=Windows&uapv=10.0&uaw=0&_tu=AAI&data=event%3Dgtag.config&ept=9&rfmt=3&fmt=3&is_vtc=1&cid=CAQS4gEAogo4dfUksQ7faIqYW4A0wdY6VBKq2PShxCJm2QAkDLxAiEMUf0BB_vKIbTA9UF2Fh5cPq5dZiixhSl-tLqRq-q4i0nldcxKFR-2p5Yre20RkW9D2E2CffNX_xcTfuJafrqXM86e3KR43KHN-XCFp2iMX_vf1wDMBlzOUvGKEahL1wvBsRd0PiwOry_iQNCF0YR0cVqzykryiXrkQploaLw3VsHjp5vHuRBfW9pHQC6YLgWdO_eXNX1RZ9XKDsJCKtGKETSaTEB0uV3rmemjdx6A0JMmU2yfgwL6bqpvJB9z_&random=3036414630&rmt_tld=0&ipr=y",
-    "status": 200,
-    "content_type": "image/gif",
-    "length": 0
-  },
-  {
-    "url": "https://www.google.com/pagead/1p-user-list/10933071182/?random=1796768074504&cv=11&fst=1796767200000&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6c71h2v895058477za208zb869737875zd869737875xecxf1&gcd=13l3l3l3l1l1&dma=0&tag_exp=115938465~115938469~117628655~120213116~120385423~123322203~123785234~124324574~124324582~124334915&u_w=1280&u_h=720&url=https%3A%2F%2Fwww.siriusxm.com%2Fsports%2Fnfl&rcb=14&frm=0&tiba=NFL%20Games%20Today%3A%20Live%20Radio%20Play-by-Play%20%26%20Schedule%20%7C%20SiriusXM&hn=www.googleadservices.com&rdp=0&npa=0&pscdl=noapi&auid=2084851847.1796768074&uaa=x86&uab=64&uafvl=HeadlessChrome%3B153.0.8010.12%7CNot_A%2520Brand%3B8.0.0.0%7CChromium%3B153.0.8010.12&uamb=0&uam=&uap=Windows&uapv=10.0&uaw=0&_tu=AAI&data=event%3Dgtag.config&ept=9&rfmt=3&fmt=3&is_vtc=1&cid=CAQS4gEAogo4dTBx5pUyLhn1NUhlhflezNTw7NQO4RtiYb_QcLMCVI9hg2N8KiHUc58vw3zcUeGSBvkVZl7OBDzEef4dJlC3kBA2eQHrQ-xAiaLW5Eh25wEys38MJG6U6zLTDsCkNcuI-1NfEATARp8dkhZuNdUWEK56PqrQO3wSXRZxyD6fTKzvxq3Vlj6Y7jGAW0sy7tTTk8KhaG3Whbop_kv6UCQjOYwt2brxXfKLVYAJcddZ34vZnhs25XfYPyi4m2auysYyx3KNavze7dIr8WU8DFKOetTVc80BtecFnCj-pG0u&random=1357523192&rmt_tld=0&ipr=y",
+    "url": "https://www.google.com/pagead/1p-user-list/1066622487/?random=1796865522347&cv=11&fst=1796864400000&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6c81v873651601za208zb869737875zd869737875xecxf1&gcd=13l3l3l3l1l1&dma=0&tag_exp=115938466~115938468~120213116~120385423~123322203~124706729~124706737~124896444&u_w=1280&u_h=720&url=https%3A%2F%2Fwww.siriusxm.com%2Fsports%2Fnfl&rcb=0&frm=0&tiba=NFL%20Games%20Today%3A%20Live%20Radio%20Play-by-Play%20%26%20Schedule%20%7C%20SiriusXM&hn=www.googleadservices.com&rdp=0&npa=0&pscdl=noapi&auid=1281010684.1796865522&uaa=x86&uab=64&uafvl=HeadlessChrome%3B153.0.8010.12%7CNot_A%2520Brand%3B8.0.0.0%7CChromium%3B153.0.8010.12&uamb=0&uam=&uap=Windows&uapv=10.0&uaw=0&_tu=AAI&data=event%3Dgtag.config&ept=9&rfmt=3&fmt=3&is_vtc=1&cid=CAQS1AEAogo4dQFVGwgC40FUhavVGGr6t_fvEupOE3xEmnNQGURKSSIouRyw3-sGUvS2dS4hKhT17bI1iOd3ga6IqKDViOgJdhNEHDc4EoUAc_hL0vGFfLrWR1AR4hun3xG3iosQ8VBSqcUXFRHHD9HgoxPztA6Ilgfh_GBA-rh7j6yzwE6OmleqGJZPgyarsZ7j382PcesWa43CCW7mbrEsVe3Jc8dPieZJW58Seq4GWcamuhqxrQG2us5LxaxHvBTxObYGi1XK3ZGwhoo80pmr6a3fzV0biA&random=282806375&rmt_tld=0&ipr=y",
     "status": 200,
     "content_type": "image/gif",
     "length": 0
@@ -1116,28 +1140,22 @@
     "length": 578
   },
   {
+    "url": "https://googleads.g.doubleclick.net/pagead/viewthroughconversion/808791726/?random=1796865522509&cv=11&fst=1796865522509&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6c81v895058477za208zb869737875zd869737875xecxf1&gcd=13l3l3l3l1l1&dma=0&tag_exp=115938466~115938468~119404697~120213116~120385422~123322203~124706729~124706737~124896446&u_w=1280&u_h=720&url=https%3A%2F%2Fwww.siriusxm.com%2Fsports%2Fnfl&rcb=8&frm=0&tiba=NFL%20Games%20Today%3A%20Live%20Radio%20Play-by-Play%20%26%20Schedule%20%7C%20SiriusXM&hn=www.googleadservices.com&rdp=0&npa=0&pscdl=noapi&auid=1281010684.1796865522&uaa=x86&uab=64&uafvl=HeadlessChrome%3B153.0.8010.12%7CNot_A%2520Brand%3B8.0.0.0%7CChromium%3B153.0.8010.12&uamb=0&uam=&uap=Windows&uapv=10.0&uaw=0&_tu=AAI&data=event%3Dgtag.config&ept=9&rfmt=3&fmt=4",
+    "status": 200,
+    "content_type": "text/javascript; charset=UTF-8",
+    "length": 6666
+  },
+  {
     "url": "https://assets.adobedtm.com/98980a4572ae/f15a11e17c97/ef079846def4/RCfc8463f1d16f4ecfa0124913845311c4-source.min.js",
     "status": 200,
     "content_type": "application/x-javascript",
     "length": 2270
   },
   {
-    "url": "https://browser-intake-datadoghq.com/api/v2/rum?ddsource=browser&ddtags=sdk_version%3A5.35.1%2Capi%3Afetch%2Cenv%3Aproddelv%2Cservice%3Asxm-cecm-web-www%2Cversion%3Arelease%2FMX_6800&dd-api-key=pub2efebd86de973d3161e20023ac07e68a&dd-evp-origin-version=5.35.1&dd-evp-origin=browser&dd-request-id=8dfa631b-7e1d-4e05-9d09-2a9c3b26c0a6&batch_time=1796768074607",
-    "status": 202,
-    "content_type": "application/json",
-    "length": 53
-  },
-  {
-    "url": "https://insight.adsrvr.org/track/realtimeconversion",
+    "url": "https://www.google.com/pagead/1p-user-list/808791726/?random=1796865522509&cv=11&fst=1796864400000&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6c81v895058477za208zb869737875zd869737875xecxf1&gcd=13l3l3l3l1l1&dma=0&tag_exp=115938466~115938468~119404697~120213116~120385422~123322203~124706729~124706737~124896446&u_w=1280&u_h=720&url=https%3A%2F%2Fwww.siriusxm.com%2Fsports%2Fnfl&rcb=8&frm=0&tiba=NFL%20Games%20Today%3A%20Live%20Radio%20Play-by-Play%20%26%20Schedule%20%7C%20SiriusXM&hn=www.googleadservices.com&rdp=0&npa=0&pscdl=noapi&auid=1281010684.1796865522&uaa=x86&uab=64&uafvl=HeadlessChrome%3B153.0.8010.12%7CNot_A%2520Brand%3B8.0.0.0%7CChromium%3B153.0.8010.12&uamb=0&uam=&uap=Windows&uapv=10.0&uaw=0&_tu=AAI&data=event%3Dgtag.config&ept=9&rfmt=3&fmt=3&is_vtc=1&cid=CAQS4gEAogo4dbwxJS4mLOeZy2ZKC8pud9A12LZcogCRNX4b61iAI6Ysxr-aG8_NNQNSMBe0KT9ZYU4jguqS6N2siID_HRhWsmOSokSg4VDbrvDjJAszfipVmFGoWJ0QrzOG3Ej3sxS84csXYd8J0lPViv7GQ58CKXdZGOrluJOZn0TXbDOxjeoEC7gV7_jMzOYBTrsjzKE7mmVoCQXsWB4v-M8Bc7BkyQcvcoyu_HD8H_WmQNU65x8TVwUmqaA1mLSKogNy9nbtNtmnF_3bwXUSRHzXx6KafZYxJvhr7P0tUu-KFQAC&random=2404257485&rmt_tld=0&ipr=y",
     "status": 200,
-    "content_type": "application/json",
-    "length": 36
-  },
-  {
-    "url": "https://browser-intake-datadoghq.com/api/v2/rum?ddsource=browser&ddtags=sdk_version%3A5.35.1%2Capi%3Afetch%2Cenv%3Aproddelv%2Cservice%3Asxm-cecm-web-www%2Cversion%3Arelease%2FMX_6800&dd-api-key=pub2efebd86de973d3161e20023ac07e68a&dd-evp-origin-version=5.35.1&dd-evp-origin=browser&dd-request-id=965b9090-9a8b-4514-8c31-1628ef0d1570&batch_time=1796768074604",
-    "status": 202,
-    "content_type": "application/json",
-    "length": 53
+    "content_type": "image/gif",
+    "length": 0
   },
   {
     "url": "https://assets.adobedtm.com/98980a4572ae/f15a11e17c97/ef079846def4/RC8d53d8d33e2f44589505fcbfdba4af56-source.min.js",
@@ -1158,40 +1176,22 @@
     "length": 903
   },
   {
-    "url": "https://www.googleadservices.com/pagead/conversion.js",
-    "status": 200,
-    "content_type": "text/javascript; charset=UTF-8",
-    "length": 67492
-  },
-  {
-    "url": "https://browser-intake-datadoghq.com/api/v2/rum?ddsource=browser&ddtags=sdk_version%3A5.35.1%2Capi%3Afetch%2Cenv%3Aproddelv%2Cservice%3Asxm-cecm-web-www%2Cversion%3Arelease%2FMX_6800&dd-api-key=pub2efebd86de973d3161e20023ac07e68a&dd-evp-origin-version=5.35.1&dd-evp-origin=browser&dd-request-id=958ec180-2be3-46e7-8ff6-d5b3f200815a&batch_time=1796768074686",
-    "status": 202,
-    "content_type": "application/json",
-    "length": 53
-  },
-  {
     "url": "https://assets.adobedtm.com/98980a4572ae/f15a11e17c97/ef079846def4/RCba671f15b85048348ba88d98868d97c0-source.min.js",
     "status": 200,
     "content_type": "application/x-javascript",
     "length": 326
   },
   {
-    "url": "https://googleads.g.doubleclick.net/pagead/viewthroughconversion/1066622487/?random=1796768074765&cv=9&fst=1796768074765&num=1&guid=ON&resp=GooglemKTybQhCsO&eid=375603261%2C466465925%2C512247839%2C658953495&u_h=720&u_w=1280&ig=1&frm=0&url=https%3A%2F%2Fwww.siriusxm.com%2Fsports%2Fnfl&tiba=NFL%20Games%20Today%3A%20Live%20Radio%20Play-by-Play%20%26%20Schedule%20%7C%20SiriusXM&hn=www.googleadservices.com&uaa=x86&uab=64&uam=&uap=Windows&uapv=10.0&uaw=0&uafvl=HeadlessChrome%3B153.0.8010.12%7CNot_A%2520Brand%3B8.0.0.0%7CChromium%3B153.0.8010.12&rfmt=3&fmt=4",
+    "url": "https://www.googleadservices.com/pagead/conversion.js",
     "status": 200,
     "content_type": "text/javascript; charset=UTF-8",
-    "length": 6391
+    "length": 67492
   },
   {
-    "url": "https://connect.facebook.net/en_US/fbevents.js",
+    "url": "https://googleads.g.doubleclick.net/pagead/viewthroughconversion/1066622487/?random=1796865522752&cv=9&fst=1796865522752&num=1&guid=ON&resp=GooglemKTybQhCsO&eid=376635470%2C375603261%2C466465925%2C512247839%2C658953495&u_h=720&u_w=1280&ig=1&frm=0&url=https%3A%2F%2Fwww.siriusxm.com%2Fsports%2Fnfl&tiba=NFL%20Games%20Today%3A%20Live%20Radio%20Play-by-Play%20%26%20Schedule%20%7C%20SiriusXM&hn=www.googleadservices.com&uaa=x86&uab=64&uam=&uap=Windows&uapv=10.0&uaw=0&uafvl=HeadlessChrome%3B153.0.8010.12%7CNot_A%2520Brand%3B8.0.0.0%7CChromium%3B153.0.8010.12&rfmt=3&fmt=4",
     "status": 200,
-    "content_type": "application/x-javascript; charset=utf-8",
-    "length": 445403
-  },
-  {
-    "url": "https://www.google.com/pagead/1p-user-list/1066622487/?random=1796768074765&cv=9&fst=1796767200000&num=1&guid=ON&resp=GooglemKTybQhCsO&eid=375603261%2C466465925%2C512247839%2C658953495&u_h=720&u_w=1280&ig=1&frm=0&url=https%3A%2F%2Fwww.siriusxm.com%2Fsports%2Fnfl&tiba=NFL%20Games%20Today%3A%20Live%20Radio%20Play-by-Play%20%26%20Schedule%20%7C%20SiriusXM&hn=www.googleadservices.com&uaa=x86&uab=64&uam=&uap=Windows&uapv=10.0&uaw=0&uafvl=HeadlessChrome%3B153.0.8010.12%7CNot_A%2520Brand%3B8.0.0.0%7CChromium%3B153.0.8010.12&rfmt=3&fmt=3&is_vtc=1&cid=CAQS4gEAogo4dQQHfQ59tTseCSJmOnI2NAV5dNGieyb3kgumhYMuVZSrhMi4j6SEIyumXSwdnBhNvtHDaOgjmU1Hff9uAWQ4VzyoSmDD7epJq7NqvJuHuyUf0J0ofXKS483_WvRMunFhdGdDdcV-MMzuKFtwCUh4A_ZCKDQKoem10XcDL4cf5yL0zJi-ltcBpfKYLPsqJ9z7QC_mvRlDjS6fNguE-IKauUpsYK20EX1g_6kVDaPFlFPqfjRn1Vawjww4wAtWpiRRGgI12ataNvojRHuo-DCKxJ2beKEfBMbHifyT3wvM&random=537875332&resp=GooglemKTybQhCsO&rmt_tld=0&ipr=y",
-    "status": 200,
-    "content_type": "image/gif",
-    "length": 0
+    "content_type": "text/javascript; charset=UTF-8",
+    "length": 6404
   },
   {
     "url": "https://assets.adobedtm.com/98980a4572ae/f15a11e17c97/ef079846def4/RCf346fe7a6faf4885b9ab82f82a4434a9-source.min.js",
@@ -1200,31 +1200,13 @@
     "length": 1059
   },
   {
-    "url": "https://connect.facebook.net/signals/config/1568087270153240?v=2.9.444&r=stable&domain=www.siriusxm.com&hme=520755091a26c01ca1286305fa9b29af6c497bb0eb26570c772d7916674b2633&ex_mb=________________________________4AAAgAAAOQAAGAIAAHAAAAAAAAeAAoABBIA",
-    "status": 200,
-    "content_type": "application/x-javascript; charset=utf-8",
-    "length": 472228
-  },
-  {
-    "url": "https://c.hrzn-nxt.com/js/v2.12.0/connect.min.js",
-    "status": 200,
-    "content_type": "application/x-javascript",
-    "length": 101519
-  },
-  {
     "url": "https://assets.adobedtm.com/98980a4572ae/f15a11e17c97/ef079846def4/RC85209933a4564d06ada419fe7fed9127-source.min.js",
     "status": 200,
     "content_type": "application/x-javascript",
     "length": 1653
   },
   {
-    "url": "https://connect.facebook.net/signals/config/1225677084239985?v=2.9.444&r=stable&domain=www.siriusxm.com&hme=520755091a26c01ca1286305fa9b29af6c497bb0eb26570c772d7916674b2633&ex_mb=________________________________4AAMgf_9-YAAOCL___EAAAAAAAeD-4ABBP__IEA",
-    "status": 200,
-    "content_type": "application/x-javascript; charset=utf-8",
-    "length": 432541
-  },
-  {
-    "url": "https://l.hrzn-nxt.com/pxl?stm=1796768074979&e=pv&url=https%3A%2F%2Fwww.siriusxm.com%2Fsports%2Fnfl&page=NFL%20Games%20Today%3A%20Live%20Radio%20Play-by-Play%20%26%20Schedule%20%7C%20SiriusXM&tv=js-2.12.0&tna=nf0&aid=siriusxm-6542f182-3b65-4441-b262-2c691314a59a&p=web&tz=UTC&lang=en-US&cs=UTF-8&res=1280x720&cd=24&eid=f47e7af0-c3d6-4d02-a73c-bedb583bfe80&dtm=1796768074977&vp=1280x720&ds=1280x4781&vid=1&sid=f27d081e-600f-4e81-92d6-c411b298e8a2&duid=9eca291b-191a-4cab-bcdb-5166c39a957b&fp=2876729029",
+    "url": "https://www.google.com/pagead/1p-user-list/1066622487/?random=1796865522752&cv=9&fst=1796864400000&num=1&guid=ON&resp=GooglemKTybQhCsO&eid=376635470%2C375603261%2C466465925%2C512247839%2C658953495&u_h=720&u_w=1280&ig=1&frm=0&url=https%3A%2F%2Fwww.siriusxm.com%2Fsports%2Fnfl&tiba=NFL%20Games%20Today%3A%20Live%20Radio%20Play-by-Play%20%26%20Schedule%20%7C%20SiriusXM&hn=www.googleadservices.com&uaa=x86&uab=64&uam=&uap=Windows&uapv=10.0&uaw=0&uafvl=HeadlessChrome%3B153.0.8010.12%7CNot_A%2520Brand%3B8.0.0.0%7CChromium%3B153.0.8010.12&rfmt=3&fmt=3&is_vtc=1&cid=CAQS4gEAogo4dVF9X0yfa0rOBA_QMXrtpSq7eTqXhm_8c78BAkzVgahzpJn6Fjxn_sriNXRFYJ7kUTuPH4WGjh99DhzXJTp_kBBCSFA6LGdBYV38-rZJ5ouNnUjo4Qa6WQjEmzI_H0OVWHc2WW-fQ2zoDE02cMnNL2MrzrxVwfOcKw5ScZ7yy1s1-EACOsW-ubEAJg-IC4P8lme3LOpiKtSHQI82CyPCXLN0ygHXvzLlnKhvwRlqdMaGWOw2lxgVqM485GdYN8e7MZ9CQs9j8cXNnr1-66lXaVXHh2V1_b66TVS2Ubm1&random=1715469925&resp=GooglemKTybQhCsO&rmt_tld=0&ipr=y",
     "status": 200,
     "content_type": "image/gif",
     "length": 0
@@ -1236,7 +1218,187 @@
     "length": 595
   },
   {
-    "url": "https://www.facebook.com/tr/?id=1568087270153240&ev=PageView&dl=https%3A%2F%2Fwww.siriusxm.com&rl=&if=false&ts=1796768075029&iw=false&sw=1280&sh=720&v=2.9.444&r=stable&ec=0&o=77854&aems=0%3B0&fbp=fb.1.1796768075026.580124253836262235&pm=1&hrl=797d2c&ler=empty&plt=474.5&ups[pv]=%7B%7D&ups[rpv]=%7B%7D&it=1796768074850&coo=false&cs_cc=1&cas=1313112115444652%2C1331775646914282%2C1175231442604230%2C29035830609412811%2C27925763907095976%2C27589162074048205%2C32473461002300984%2C8863323160428962%2C8915292338552897%2C8394134470614040%2C7103430986451982%2C7439106376154512%2C8411249828903491%2C7182887261838687%2C7503679319668180%2C28305177402468353%2C9980382442066358%2C8913209118753865%2C8833976973377626%2C29199906402943260%2C10077553238940864%2C3754944767919850&dlc=1&expv2[0]=pl1&expv2[1]=el3&expv2[2]=bc1&expv2[3]=ra0&expv2[4]=rp0&expv2[5]=ct2&expv2[6]=hf1&expv2[7]=ot1&expv2[8]=hv1&expv2[9]=rh0&expv2[10]=ah0&expv2[11]=nv0&expv2[12]=oq0&rqm=GET",
+    "url": "https://c.hrzn-nxt.com/js/v2.12.0/connect.min.js",
+    "status": 200,
+    "content_type": "application/x-javascript",
+    "length": 101519
+  },
+  {
+    "url": "https://assets.adobedtm.com/98980a4572ae/f15a11e17c97/ef079846def4/RC2a9cee0f04914d42b438482d84f74304-source.min.js",
+    "status": 200,
+    "content_type": "application/x-javascript",
+    "length": 684
+  },
+  {
+    "url": "https://assets.adobedtm.com/98980a4572ae/f15a11e17c97/ef079846def4/RC5fabb38e50eb43328d8d6065908d7433-source.min.js",
+    "status": 200,
+    "content_type": "application/x-javascript",
+    "length": 724
+  },
+  {
+    "url": "https://assets.adobedtm.com/98980a4572ae/f15a11e17c97/ef079846def4/RCd678386d3a134f4994a223b7d1b247b9-source.min.js",
+    "status": 200,
+    "content_type": "application/x-javascript",
+    "length": 3193
+  },
+  {
+    "url": "https://9170879.fls.doubleclick.net/activityi;src=9170879;type=uppfu00;cat=gener0;rcb=8;ord=4149383662410;npa=0;auiddc=1281010684.1796865522;gdid=dYWJhMj;uaa=x86;uab=64;uafvl=HeadlessChrome%3B153.0.8010.12%7CNot_A%2520Brand%3B8.0.0.0%7CChromium%3B153.0.8010.12;uamb=0;uam=;uap=Windows;uapv=10.0;uaw=0;pscdl=noapi;frm=0;_tu=IFA;gtm=45fe6c81v9181637395za200zb869737875zd869737875xecxf1;gcd=13l3l3l3l1l1;dma=0;dc_fmt=2;tag_exp=115616986~115938466~115938469~119404697~120213116~120385422~123322203~124706729~124706737;epver=2;dc_random=1796865522_Gd3O-trpRToSn3D3BANtHAPQNtYaWXbPvA;_dc_test=1;~oref=https%3A%2F%2Fwww.siriusxm.com%2Fsports%2Fnfl?",
+    "status": 302,
+    "content_type": "text/html; charset=UTF-8",
+    "length": 0
+  },
+  {
+    "url": "https://connect.facebook.net/en_US/fbevents.js",
+    "status": 200,
+    "content_type": "application/x-javascript; charset=utf-8",
+    "length": 445430
+  },
+  {
+    "url": "https://l.hrzn-nxt.com/pxl?stm=1796865522876&e=pv&url=https%3A%2F%2Fwww.siriusxm.com%2Fsports%2Fnfl&page=NFL%20Games%20Today%3A%20Live%20Radio%20Play-by-Play%20%26%20Schedule%20%7C%20SiriusXM&tv=js-2.12.0&tna=nf0&aid=siriusxm-6542f182-3b65-4441-b262-2c691314a59a&p=web&tz=UTC&lang=en-US&cs=UTF-8&res=1280x720&cd=24&eid=14c8a6d0-b473-4175-9d51-8d677a766538&dtm=1796865522875&vp=1280x720&ds=1280x4780&vid=1&sid=0a69cfdf-17a6-4265-a81a-49f86b4398f1&duid=bc3da1b3-3fe8-4945-8ec7-e40a6e62a8c6&fp=2876729029",
+    "status": 200,
+    "content_type": "image/gif",
+    "length": 0
+  },
+  {
+    "url": "https://www.redditstatic.com/ads/pixel.js",
+    "status": 200,
+    "content_type": "application/javascript",
+    "length": 98310
+  },
+  {
+    "url": "https://assets.adobedtm.com/98980a4572ae/f15a11e17c97/ef079846def4/RCe21385d6188b4fe489e4b4db2bfacb9c-source.min.js",
+    "status": 200,
+    "content_type": "application/x-javascript",
+    "length": 778
+  },
+  {
+    "url": "https://9170879.fls.doubleclick.net/activityi;dc_pre=CPje0dnVx5gDFQYM7wId6EMVHA;src=9170879;type=uppfu00;cat=gener0;rcb=8;ord=4149383662410;npa=0;auiddc=1281010684.1796865522;gdid=dYWJhMj;uaa=x86;uab=64;uafvl=HeadlessChrome%3B153.0.8010.12%7CNot_A%2520Brand%3B8.0.0.0%7CChromium%3B153.0.8010.12;uamb=0;uam=;uap=Windows;uapv=10.0;uaw=0;pscdl=noapi;frm=0;_tu=IFA;gtm=45fe6c81v9181637395za200zb869737875zd869737875xecxf1;gcd=13l3l3l3l1l1;dma=0;dc_fmt=2;tag_exp=115616986~115938466~115938469~119404697~120213116~120385422~123322203~124706729~124706737;epver=2;dc_random=1796865522_Gd3O-trpRToSn3D3BANtHAPQNtYaWXbPvA;_dc_test=1;~oref=https%3A%2F%2Fwww.siriusxm.com%2Fsports%2Fnfl?",
+    "status": 200,
+    "content_type": "text/html; charset=UTF-8",
+    "length": 854
+  },
+  {
+    "url": "https://assets.adobedtm.com/98980a4572ae/f15a11e17c97/ef079846def4/RCfdd740d58b084ee3992b57661e2d2b22-source.min.js",
+    "status": 200,
+    "content_type": "application/x-javascript",
+    "length": 644
+  },
+  {
+    "url": "https://adservice.google.com/ddm/fls/z/dc_pre=CPje0dnVx5gDFQYM7wId6EMVHA;src=9170879;type=uppfu00;cat=gener0;rcb=8;ord=4149383662410;npa=0;auiddc=*;gdid=dYWJhMj;uaa=x86;uab=64;uafvl=HeadlessChrome%3B153.0.8010.12%7CNot_A%2520Brand%3B8.0.0.0%7CChromium%3B153.0.8010.12;uamb=0;uam=;uap=Windows;uapv=10.0;uaw=0;pscdl=noapi;frm=0;_tu=IFA;gtm=45fe6c81v9181637395za200zb869737875zd869737875xecxf1;gcd=13l3l3l3l1l1;dma=0;dc_fmt=2;tag_exp=115616986~115938466~115938469~119404697~120213116~120385422~123322203~124706729~124706737;epver=2;dc_random=1796865522_Gd3O-trpRToSn3D3BANtHAPQNtYaWXbPvA;_dc_test=1;~oref=https%3A%2F%2Fwww.siriusxm.com%2Fsports%2Fnfl",
+    "status": 200,
+    "content_type": "image/gif",
+    "length": 0
+  },
+  {
+    "url": "https://connect.facebook.net/signals/config/1568087270153240?v=2.9.445&r=stable&domain=www.siriusxm.com&hme=cbe7cb90d14413a5ea42d5ead2d4fe3200a23595a0c28682455313c8c8b9fe96&ex_mb=________________________________4AAAgAAAOQAAGAIAAHAAAAAAAAeAAoABBIA",
+    "status": 200,
+    "content_type": "application/x-javascript; charset=utf-8",
+    "length": 472228
+  },
+  {
+    "url": "https://assets.adobedtm.com/98980a4572ae/f15a11e17c97/ef079846def4/RC8a09fe16c1bf48cea84c79639d2a34b9-source.min.js",
+    "status": 200,
+    "content_type": "application/x-javascript",
+    "length": 1004
+  },
+  {
+    "url": "https://s.yimg.com/wi/ytc.js",
+    "status": 200,
+    "content_type": "application/javascript",
+    "length": 19829
+  },
+  {
+    "url": "https://pixel-config.reddit.com/pixels/t2_17cv3mpk/config",
+    "status": 200,
+    "content_type": "application/json",
+    "length": 902
+  },
+  {
+    "url": "https://alb.reddit.com/rp?id=t2_17cv3mpk&event=PageVisit",
+    "status": 200,
+    "content_type": "text/plain; charset=utf-8",
+    "length": 0
+  },
+  {
+    "url": "https://apps.rokt-api.com/js/v2/us2-7978a58b69d80940a19b7521195c1341/app.js?env=0&",
+    "status": 200,
+    "content_type": "application/javascript",
+    "length": 396907
+  },
+  {
+    "url": "https://ad.doubleclick.net/activity;src=9170879;type=uppfu00;cat=gener0;rcb=8;ord=4149383662410;npa=0;auiddc=1281010684.1796865522;gdid=dYWJhMj;uaa=x86;uab=64;uafvl=HeadlessChrome%3B153.0.8010.12%7CNot_A%2520Brand%3B8.0.0.0%7CChromium%3B153.0.8010.12;uamb=0;uam=;uap=Windows;uapv=10.0;uaw=0;pscdl=noapi;frm=0;_tu=IFA;gtm=45fe6c81v9181637395za200zb869737875zd869737875xecxf1;gcd=13l3l3l3l1l1;dma=0;dc_fmt=3;tag_exp=115616986~115938466~115938469~119404697~120213116~120385422~123322203~124706729~124706737;epver=2;dc_random=1796865522_Gd3O-trpRToSn3D3BANtHAPQNtYaWXbPvA;~oref=https%3A%2F%2Fwww.siriusxm.com%2Fsports%2Fnfl?",
+    "status": 302,
+    "content_type": "text/html; charset=UTF-8",
+    "length": 0
+  },
+  {
+    "url": "https://assets.adobedtm.com/98980a4572ae/f15a11e17c97/ef079846def4/RCc7314751362a495a8ef877eefc067fb4-source.min.js",
+    "status": 200,
+    "content_type": "application/x-javascript",
+    "length": 376
+  },
+  {
+    "url": "https://connect.facebook.net/signals/config/1225677084239985?v=2.9.445&r=stable&domain=www.siriusxm.com&hme=cbe7cb90d14413a5ea42d5ead2d4fe3200a23595a0c28682455313c8c8b9fe96&ex_mb=________________________________4AAMgf_9-YAAOCL___EAAAAAAAeD-4ABBP__IEA",
+    "status": 200,
+    "content_type": "application/x-javascript; charset=utf-8",
+    "length": 432701
+  },
+  {
+    "url": "https://c-dev.hrzn-nxt.com/js/v2.12.0/connect.min.js",
+    "status": 200,
+    "content_type": "application/x-javascript",
+    "length": 101519
+  },
+  {
+    "url": "https://www.google.com/gmp/conversion/_dc_unique_id=1204207209132005308;_dc_ptd=ChEIgJXk2AYQjuWcipm52rfIARIfACkIJd6SnC2AwsZDj2QEVz9ccr6sIss0_MEXM7Igjg;_dc_time=1796865522;cid=CAQS4gEAogo4dQdlR_M2MKYRl9plhYimPKk2-QXqwFooIwalJZ77lcsrRb6m-KNq77_xtgtJwfbZBuuM2NoqxWVbVgrOEfhRzPxCWbZlKhb7rBl6cmOUMBfDpDICwJRA6bGMtFm4rP2qIUWFBzg4VhEVTypDhS_Yna7VwFvZ8lHDqtov7X4tVOVRDohAiHH_ghVKQqhQ0CN3STUB2lIGAG6h3L7kNpTV94qjAaWidGsOs2EIo4rBXCxZ0JVeSvZSr6CFosgEsaR3P1Q0rKE1NvaNMqLCEkyNFn72FOaa4xYcv1C9rmSv;eps=AHas8cCun37PpVldEKjKmczDArdWNdEd2BrKFwM8N1BKSDzo006dQltmoLCcjSR89p71BTBJ2l8HWI7l__O3Cim2iwVeqvbJ0hqWlILe1O-PFUZ_vw;src=9170879;type=uppfu00;cat=gener0;rcb=8;ord=4149383662410;npa=0;auiddc=1281010684.1796865522;gdid=dYWJhMj;uaa=x86;uab=64;uafvl=HeadlessChrome%3B153.0.8010.12%7CNot_A%2520Brand%3B8.0.0.0%7CChromium%3B153.0.8010.12;uamb=0;uam=;uap=Windows;uapv=10.0;uaw=0;pscdl=noapi;frm=0;_tu=IFA;gtm=45fe6c81v9181637395za200zb869737875zd869737875xecxf1;gcd=13l3l3l3l1l1;dma=0;dc_fmt=3;tag_exp=115616986~115938466~115938469~119404697~120213116~120385422~123322203~124706729~124706737;epver=2;dc_random=1796865522_Gd3O-trpRToSn3D3BANtHAPQNtYaWXbPvA;~oref=https%3A%2F%2Fwww.siriusxm.com%2Fsports%2Fnfl?",
+    "status": 200,
+    "content_type": "image/gif",
+    "length": 0
+  },
+  {
+    "url": "https://s.yimg.com/wi/config/10212831.json",
+    "status": 200,
+    "content_type": "application/json",
+    "length": 46
+  },
+  {
+    "url": "https://assets.adobedtm.com/98980a4572ae/f15a11e17c97/ef079846def4/RCc624fd7e60ea497982d5ea25f0295bd9-source.min.js",
+    "status": 200,
+    "content_type": "application/x-javascript",
+    "length": 361
+  },
+  {
+    "url": "https://apps.rokt-api.com/wsdk/integrations/launcher.js",
+    "status": 200,
+    "content_type": "application/javascript; charset=utf-8",
+    "length": 143809
+  },
+  {
+    "url": "https://mpc-prod-21-1053047382554.us-central1.run.app/events?cee=no",
+    "status": 200,
+    "content_type": "application/json",
+    "length": 0
+  },
+  {
+    "url": "https://assets.adobedtm.com/98980a4572ae/f15a11e17c97/ef079846def4/RC76a971dfbb9f4d2dad6cfaed0dbdf23d-source.min.js",
+    "status": 200,
+    "content_type": "application/x-javascript",
+    "length": 1455
+  },
+  {
+    "url": "https://apps.rokt-api.com/identity/v1/identify",
+    "status": 200,
+    "content_type": "application/json; charset=utf-8",
+    "length": 176
+  },
+  {
+    "url": "https://l-dev.hrzn-nxt.com/pxl?stm=1796865523375&e=pv&url=https%3A%2F%2Fwww.siriusxm.com%2Fsports%2Fnfl&page=NFL%20Games%20Today%3A%20Live%20Radio%20Play-by-Play%20%26%20Schedule%20%7C%20SiriusXM&tv=js-2.12.0&tna=nf00&aid=siriusxm-6542f182-3b65-4441-b262-2c691314a59a&p=web&tz=UTC&lang=en-US&cs=UTF-8&res=1280x720&cd=24&eid=b94c75f6-e099-4729-99f2-dd3b93b24a71&dtm=1796865523374&vp=1280x720&ds=1280x4780&vid=1&sid=0a69cfdf-17a6-4265-a81a-49f86b4398f1&duid=bc3da1b3-3fe8-4945-8ec7-e40a6e62a8c6&fp=2876729029",
+    "status": 200,
+    "content_type": "image/gif",
+    "length": 0
+  },
+  {
+    "url": "https://www.facebook.com/tr/?id=1568087270153240&ev=PageView&dl=https%3A%2F%2Fwww.siriusxm.com&rl=&if=false&ts=1796865523335&iw=false&sw=1280&sh=720&v=2.9.445&r=stable&ec=0&o=77854&aems=0%3B0&fbp=fb.1.1796865523332.579529456790045755&pm=1&hrl=797d2c&ler=empty&plt=686.0999999999913&ups[pv]=%7B%7D&ups[rpv]=%7B%7D&it=1796865523015&coo=false&cs_cc=1&cas=1313112115444652%2C1331775646914282%2C1175231442604230%2C29035830609412811%2C27925763907095976%2C27589162074048205%2C32473461002300984%2C8863323160428962%2C8915292338552897%2C8394134470614040%2C7103430986451982%2C7439106376154512%2C8411249828903491%2C7182887261838687%2C7503679319668180%2C28305177402468353%2C9980382442066358%2C8913209118753865%2C8833976973377626%2C29199906402943260%2C10077553238940864%2C3754944767919850&dlc=1&expv2[0]=pl1&expv2[1]=el3&expv2[2]=bc1&expv2[3]=ra0&expv2[4]=rp0&expv2[5]=im0&expv2[6]=hf1&expv2[7]=ot1&expv2[8]=hv1&expv2[9]=rh0&expv2[10]=ah0&expv2[11]=nv0&expv2[12]=oq0&rqm=GET",
     "status": 200,
     "content_type": "text/plain",
     "length": 0
@@ -1248,217 +1410,37 @@
     "length": 0
   },
   {
-    "url": "https://assets.adobedtm.com/98980a4572ae/f15a11e17c97/ef079846def4/RC2a9cee0f04914d42b438482d84f74304-source.min.js",
-    "status": 200,
-    "content_type": "application/x-javascript",
-    "length": 684
-  },
-  {
-    "url": "https://mpc-prod-21-1053047382554.us-central1.run.app/events?cee=no",
-    "status": 200,
-    "content_type": "application/json",
-    "length": 0
-  },
-  {
-    "url": "https://www.redditstatic.com/ads/pixel.js",
-    "status": 200,
-    "content_type": "application/javascript",
-    "length": 98310
-  },
-  {
-    "url": "https://9170879.fls.doubleclick.net/activityi;src=9170879;type=uppfu00;cat=gener0;rcb=16;ord=1635270674773;npa=0;auiddc=2084851847.1796768074;gdid=dYWJhMj;uaa=x86;uab=64;uafvl=HeadlessChrome%3B153.0.8010.12%7CNot_A%2520Brand%3B8.0.0.0%7CChromium%3B153.0.8010.12;uamb=0;uam=;uap=Windows;uapv=10.0;uaw=0;pscdl=noapi;frm=0;_tu=IFA;gtm=45fe6c71h2v9181637395za200zb869737875zd869737875xecxf1;gcd=13l3l3l3l1l1;dma=0;dc_fmt=2;tag_exp=115616985~115938465~115938469~117628655~119404696~120213116~120385423~123322203~123785232~124324574~124324582~124664543;epver=2;dc_random=1796768075_dSp0XPc5Fz6OmiYE6zyQXXIkwg79rFgstw;_dc_test=1;~oref=https%3A%2F%2Fwww.siriusxm.com%2Fsports%2Fnfl?",
-    "status": 302,
-    "content_type": "text/html; charset=UTF-8",
-    "length": 0
-  },
-  {
-    "url": "https://assets.adobedtm.com/98980a4572ae/f15a11e17c97/ef079846def4/RC5fabb38e50eb43328d8d6065908d7433-source.min.js",
-    "status": 200,
-    "content_type": "application/x-javascript",
-    "length": 724
-  },
-  {
-    "url": "https://pixel-config.reddit.com/pixels/t2_17cv3mpk/config",
-    "status": 200,
-    "content_type": "application/json",
-    "length": 902
-  },
-  {
-    "url": "https://www.googletagmanager.com/a?id=DC-9170879&v=3&t=t&pid=1616069864&gtm=45fe6c71h2v9181637395za200zb869737875zd869737875xf1&cv=2&rv=6c71&tc=7&x=2&tag_exp=115616985~115938465~115938469~117628655~119404696~120213116~120385423~123322203~123785232~124324574~124324582~124664543&es=1&e=gtag.config&eid=32&u=AgAAAAAAAAAAAAAAAAAAAABA&ut=AgAAgAAB&h=Ag&tr=1destdc&ti=2destdc&z=0",
-    "status": 200,
-    "content_type": "text/html",
-    "length": 0
-  },
-  {
-    "url": "https://www.googletagmanager.com/a?id=DC-9170879&v=3&t=t&pid=1616069864&gtm=45fe6c71h2v9181637395za200zb869737875zd869737875xf1&cv=2&rv=6c71&tc=7&x=2&tag_exp=115616985~115938465~115938469~117628655~119404696~120213116~120385423~123322203~123785232~124324574~124324582~124664543&es=1&e=*&eid=33&u=AgAAAAAAAAAAACAAAAAAAABA&ut=AgAAgAAB&h=Ag&epr=1DC&z=0",
-    "status": 200,
-    "content_type": "text/html",
-    "length": 0
-  },
-  {
-    "url": "https://browser-intake-datadoghq.com/api/v2/rum?ddsource=browser&ddtags=sdk_version%3A5.35.1%2Capi%3Afetch%2Cenv%3Aproddelv%2Cservice%3Asxm-cecm-web-www%2Cversion%3Arelease%2FMX_6800&dd-api-key=pub2efebd86de973d3161e20023ac07e68a&dd-evp-origin-version=5.35.1&dd-evp-origin=browser&dd-request-id=de6d1832-26e4-4340-aebf-e9e5151de965&batch_time=1796768075071",
-    "status": 202,
-    "content_type": "application/json",
-    "length": 53
-  },
-  {
-    "url": "https://assets.adobedtm.com/98980a4572ae/f15a11e17c97/ef079846def4/RCd678386d3a134f4994a223b7d1b247b9-source.min.js",
-    "status": 200,
-    "content_type": "application/x-javascript",
-    "length": 3193
-  },
-  {
-    "url": "https://alb.reddit.com/rp?id=t2_17cv3mpk&event=PageVisit",
-    "status": 200,
-    "content_type": "text/plain; charset=utf-8",
-    "length": 0
-  },
-  {
-    "url": "https://9170879.fls.doubleclick.net/activityi;dc_pre=CMzK9tbqxJgDFcuCfwYdgJ08fA;src=9170879;type=uppfu00;cat=gener0;rcb=16;ord=1635270674773;npa=0;auiddc=2084851847.1796768074;gdid=dYWJhMj;uaa=x86;uab=64;uafvl=HeadlessChrome%3B153.0.8010.12%7CNot_A%2520Brand%3B8.0.0.0%7CChromium%3B153.0.8010.12;uamb=0;uam=;uap=Windows;uapv=10.0;uaw=0;pscdl=noapi;frm=0;_tu=IFA;gtm=45fe6c71h2v9181637395za200zb869737875zd869737875xecxf1;gcd=13l3l3l3l1l1;dma=0;dc_fmt=2;tag_exp=115616985~115938465~115938469~117628655~119404696~120213116~120385423~123322203~123785232~124324574~124324582~124664543;epver=2;dc_random=1796768075_dSp0XPc5Fz6OmiYE6zyQXXIkwg79rFgstw;_dc_test=1;~oref=https%3A%2F%2Fwww.siriusxm.com%2Fsports%2Fnfl?",
-    "status": 200,
-    "content_type": "text/html; charset=UTF-8",
-    "length": 887
-  },
-  {
-    "url": "https://assets.adobedtm.com/98980a4572ae/f15a11e17c97/ef079846def4/RCe21385d6188b4fe489e4b4db2bfacb9c-source.min.js",
-    "status": 200,
-    "content_type": "application/x-javascript",
-    "length": 778
-  },
-  {
-    "url": "https://assets.adobedtm.com/98980a4572ae/f15a11e17c97/ef079846def4/RCfdd740d58b084ee3992b57661e2d2b22-source.min.js",
-    "status": 200,
-    "content_type": "application/x-javascript",
-    "length": 644
-  },
-  {
-    "url": "https://s.yimg.com/wi/ytc.js",
-    "status": 200,
-    "content_type": "application/javascript",
-    "length": 19829
-  },
-  {
-    "url": "https://adservice.google.com/ddm/fls/z/dc_pre=CMzK9tbqxJgDFcuCfwYdgJ08fA;src=9170879;type=uppfu00;cat=gener0;rcb=16;ord=1635270674773;npa=0;auiddc=*;gdid=dYWJhMj;uaa=x86;uab=64;uafvl=HeadlessChrome%3B153.0.8010.12%7CNot_A%2520Brand%3B8.0.0.0%7CChromium%3B153.0.8010.12;uamb=0;uam=;uap=Windows;uapv=10.0;uaw=0;pscdl=noapi;frm=0;_tu=IFA;gtm=45fe6c71h2v9181637395za200zb869737875zd869737875xecxf1;gcd=13l3l3l3l1l1;dma=0;dc_fmt=2;tag_exp=115616985~115938465~115938469~117628655~119404696~120213116~120385423~123322203~123785232~124324574~124324582~124664543;epver=2;dc_random=1796768075_dSp0XPc5Fz6OmiYE6zyQXXIkwg79rFgstw;_dc_test=1;~oref=https%3A%2F%2Fwww.siriusxm.com%2Fsports%2Fnfl",
-    "status": 200,
-    "content_type": "image/gif",
-    "length": 0
-  },
-  {
-    "url": "https://assets.adobedtm.com/98980a4572ae/f15a11e17c97/ef079846def4/RC8a09fe16c1bf48cea84c79639d2a34b9-source.min.js",
-    "status": 200,
-    "content_type": "application/x-javascript",
-    "length": 1004
-  },
-  {
-    "url": "https://ad.doubleclick.net/activity;src=9170879;type=uppfu00;cat=gener0;rcb=16;ord=1635270674773;npa=0;auiddc=2084851847.1796768074;gdid=dYWJhMj;uaa=x86;uab=64;uafvl=HeadlessChrome%3B153.0.8010.12%7CNot_A%2520Brand%3B8.0.0.0%7CChromium%3B153.0.8010.12;uamb=0;uam=;uap=Windows;uapv=10.0;uaw=0;pscdl=noapi;frm=0;_tu=IFA;gtm=45fe6c71h2v9181637395za200zb869737875zd869737875xecxf1;gcd=13l3l3l3l1l1;dma=0;dc_fmt=3;tag_exp=115616985~115938465~115938469~117628655~119404696~120213116~120385423~123322203~123785232~124324574~124324582~124664543;epver=2;dc_random=1796768075_dSp0XPc5Fz6OmiYE6zyQXXIkwg79rFgstw;~oref=https%3A%2F%2Fwww.siriusxm.com%2Fsports%2Fnfl?",
-    "status": 302,
-    "content_type": "text/html; charset=UTF-8",
-    "length": 0
-  },
-  {
-    "url": "https://s.yimg.com/wi/config/10212831.json",
-    "status": 200,
-    "content_type": "application/json",
-    "length": 46
-  },
-  {
-    "url": "https://www.google.com/gmp/conversion/_dc_unique_id=18046747601299170265;_dc_ptd=ChAIgPLe2AYQq5O1mtj6h9tsEh8AquZFM_EvW-Dg2HYpelFUB4VFxGpwEAM0m1sBcvjs;_dc_time=1796768075;cid=CAQS4gEAogo4dYumv2w6F7cxI_gIugQAX976yCOpn-cKqeB7xhepUO431qXbWDBYL0rXPjSOevt9N3Jpsp85H2yCkEZBdcn2bE37Djq6mfUyqJoRqqN_dhbwvMzr0LqonD9PqLzuuUTDW2Q9byeNND3Ywqrtcz8A3_v_KL82eAHGjPoOSB4mJ9led6sw1uIvzgm2R8ECw-urTmqo7LeEnBE7btrDeK7Wr-Yy3byq_vcXu_XnAloxrlFBbzs5RZuo1re-6lYOBD2HclWS0ENwqUH_VSs7w6ZULy25nx4Fx7StYJiHkiZO;eps=AHas8cAwX2gTkedPKiSMWaiGy1qdayTOx_5M4nKUuIsCrZX9ifvXCbRSBtJJjyjioFnnG_XMbvbqimSLPWN2BulRZrEHQ-SLxj57ng-BGYxyUBn4Fg;src=9170879;type=uppfu00;cat=gener0;rcb=16;ord=1635270674773;npa=0;auiddc=2084851847.1796768074;gdid=dYWJhMj;uaa=x86;uab=64;uafvl=HeadlessChrome%3B153.0.8010.12%7CNot_A%2520Brand%3B8.0.0.0%7CChromium%3B153.0.8010.12;uamb=0;uam=;uap=Windows;uapv=10.0;uaw=0;pscdl=noapi;frm=0;_tu=IFA;gtm=45fe6c71h2v9181637395za200zb869737875zd869737875xecxf1;gcd=13l3l3l3l1l1;dma=0;dc_fmt=3;tag_exp=115616985~115938465~115938469~117628655~119404696~120213116~120385423~123322203~123785232~124324574~124324582~124664543;epver=2;dc_random=1796768075_dSp0XPc5Fz6OmiYE6zyQXXIkwg79rFgstw;~oref=https%3A%2F%2Fwww.siriusxm.com%2Fsports%2Fnfl?",
-    "status": 200,
-    "content_type": "image/gif",
-    "length": 0
-  },
-  {
-    "url": "https://c-dev.hrzn-nxt.com/js/v2.12.0/connect.min.js",
-    "status": 200,
-    "content_type": "application/x-javascript",
-    "length": 101519
-  },
-  {
-    "url": "https://apps.rokt-api.com/js/v2/us2-7978a58b69d80940a19b7521195c1341/app.js?env=0&",
-    "status": 200,
-    "content_type": "application/javascript",
-    "length": 393172
-  },
-  {
-    "url": "https://assets.adobedtm.com/98980a4572ae/f15a11e17c97/ef079846def4/RCc7314751362a495a8ef877eefc067fb4-source.min.js",
-    "status": 200,
-    "content_type": "application/x-javascript",
-    "length": 376
-  },
-  {
-    "url": "https://www.googletagmanager.com/a?id=DC-9170879&v=3&t=t&pid=1616069864&gtm=45fe6c71h2v9181637395za200zb869737875zd869737875xf1&cv=2&rv=6c71&tc=7&x=2&tag_exp=115616985~115938465~115938469~117628655~119404696~120213116~120385423~123322203~123785232~124324574~124324582~124664543&e=gtag.config&eid=32&u=AgAAAAAAAAAAACAAAAAAAABA&ut=AgAAgAAB&h=Ag&tr=5destdc&ti=2destdc&z=0",
-    "status": 200,
-    "content_type": "text/html",
-    "length": 0
-  },
-  {
-    "url": "https://browser-intake-datadoghq.com/api/v2/rum?ddsource=browser&ddtags=sdk_version%3A5.35.1%2Capi%3Afetch%2Cenv%3Aproddelv%2Cservice%3Asxm-cecm-web-www%2Cversion%3Arelease%2FMX_6800&dd-api-key=pub2efebd86de973d3161e20023ac07e68a&dd-evp-origin-version=5.35.1&dd-evp-origin=browser&dd-request-id=9d3cb77e-f2fb-443d-a7bf-48db38f713c5&batch_time=1796768075320",
-    "status": 202,
-    "content_type": "application/json",
-    "length": 53
-  },
-  {
-    "url": "https://sp.analytics.yahoo.com/sp.pl?a=10000&d=Tue%2C%2008%20Dec%202026%2022%3A14%3A35%20GMT&n=0&b=NFL%20Games%20Today%3A%20Live%20Radio%20Play-by-Play%20%26%20Schedule%20%7C%20SiriusXM&.yp=10212831&f=https%3A%2F%2Fwww.siriusxm.com%2Fsports%2Fnfl&enc=UTF-8&yv=1.17.2&tagmgr=gtm%2Cadobe",
-    "status": 200,
-    "content_type": "image/gif",
-    "length": 0
-  },
-  {
-    "url": "https://assets.adobedtm.com/98980a4572ae/f15a11e17c97/ef079846def4/RCc624fd7e60ea497982d5ea25f0295bd9-source.min.js",
-    "status": 200,
-    "content_type": "application/x-javascript",
-    "length": 361
-  },
-  {
-    "url": "https://assets.adobedtm.com/98980a4572ae/f15a11e17c97/ef079846def4/RC76a971dfbb9f4d2dad6cfaed0dbdf23d-source.min.js",
-    "status": 200,
-    "content_type": "application/x-javascript",
-    "length": 1455
-  },
-  {
-    "url": "https://apps.rokt-api.com/wsdk/integrations/launcher.js",
-    "status": 200,
-    "content_type": "application/javascript; charset=utf-8",
-    "length": 143973
-  },
-  {
-    "url": "https://l-dev.hrzn-nxt.com/pxl?stm=1796768075421&e=pv&url=https%3A%2F%2Fwww.siriusxm.com%2Fsports%2Fnfl&page=NFL%20Games%20Today%3A%20Live%20Radio%20Play-by-Play%20%26%20Schedule%20%7C%20SiriusXM&tv=js-2.12.0&tna=nf00&aid=siriusxm-6542f182-3b65-4441-b262-2c691314a59a&p=web&tz=UTC&lang=en-US&cs=UTF-8&res=1280x720&cd=24&eid=9efb3450-4f71-4a21-9d48-6086a3ee565c&dtm=1796768075420&vp=1280x720&ds=1280x4781&vid=1&sid=f27d081e-600f-4e81-92d6-c411b298e8a2&duid=9eca291b-191a-4cab-bcdb-5166c39a957b&fp=2876729029",
-    "status": 200,
-    "content_type": "image/gif",
-    "length": 0
-  },
-  {
-    "url": "https://smetrics.siriusxm.com/b/ss/sxmr.prod/1/JS-2.27.0-LGU4/s71696662962600?AQB=1&ndh=1&pf=1&t=8%2F11%2F2026%2022%3A14%3A35%202%200&mid=57754738738535870844131611710079870846&aamlh=7&ce=UTF-8&pageName=www%3Asports%3Anfl&g=https%3A%2F%2Fwww.siriusxm.com%2Fsports%2Fnfl&c.&getPreviousValue=3.0.1&.c&cc=USD&ch=SiriusXM.com%20Flow&events=event1%2Cevent247&aamb=6G1ynYcLPuiQxYZrsz_pkqfLG9yMXBpb2zX5dvJdYQJzPXImdj0y&v10=www%3Asports%3Anfl&c13=D%3Dv32&c21=D%3Dv21&v21=new&c22=D%3Dv22&v22=1&c23=D%3Dv23&v23=First%20page%20view%20or%20cookies%20not%20supported&v25=undefined&v29=%20%3E%20%20%3E%20&v32=https%3A%2F%2Fwww.siriusxm.com%2Fsports%2Fnfl&v33=Not%20Targeted&c35=www%3Asports%3Anfl&c44=year%3D2026%20%7C%20month%3DDecember%20%7C%20date%3D8%20%7C%20day%3DTuesday%20%7C%20time%3D5%3A14%20PM&c45=13&c66=57754738738535870844131611710079870846&v79=d2178f07a66747adae656122c9b66221&v80=Learn%20%7C%20Content&v82=na_na_na&v89=57754738738535870844131611710079870846&v143=true&v152=PHX&v164=1280x720&s=1280x720&c=24&j=1.6&v=N&k=Y&bw=1280&bh=720&mcorgid=AA6F3BC75245B3970A490D4D%40AdobeOrg&AQE=1",
-    "status": 200,
-    "content_type": "image/gif;charset=utf-8",
-    "length": 0
-  },
-  {
     "url": "https://assets.adobedtm.com/98980a4572ae/f15a11e17c97/ef079846def4/RCeafe253eaa134f8f9711a58c411fbe36-source.min.js",
     "status": 200,
     "content_type": "application/x-javascript",
     "length": 341
   },
   {
-    "url": "https://browser-intake-datadoghq.com/api/v2/rum?ddsource=browser&ddtags=sdk_version%3A5.35.1%2Capi%3Afetch%2Cenv%3Aproddelv%2Cservice%3Asxm-cecm-web-www%2Cversion%3Arelease%2FMX_6800&dd-api-key=pub2efebd86de973d3161e20023ac07e68a&dd-evp-origin-version=5.35.1&dd-evp-origin=browser&dd-request-id=b0a517b3-bcae-4126-b4af-30a72368ccd1&batch_time=1796768075472",
-    "status": 202,
-    "content_type": "application/json",
-    "length": 53
-  },
-  {
-    "url": "https://apps.rokt-api.com/identity/v1/identify",
+    "url": "https://sp.analytics.yahoo.com/sp.pl?a=10000&d=Thu%2C%2010%20Dec%202026%2001%3A18%3A43%20GMT&n=0&b=NFL%20Games%20Today%3A%20Live%20Radio%20Play-by-Play%20%26%20Schedule%20%7C%20SiriusXM&.yp=10212831&f=https%3A%2F%2Fwww.siriusxm.com%2Fsports%2Fnfl&enc=UTF-8&yv=1.17.2&tagmgr=gtm%2Cadobe",
     "status": 200,
-    "content_type": "application/json; charset=utf-8",
-    "length": 176
+    "content_type": "image/gif",
+    "length": 0
   },
   {
-    "url": "https://apps.rokt-api.com/wsdk/controller/index.2.31647.0.html",
+    "url": "https://smetrics.siriusxm.com/b/ss/sxmr.prod/1/JS-2.27.0-LGU4/s63840706423622?AQB=1&ndh=1&pf=1&t=10%2F11%2F2026%201%3A18%3A43%204%200&mid=65651512232895209158617361684503817963&aamlh=9&ce=UTF-8&pageName=www%3Asports%3Anfl&g=https%3A%2F%2Fwww.siriusxm.com%2Fsports%2Fnfl&c.&getPreviousValue=3.0.1&.c&cc=USD&ch=SiriusXM.com%20Flow&events=event1%2Cevent247&aamb=6G1ynYcLPuiQxYZrsz_pkqfLG9yMXBpb2zX5dvJdYQJzPXImdj0y&v10=www%3Asports%3Anfl&c13=D%3Dv32&c21=D%3Dv21&v21=new&c22=D%3Dv22&v22=1&c23=D%3Dv23&v23=First%20page%20view%20or%20cookies%20not%20supported&v25=undefined&v29=%20%3E%20%20%3E%20&v32=https%3A%2F%2Fwww.siriusxm.com%2Fsports%2Fnfl&v33=Not%20Targeted&c35=www%3Asports%3Anfl&c44=year%3D2026%20%7C%20month%3DDecember%20%7C%20date%3D9%20%7C%20day%3DWednesday%20%7C%20time%3D8%3A18%20PM&c45=14&c66=65651512232895209158617361684503817963&v79=5fb8dea0f7224b39bad77077cc3e1376&v80=Learn%20%7C%20Content&v82=na_na_na&v89=65651512232895209158617361684503817963&v143=true&v152=PHX&v164=1280x720&s=1280x720&c=24&j=1.6&v=N&k=Y&bw=1280&bh=720&mcorgid=AA6F3BC75245B3970A490D4D%40AdobeOrg&AQE=1",
+    "status": 200,
+    "content_type": "image/gif;charset=utf-8",
+    "length": 0
+  },
+  {
+    "url": "https://apps.rokt-api.com/wsdk/controller/index.2.32960.0.html",
     "status": 200,
     "content_type": "text/html; charset=utf-8",
-    "length": 240755
+    "length": 241700
   },
   {
-    "url": "https://apps.rokt.com/sync?redir=https%3A%2F%2Fcookiesync.us2.mparticle.com%2Fv1%2Fsync%3Fesid%3D11723%26MPID%3D-5371278055209597922%26ID%3D%24%7BRoktRecogniser%7D%26Key%3Dus2-7978a58b69d80940a19b7521195c1341%26env%3D2",
+    "url": "https://apps.rokt-api.com/wsdk/plugins/dcui/index.html",
+    "status": 200,
+    "content_type": "text/html; charset=utf-8",
+    "length": 908
+  },
+  {
+    "url": "https://apps.rokt.com/sync?redir=https%3A%2F%2Fcookiesync.us2.mparticle.com%2Fv1%2Fsync%3Fesid%3D11723%26MPID%3D-7734227040241998932%26ID%3D%24%7BRoktRecogniser%7D%26Key%3Dus2-7978a58b69d80940a19b7521195c1341%26env%3D2",
     "status": 302,
     "content_type": "text/html",
     "length": 0
@@ -1470,34 +1452,10 @@
     "length": 966
   },
   {
-    "url": "https://apps.rokt-api.com/wsdk/controller/services.2.31647.0.js",
+    "url": "https://apps.rokt-api.com/wsdk/controller/services.2.32960.0.js",
     "status": 200,
     "content_type": "application/javascript; charset=utf-8",
-    "length": 117668
-  },
-  {
-    "url": "https://apps.rokt-api.com/webevents/v3/JS/us2-7978a58b69d80940a19b7521195c1341/events",
-    "status": 202,
-    "content_type": "application/json",
-    "length": 42
-  },
-  {
-    "url": "https://apps.rokt.com/icons/rokt-icons.woff",
-    "status": 200,
-    "content_type": "font/woff",
-    "length": 0
-  },
-  {
-    "url": "https://cookiesync.us2.mparticle.com/v1/sync?esid=11723&MPID=-5371278055209597922&ID=8e0e0aa1-8343-4a4e-8cb8-e9596b6605ca&Key=us2-7978a58b69d80940a19b7521195c1341&env=2",
-    "status": 204,
-    "content_type": null,
-    "length": 0
-  },
-  {
-    "url": "https://apps.rokt-api.com/wsdk/plugins/dcui/index.html",
-    "status": 200,
-    "content_type": "text/html; charset=utf-8",
-    "length": 908
+    "length": 121309
   },
   {
     "url": "https://apps.rokt-api.com/wsdk/plugins/dcui/global-reporter.5f0bb736466bce419b24.js",
@@ -1506,22 +1464,10 @@
     "length": 13348
   },
   {
-    "url": "https://www.googletagmanager.com/a?id=DC-9170879&v=3&t=t&pid=1616069864&gtm=45fe6c71h2v9181637395za200zb869737875zd869737875xf1&cv=2&rv=6c71&tc=7&x=2&tag_exp=115616985~115938465~115938469~117628655~119404696~120213116~120385423~123322203~123785232~124324574~124324582~124664543&e=*&eid=33&u=AgAAAAAAAAAAACAAAAAAAABA&ut=AgAAgAAB&h=Ag&epr=2DC&z=0",
+    "url": "https://apps.rokt.com/icons/rokt-icons.woff",
     "status": 200,
-    "content_type": "text/html",
+    "content_type": "font/woff",
     "length": 0
-  },
-  {
-    "url": "https://www.googletagmanager.com/a?id=DC-9170879&v=3&t=t&pid=1616069864&gtm=45fe6c71h2v9181637395za200zb869737875zd869737875xf1&cv=2&rv=6c71&tc=7&x=2&tag_exp=115616985~115938465~115938469~117628655~119404696~120213116~120385423~123322203~123785232~124324574~124324582~124664543&es=1&e=gtag.config&eid=35&u=AgAAAAAAAAAAACAAAAAAAABA&ut=AgAAgAAB&h=Ag&epr=1DC.1DC&z=0",
-    "status": 200,
-    "content_type": "text/html",
-    "length": 0
-  },
-  {
-    "url": "https://apps.rokt-api.com/wsdk/plugins/dcui/index.60e735bdb236e854db32.js",
-    "status": 200,
-    "content_type": "application/javascript; charset=utf-8",
-    "length": 796086
   },
   {
     "url": "https://apps.rokt-api.com/webevents/v3/JS/us2-7978a58b69d80940a19b7521195c1341/events",
@@ -1530,73 +1476,121 @@
     "length": 42
   },
   {
-    "url": "https://googleads.g.doubleclick.net/pagead/viewthroughconversion/1066622487/?random=1796768075815&cv=11&fst=1796768075815&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6c71h2v873651601za208zb869737875zd869737875xecxf1&gcd=13l3l3l3l1l1&dma=0&tag_exp=115938465~115938468~117628655~120213116~120385422~123322203~124324574~124324582~124334914&u_w=1280&u_h=720&url=https%3A%2F%2Fwww.siriusxm.com%2Fsports%2Fnfl&rcb=1&frm=0&tiba=NFL%20Games%20Today%3A%20Live%20Radio%20Play-by-Play%20%26%20Schedule%20%7C%20SiriusXM&did=dYWJhMj&gdid=dYWJhMj&hn=www.googleadservices.com&rdp=0&npa=0&pscdl=noapi&auid=2084851847.1796768074&uaa=x86&uab=64&uafvl=HeadlessChrome%3B153.0.8010.12%7CNot_A%2520Brand%3B8.0.0.0%7CChromium%3B153.0.8010.12&uamb=0&uam=&uap=Windows&uapv=10.0&uaw=0&_tu=AAI&data=event%3Dgtag.config&ept=9&rfmt=3&fmt=4",
-    "status": 200,
-    "content_type": "text/javascript; charset=UTF-8",
-    "length": 6705
+    "url": "https://apps.rokt-api.com/webevents/v3/JS/us2-7978a58b69d80940a19b7521195c1341/events",
+    "status": 202,
+    "content_type": "application/json",
+    "length": 42
   },
   {
-    "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-GCXHT89C8T&gtm=45be6c71h2v873651601za200zb869737875zd869737875xf1&_p=1796768072863&gcd=13l3l3l3l1l1&npa=0&dma=0&gdid=dYWJhMj&_eu=AEAAAAQ&ae=a&cid=1991137500.1796768074&frm=0&ngs=1&pscdl=noapi&rcb=1&sr=1280x720&uaa=x86&uab=64&uafvl=HeadlessChrome%3B153.0.8010.12%7CNot_A%2520Brand%3B8.0.0.0%7CChromium%3B153.0.8010.12&uam=&uamb=0&uap=Windows&uapv=10.0&uaw=0&ul=en-us&_s=2&tag_exp=115938465~115938468~117628655~120213116~120385422~123322203~124324574~124324582~124334914&sid=1796768074&sct=1&seg=0&dl=https%3A%2F%2Fwww.siriusxm.com%2Fsports%2Fnfl&dt=NFL%20Games%20Today%3A%20Live%20Radio%20Play-by-Play%20%26%20Schedule%20%7C%20SiriusXM&_tu=AAI&en=scroll&epn.percent_scrolled=90&_et=30&tfd=4146",
-    "status": 204,
-    "content_type": "text/plain",
+    "url": "https://apps.rokt-api.com/wsdk/plugins/dcui/index.b4dfd138bfc0bea79a3f.js",
+    "status": 200,
+    "content_type": "application/javascript; charset=utf-8",
+    "length": 803388
+  },
+  {
+    "url": "https://www.googletagmanager.com/a?id=AW-808791726&v=3&t=t&pid=1290167895&gtm=45be6c81v895058477za200zb869737875zd869737875xf1&cv=4&rv=6c81&tc=20&tag_exp=115938466~115938468~119404697~120213116~120385422~123322203~124706729~124706737~124896446&es=1&e=gtag.config&eid=36&u=AgAAAAAAAAAAACAAAAAAAABA&ut=AgAAgA&h=Ag&z=0",
+    "status": 200,
+    "content_type": "text/html",
     "length": 0
   },
   {
-    "url": "https://www.google.com/rmkt/collect/1066622487/?random=1796768075815&cv=11&fst=1796768075815&fmt=8&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6c71h2v873651601za208zb869737875zd869737875xecxf1&gcd=13l3l3l3l1l1&dma=0&tag_exp=115938465~115938468~117628655~120213116~120385422~123322203~124324574~124324582~124334914&u_w=1280&u_h=720&url=https%3A%2F%2Fwww.siriusxm.com%2Fsports%2Fnfl&rcb=1&frm=0&tiba=NFL%20Games%20Today%3A%20Live%20Radio%20Play-by-Play%20%26%20Schedule%20%7C%20SiriusXM&did=dYWJhMj&gdid=dYWJhMj&hn=www.googleadservices.com&rdp=0&npa=0&pscdl=noapi&auid=2084851847.1796768074&uaa=x86&uab=64&uafvl=HeadlessChrome%3B153.0.8010.12%7CNot_A%2520Brand%3B8.0.0.0%7CChromium%3B153.0.8010.12&uamb=0&uam=&uap=Windows&uapv=10.0&uaw=0&_tu=AAI&data=event%3Dgtag.config&ept=68&gcp=5",
+    "url": "https://www.googletagmanager.com/a?id=AW-808791726&v=3&t=t&pid=1290167895&gtm=45be6c81v895058477za200zb869737875zd869737875xf1&cv=4&rv=6c81&tc=20&tag_exp=115938466~115938468~119404697~120213116~120385422~123322203~124706729~124706737~124896446&es=1&e=gtag.config&eid=35&u=AgAAAAAAAAAAACAAAAAAAABA&ut=AgAAgA&h=Ag&epr=1AW.1AW.1AW.1AW&z=0",
+    "status": 200,
+    "content_type": "text/html",
+    "length": 0
+  },
+  {
+    "url": "https://www.googletagmanager.com/a?id=AW-808791726&v=3&t=t&pid=1290167895&gtm=45be6c81v895058477za200zb869737875zd869737875xf1&cv=4&rv=6c81&tc=20&tag_exp=115938466~115938468~119404697~120213116~120385422~123322203~124706729~124706737~124896446&es=1&e=gtag.config&eid=37&u=AgAAAAAAAAAAACAAAAAAAABA&ut=AgAAgA&h=Ag&tr=1destaw.1destaw&ti=2destaw.2destaw&z=0",
+    "status": 200,
+    "content_type": "text/html",
+    "length": 0
+  },
+  {
+    "url": "https://cookiesync.us2.mparticle.com/v1/sync?esid=11723&MPID=-7734227040241998932&ID=04b35b46-f0bd-49ed-9a21-5bbb53829cfa&Key=us2-7978a58b69d80940a19b7521195c1341&env=2",
+    "status": 204,
+    "content_type": null,
+    "length": 0
+  },
+  {
+    "url": "https://googleads.g.doubleclick.net/pagead/viewthroughconversion/1066622487/?random=1796865523699&cv=11&fst=1796865523699&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6c81v873651601za208zb869737875zd869737875xecxf1&gcd=13l3l3l3l1l1&dma=0&tag_exp=115938466~115938468~120213116~120385423~123322203~124706729~124706737~124896444&u_w=1280&u_h=720&url=https%3A%2F%2Fwww.siriusxm.com%2Fsports%2Fnfl&rcb=0&frm=0&tiba=NFL%20Games%20Today%3A%20Live%20Radio%20Play-by-Play%20%26%20Schedule%20%7C%20SiriusXM&did=dYWJhMj&gdid=dYWJhMj&hn=www.googleadservices.com&rdp=0&npa=0&pscdl=noapi&auid=1281010684.1796865522&uaa=x86&uab=64&uafvl=HeadlessChrome%3B153.0.8010.12%7CNot_A%2520Brand%3B8.0.0.0%7CChromium%3B153.0.8010.12&uamb=0&uam=&uap=Windows&uapv=10.0&uaw=0&_tu=AAI&data=event%3Dgtag.config&ept=9&rfmt=3&fmt=4",
+    "status": 200,
+    "content_type": "text/javascript; charset=UTF-8",
+    "length": 6694
+  },
+  {
+    "url": "https://www.google.com/rmkt/collect/1066622487/?random=1796865523699&cv=11&fst=1796865523699&fmt=8&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6c81v873651601za208zb869737875zd869737875xecxf1&gcd=13l3l3l3l1l1&dma=0&tag_exp=115938466~115938468~120213116~120385423~123322203~124706729~124706737~124896444&u_w=1280&u_h=720&url=https%3A%2F%2Fwww.siriusxm.com%2Fsports%2Fnfl&rcb=0&frm=0&tiba=NFL%20Games%20Today%3A%20Live%20Radio%20Play-by-Play%20%26%20Schedule%20%7C%20SiriusXM&did=dYWJhMj&gdid=dYWJhMj&hn=www.googleadservices.com&rdp=0&npa=0&pscdl=noapi&auid=1281010684.1796865522&uaa=x86&uab=64&uafvl=HeadlessChrome%3B153.0.8010.12%7CNot_A%2520Brand%3B8.0.0.0%7CChromium%3B153.0.8010.12&uamb=0&uam=&uap=Windows&uapv=10.0&uaw=0&_tu=AAI&data=event%3Dgtag.config&ept=68&gcp=5",
     "status": 200,
     "content_type": null,
     "length": 0
   },
   {
-    "url": "https://apps.rokt.com/wsdk/session-transfer/index.2.31647.0.html",
+    "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-GCXHT89C8T&gtm=45be6c81v873651601za200zb869737875zd869737875xf1&_p=1796865520805&gcd=13l3l3l3l1l1&npa=0&dma=0&gdid=dYWJhMj&_eu=AEAAAAQ&ae=a&cid=1080446410.1796865522&frm=0&ngs=1&pscdl=noapi&rcb=0&sr=1280x720&uaa=x86&uab=64&uafvl=HeadlessChrome%3B153.0.8010.12%7CNot_A%2520Brand%3B8.0.0.0%7CChromium%3B153.0.8010.12&uam=&uamb=0&uap=Windows&uapv=10.0&uaw=0&ul=en-us&_s=2&tag_exp=115938466~115938468~120213116~120385423~123322203~124706729~124706737~124896444&sid=1796865522&sct=1&seg=0&dl=https%3A%2F%2Fwww.siriusxm.com%2Fsports%2Fnfl&dt=NFL%20Games%20Today%3A%20Live%20Radio%20Play-by-Play%20%26%20Schedule%20%7C%20SiriusXM&_tu=AAI&en=scroll&epn.percent_scrolled=90&_et=28&tfd=4189",
+    "status": 204,
+    "content_type": "text/plain",
+    "length": 0
+  },
+  {
+    "url": "https://apps.rokt.com/wsdk/session-transfer/index.2.32960.0.html",
     "status": 200,
     "content_type": "text/html; charset=utf-8",
-    "length": 17115
+    "length": 17227
   },
   {
-    "url": "https://www.google.com/ccm/collect?rcb=1&frm=0&apvc=0&auid=2084851847.1796768074&dt=NFL%20Games%20Today%3A%20Live%20Radio%20Play-by-Play%20%26%20Schedule%20%7C%20SiriusXM&tid=AW-1066622487&en=page_view&dl=https%3A%2F%2Fwww.siriusxm.com%2Fsports%2Fnfl&scrsrc=www.googletagmanager.com&rnd=248050699.1796768074&navt=n&npa=0&did=dYWJhMj&gdid=dYWJhMj&_tu=AAI&gtm=45be6c71h2v873651601za208zb869737875zd869737875xecxf1&gcd=13l3l3l3l1l1&dma=0&tag_exp=115938465~115938468~117628655~120213116~120385422~123322203~124324574~124324582~124334914&tft=1796768075906&tfd=4158&tids=AW-1066622487&fmt=8",
+    "url": "https://www.google.com/ccm/collect?rcb=0&frm=0&apvc=0&auid=1281010684.1796865522&dt=NFL%20Games%20Today%3A%20Live%20Radio%20Play-by-Play%20%26%20Schedule%20%7C%20SiriusXM&tid=AW-1066622487&en=page_view&dl=https%3A%2F%2Fwww.siriusxm.com%2Fsports%2Fnfl&scrsrc=www.googletagmanager.com&rnd=1421649518.1796865522&navt=n&npa=0&did=dYWJhMj&gdid=dYWJhMj&_tu=AAI&gtm=45be6c81v873651601za208zb869737875zd869737875xecxf1&gcd=13l3l3l3l1l1&dma=0&tag_exp=115938466~115938468~120213116~120385423~123322203~124706729~124706737~124896444&tft=1796865523768&tfd=4205&tids=AW-1066622487&fmt=8",
     "status": 200,
     "content_type": null,
     "length": 0
   },
   {
-    "url": "https://www.google.com/pagead/1p-user-list/1066622487/?random=1796768075815&cv=11&fst=1796767200000&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6c71h2v873651601za208zb869737875zd869737875xecxf1&gcd=13l3l3l3l1l1&dma=0&tag_exp=115938465~115938468~117628655~120213116~120385422~123322203~124324574~124324582~124334914&u_w=1280&u_h=720&url=https%3A%2F%2Fwww.siriusxm.com%2Fsports%2Fnfl&rcb=1&frm=0&tiba=NFL%20Games%20Today%3A%20Live%20Radio%20Play-by-Play%20%26%20Schedule%20%7C%20SiriusXM&did=dYWJhMj&gdid=dYWJhMj&hn=www.googleadservices.com&rdp=0&npa=0&pscdl=noapi&auid=2084851847.1796768074&uaa=x86&uab=64&uafvl=HeadlessChrome%3B153.0.8010.12%7CNot_A%2520Brand%3B8.0.0.0%7CChromium%3B153.0.8010.12&uamb=0&uam=&uap=Windows&uapv=10.0&uaw=0&_tu=AAI&data=event%3Dgtag.config&ept=9&rfmt=3&fmt=3&is_vtc=1&cid=CAQS4gEAogo4da1kHgqwjXRUm3yFjMig1zC-OqMgg2keeyNf0sB_YHWH62OtFl_CapXDbXJZxlLRYFiK1D82q4koV5i_UaaG9_Gs5dmun3l2CJDencsmPqhlcs4EGJ93pvScZxs7ywWcNt-3GOi1nPIgryQ04j4cVtQnSWb0hLQRn199A1V_Ll49sGURdp53wAb9dUc7ArKtEtRbC5kb1qqz0TjNMZOCnkSGHQIuDcXrnkHCdefwIdMP5XsEupN79s0kecPbRIqWTL46t8zBnrKdmcXPcJk8f8gpx7F0moUBwn8vlITB&random=319109425&rmt_tld=0&ipr=y",
-    "status": 200,
-    "content_type": "image/gif",
-    "length": 0
-  },
-  {
-    "url": "https://browser-intake-datadoghq.com/api/v2/rum?ddsource=browser&ddtags=sdk_version%3A5.35.1%2Capi%3Afetch%2Cenv%3Aproddelv%2Cservice%3Asxm-cecm-web-www%2Cversion%3Arelease%2FMX_6800&dd-api-key=pub2efebd86de973d3161e20023ac07e68a&dd-evp-origin-version=5.35.1&dd-evp-origin=browser&dd-request-id=c6f45f0f-e6fc-4271-9d63-28066ec71058&batch_time=1796768076132",
-    "status": 202,
-    "content_type": "application/json",
-    "length": 53
-  },
-  {
-    "url": "https://browser-intake-datadoghq.com/api/v2/rum?ddsource=browser&ddtags=sdk_version%3A5.35.1%2Capi%3Afetch%2Cenv%3Aproddelv%2Cservice%3Asxm-cecm-web-www%2Cversion%3Arelease%2FMX_6800&dd-api-key=pub2efebd86de973d3161e20023ac07e68a&dd-evp-origin-version=5.35.1&dd-evp-origin=browser&dd-request-id=93bff9de-e113-4fca-bb35-1089507e5fc6&batch_time=1796768076135",
-    "status": 202,
-    "content_type": "application/json",
-    "length": 53
-  },
-  {
-    "url": "https://www.googletagmanager.com/a?id=DC-9170879&v=3&t=t&pid=1616069864&gtm=45fe6c71h2v9181637395za200zb869737875zd869737875xf1&cv=2&rv=6c71&tc=7&x=2&tag_exp=115616985~115938465~115938469~117628655~119404696~120213116~120385423~123322203~123785232~124324574~124324582~124664543&es=1&e=gtag.config&eid=38&u=AgAAAAAAAAAAACAAAAAAAABA&ut=AgAAgAAB&h=Ag&z=0",
+    "url": "https://www.googletagmanager.com/a?id=AW-808791726&v=3&t=t&pid=1290167895&gtm=45be6c81v895058477za200zb869737875zd869737875xf1&cv=4&rv=6c81&tc=20&tag_exp=115938466~115938468~119404697~120213116~120385422~123322203~124706729~124706737~124896446&es=1&e=gtag.config&eid=38&u=AgAAAAAAAAAAACAAAAAAAABA&ut=AgAAgA&h=Ag&z=0",
     "status": 200,
     "content_type": "text/html",
     "length": 0
   },
   {
-    "url": "https://analytics.twitter.com/i/adsct?bci=4&cv=100%261&dv=UTC%26en-US%26Google%20Inc.%26Linux%20x86_64%26255%261280%26720%262%2624%261280%26720%260%26na%261&eci=2&event_id=bc28abb6-d406-48c6-a79c-133d43fd1d1a&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Dec%2010%20-%2016%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=254847de-8e74-498a-9b17-051331687210&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_ch_pv=10.0&tw_document_href=https%3A%2F%2Fwww.siriusxm.com%2Fsports%2Fnfl&tw_engaged_ms=3895&tw_iframe_status=0&tw_pid_src=1&tw_session_count=1&tw_session_id=1796768073099-845758882&twpid=tw.1796768073098.31903677413373702&txn_id=o37dn&type=javascript&version=2.4.12",
+    "url": "https://www.google.com/pagead/1p-user-list/1066622487/?random=1796865523699&cv=11&fst=1796864400000&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6c81v873651601za208zb869737875zd869737875xecxf1&gcd=13l3l3l3l1l1&dma=0&tag_exp=115938466~115938468~120213116~120385423~123322203~124706729~124706737~124896444&u_w=1280&u_h=720&url=https%3A%2F%2Fwww.siriusxm.com%2Fsports%2Fnfl&rcb=0&frm=0&tiba=NFL%20Games%20Today%3A%20Live%20Radio%20Play-by-Play%20%26%20Schedule%20%7C%20SiriusXM&did=dYWJhMj&gdid=dYWJhMj&hn=www.googleadservices.com&rdp=0&npa=0&pscdl=noapi&auid=1281010684.1796865522&uaa=x86&uab=64&uafvl=HeadlessChrome%3B153.0.8010.12%7CNot_A%2520Brand%3B8.0.0.0%7CChromium%3B153.0.8010.12&uamb=0&uam=&uap=Windows&uapv=10.0&uaw=0&_tu=AAI&data=event%3Dgtag.config&ept=9&rfmt=3&fmt=3&is_vtc=1&cid=CAQS4gEAogo4dYs_X590gSO3KyofHc3MP_DdU5mrZc0EJUuplWVsEMGDEItBAX_w_GocHF154paPwltSUdVc_iABDhRyYvpAwL60BtO3cZC3b_V0_c94yn_cyAurVy_WnzWlQAXP-ECigIWmHHHHH2uiNbuKVQ9FsrUkMFFCsIk7SI4_V5B4AW_V4tFYl7lwNavQ2aVtRx55kz3LA3_SEODoSvu9VrP7mSc7ytIByY85r84MVlWY_Y55r8gd78pOydnpQjqbuG12KWnmL5OQP9w7xUxF-IrK6qHQ6cuQZG7kjD58-A8y&random=3768715261&rmt_tld=0&ipr=y",
+    "status": 200,
+    "content_type": "image/gif",
+    "length": 0
+  },
+  {
+    "url": "https://www.googletagmanager.com/a?id=AW-808791726&v=3&t=t&pid=1290167895&gtm=45be6c81v895058477za200zb869737875zd869737875xf1&cv=4&rv=6c81&tc=20&tag_exp=115938466~115938468~119404697~120213116~120385422~123322203~124706729~124706737~124896446&e=gtag.config&eid=37&u=AgAAAAAAAAAAACAAAAAAAABA&ut=AgAAgA&h=Ag&tr=5destaw.5destaw&ti=2destaw.2destaw&z=0",
+    "status": 200,
+    "content_type": "text/html",
+    "length": 0
+  },
+  {
+    "url": "https://analytics.twitter.com/i/adsct?bci=4&cv=100%261&dv=UTC%26en-US%26Google%20Inc.%26Linux%20x86_64%26255%261280%26720%262%2624%261280%26720%260%26na%261&eci=2&event_id=7bf8e80d-be1f-4116-a922-097a797b62ae&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Dec%2010%20-%2016%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=cf6bba7f-ad5e-4c53-8034-24112cb4f199&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_ch_pv=10.0&tw_document_href=https%3A%2F%2Fwww.siriusxm.com%2Fsports%2Fnfl&tw_engaged_ms=3967&tw_iframe_status=0&tw_pid_src=1&tw_session_count=1&tw_session_id=1796865521087-782415780&twpid=tw.1796865521087.269270908411532810&txn_id=o37dn&type=javascript&version=2.4.14",
     "status": 200,
     "content_type": "image/gif;charset=utf-8",
     "length": 0
   },
   {
-    "url": "https://t.co/i/adsct?bci=4&cv=100%261&dv=UTC%26en-US%26Google%20Inc.%26Linux%20x86_64%26255%261280%26720%262%2624%261280%26720%260%26na%261&eci=2&event_id=bc28abb6-d406-48c6-a79c-133d43fd1d1a&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Dec%2010%20-%2016%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=254847de-8e74-498a-9b17-051331687210&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_ch_pv=10.0&tw_document_href=https%3A%2F%2Fwww.siriusxm.com%2Fsports%2Fnfl&tw_engaged_ms=3895&tw_iframe_status=0&tw_pid_src=1&tw_session_count=1&tw_session_id=1796768073099-845758882&twpid=tw.1796768073098.31903677413373702&txn_id=o37dn&type=javascript&version=2.4.12",
+    "url": "https://t.co/i/adsct?bci=4&cv=100%261&dv=UTC%26en-US%26Google%20Inc.%26Linux%20x86_64%26255%261280%26720%262%2624%261280%26720%260%26na%261&eci=2&event_id=7bf8e80d-be1f-4116-a922-097a797b62ae&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Dec%2010%20-%2016%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=cf6bba7f-ad5e-4c53-8034-24112cb4f199&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_ch_pv=10.0&tw_document_href=https%3A%2F%2Fwww.siriusxm.com%2Fsports%2Fnfl&tw_engaged_ms=3967&tw_iframe_status=0&tw_pid_src=1&tw_session_count=1&tw_session_id=1796865521087-782415780&twpid=tw.1796865521087.269270908411532810&txn_id=o37dn&type=javascript&version=2.4.14",
     "status": 200,
     "content_type": "image/gif;charset=utf-8",
     "length": 0
   },
   {
-    "url": "https://smetrics.siriusxm.com/b/ss/sxmr.prod/1/JS-2.27.0-LGU4/s75949130112647?AQB=1&ndh=1&pf=1&t=8%2F11%2F2026%2022%3A14%3A37%202%200&mid=57754738738535870844131611710079870846&aamlh=7&ce=UTF-8&pageName=www%3Asports%3Anfl&g=https%3A%2F%2Fwww.siriusxm.com%2Fsports%2Fnfl&cc=USD&events=event3&c6=www%3Asports%3Anfl&c7=filter%20games%20by%20date&c8=www%3Asports%3Anfl%20%7C%20filter%20games%20by%20date&c9=contextualComponent&c10=www%3Asports%3Anfl%20%7C%20filter%20games%20by%20date%20%7C%20contextualComponent&v10=www%3Asports%3Anfl&pe=lnk_o&pev2=filter%20games%20by%20date&s=1280x720&c=24&j=1.6&v=N&k=Y&bw=1280&bh=720&mcorgid=AA6F3BC75245B3970A490D4D%40AdobeOrg&lrt=128&AQE=1",
+    "url": "https://www.googletagmanager.com/a?id=AW-808791726&v=3&t=t&pid=1290167895&gtm=45be6c81v895058477za200zb869737875zd869737875xf1&cv=4&rv=6c81&tc=20&tag_exp=115938466~115938468~119404697~120213116~120385422~123322203~124706729~124706737~124896446&es=1&e=*&eid=39&u=AgAAAIAAAAAAACAAAAAAAABY&ut=AgAAgA&h=Ag&epr=1AW.1AW.1AW.1AW&z=0",
+    "status": 200,
+    "content_type": "text/html",
+    "length": 0
+  },
+  {
+    "url": "https://www.googletagmanager.com/a?id=AW-808791726&v=3&t=t&pid=1290167895&gtm=45be6c81v895058477za200zb869737875zd869737875xf1&cv=4&rv=6c81&tc=20&tag_exp=115938466~115938468~119404697~120213116~120385422~123322203~124706729~124706737~124896446&es=1&e=*&eid=41&u=AgAAAIAAAAAAACAAAAAAAABY&ut=AgAAgA&h=Ag&z=0",
+    "status": 200,
+    "content_type": "text/html",
+    "length": 0
+  },
+  {
+    "url": "https://www.googletagmanager.com/a?id=AW-808791726&v=3&t=t&pid=1290167895&gtm=45be6c81v895058477za200zb869737875zd869737875xf1&cv=4&rv=6c81&tc=20&tag_exp=115938466~115938468~119404697~120213116~120385422~123322203~124706729~124706737~124896446&es=1&e=*&eid=42&u=AgAAAIAAAAAAACAAAAAAAABY&ut=AgAAgA&h=Ag&z=0",
+    "status": 200,
+    "content_type": "text/html",
+    "length": 0
+  },
+  {
+    "url": "https://smetrics.siriusxm.com/b/ss/sxmr.prod/1/JS-2.27.0-LGU4/s67453914710324?AQB=1&ndh=1&pf=1&t=10%2F11%2F2026%201%3A18%3A45%204%200&mid=65651512232895209158617361684503817963&aamlh=9&ce=UTF-8&pageName=www%3Asports%3Anfl&g=https%3A%2F%2Fwww.siriusxm.com%2Fsports%2Fnfl&cc=USD&events=event3&c6=www%3Asports%3Anfl&c7=filter%20games%20by%20date&c8=www%3Asports%3Anfl%20%7C%20filter%20games%20by%20date&c9=contextualComponent&c10=www%3Asports%3Anfl%20%7C%20filter%20games%20by%20date%20%7C%20contextualComponent&v10=www%3Asports%3Anfl&pe=lnk_o&pev2=filter%20games%20by%20date&s=1280x720&c=24&j=1.6&v=N&k=Y&bw=1280&bh=720&mcorgid=AA6F3BC75245B3970A490D4D%40AdobeOrg&lrt=208&AQE=1",
     "status": 200,
     "content_type": "image/gif;charset=utf-8",
     "length": 0
@@ -1608,189 +1602,69 @@
     "length": 0
   },
   {
-    "url": "https://www.googletagmanager.com/a?id=DC-9170879&v=3&t=t&pid=1616069864&gtm=45fe6c71h2v9181637395za200zb869737875zd869737875xf1&cv=2&rv=6c71&tc=7&x=2&tag_exp=115616985~115938465~115938469~117628655~119404696~120213116~120385423~123322203~123785232~124324574~124324582~124664543&es=1&e=*&eid=39&u=AgAAAIAAAAAAACAAAAAAAABY&ut=AgAAgAAB&h=Ag&epr=1DC.1DC&z=0",
+    "url": "https://www.google.com/rmkt/collect/1066622487/?random=1796865525139&cv=11&fst=1796865525139&fmt=8&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6c81v873651601za208zb869737875zd869737875xecxf1&gcd=13n3n3n3n5l1&dma=0&tag_exp=115938466~115938468~120213116~120385423~123322203~124706729~124706737~124896444&u_w=1280&u_h=720&url=https%3A%2F%2Fwww.siriusxm.com%2Fsports%2Fnfl&rcb=0&frm=0&tiba=NFL%20Games%20Today%3A%20Live%20Radio%20Play-by-Play%20%26%20Schedule%20%7C%20SiriusXM&did=dYWJhMj&gdid=dYWJhMj&hn=www.googleadservices.com&rdp=0&npa=0&pscdl=noapi&auid=1281010684.1796865522&uaa=x86&uab=64&uafvl=HeadlessChrome%3B153.0.8010.12%7CNot_A%2520Brand%3B8.0.0.0%7CChromium%3B153.0.8010.12&uamb=0&uam=&uap=Windows&uapv=10.0&uaw=0&_tu=AAI&data=event%3Dgtag.config&ept=68&gcp=5",
     "status": 200,
-    "content_type": "text/html",
+    "content_type": null,
     "length": 0
   },
   {
-    "url": "https://www.googletagmanager.com/a?id=DC-9170879&v=3&t=t&pid=1616069864&gtm=45fe6c71h2v9181637395za200zb869737875zd869737875xf1&cv=2&rv=6c71&tc=7&x=2&tag_exp=115616985~115938465~115938469~117628655~119404696~120213116~120385423~123322203~123785232~124324574~124324582~124664543&es=1&e=*&eid=41&u=AgAAAIAAAAAAACAAAAAAAABY&ut=AgAAgAAB&h=Ag&z=0",
-    "status": 200,
-    "content_type": "text/html",
-    "length": 0
-  },
-  {
-    "url": "https://www.googletagmanager.com/a?id=DC-9170879&v=3&t=t&pid=1616069864&gtm=45fe6c71h2v9181637395za200zb869737875zd869737875xf1&cv=2&rv=6c71&tc=7&x=2&tag_exp=115616985~115938465~115938469~117628655~119404696~120213116~120385423~123322203~123785232~124324574~124324582~124664543&es=1&e=*&eid=42&u=AgAAAIAAAAAAACAAAAAAAABY&ut=AgAAgAAB&h=Ag&z=0",
-    "status": 200,
-    "content_type": "text/html",
-    "length": 0
-  },
-  {
-    "url": "https://www.siriusxm.com/imgo/eyJrZXkiOiJpZi8xZi8xZjI2Zjg2MDU2ODgzNDg1Yjc1OGU3NzNkYTE0NjM1Y18xNzkyOTAwNzgxLnBuZyIsImVkaXRzIjpbeyJyZXNpemUiOnsid2lkdGgiOjEyOCwiaGVpZ2h0IjoxMjh9fSx7ImZvcm1hdCI6eyJ0eXBlIjoiYXZpZiJ9fV19",
-    "status": 200,
-    "content_type": "image/avif",
-    "length": 0
-  },
-  {
-    "url": "https://www.siriusxm.com/imgo/eyJrZXkiOiJpZi83Yi83YjJmOTMzZjQ4NjMzOWU3YjViNjY4MjM0MjFlODRkZV8xNzgyMTg2NTU2LnBuZyIsImVkaXRzIjpbeyJyZXNpemUiOnsid2lkdGgiOjEyOCwiaGVpZ2h0IjoxMjh9fSx7ImZvcm1hdCI6eyJ0eXBlIjoiYXZpZiJ9fV19",
-    "status": 200,
-    "content_type": "image/avif",
-    "length": 0
-  },
-  {
-    "url": "https://www.siriusxm.com/imgo/eyJrZXkiOiJhZW0vOTcvOTc4M2EwY2Q3MzkzOWNmYzcyOWIwMTMyYmY3NWVkZmNfMTY5OTM3NjA4MC5qcGVnIiwiZWRpdHMiOlt7InJlc2l6ZSI6eyJ3aWR0aCI6MTI4LCJoZWlnaHQiOjEyOH19LHsiZm9ybWF0Ijp7InR5cGUiOiJhdmlmIn19XX0=",
-    "status": 200,
-    "content_type": "image/avif",
-    "length": 0
-  },
-  {
-    "url": "https://www.siriusxm.com/imgo/eyJrZXkiOiJhZW0vMjUvMjVjOWM5YmQ1YzIxNWMwZTUwMzg4YTdlZTJhNmU5ZTZfMTczODk1MjAxMS5qcGVnIiwiZWRpdHMiOlt7InJlc2l6ZSI6eyJ3aWR0aCI6MTI4LCJoZWlnaHQiOjEyOH19LHsiZm9ybWF0Ijp7InR5cGUiOiJhdmlmIn19XX0=",
-    "status": 200,
-    "content_type": "image/avif",
-    "length": 0
-  },
-  {
-    "url": "https://www.siriusxm.com/imgo/eyJrZXkiOiJpZi8yNC8yNDdkNzJjZWNhNDUzMmYwODM4YTExOTViNGQxMjEzOF8xNzU0MDM1NDUzLmpwZyIsImVkaXRzIjpbeyJyZXNpemUiOnsid2lkdGgiOjEyOCwiaGVpZ2h0IjoxMjh9fSx7ImZvcm1hdCI6eyJ0eXBlIjoiYXZpZiJ9fV19",
-    "status": 200,
-    "content_type": "image/avif",
-    "length": 0
-  },
-  {
-    "url": "https://www.siriusxm.com/imgo/eyJrZXkiOiJpZi8zMi8zMjBiNDBjMjQ4OTAzNzAyYmNhOWJiNWY4M2YzYzkwN18xNzk0ODM5NzY5LmpwZyIsImVkaXRzIjpbeyJyZXNpemUiOnsid2lkdGgiOjEyOCwiaGVpZ2h0IjoxMjh9fSx7ImZvcm1hdCI6eyJ0eXBlIjoiYXZpZiJ9fV19",
-    "status": 200,
-    "content_type": "image/avif",
-    "length": 0
-  },
-  {
-    "url": "https://www.siriusxm.com/imgo/eyJrZXkiOiJhZW0vY2YvY2Y5MGVhZGRjNGVkMDc0Zjk5OWYyYmE4OGQyZGIyMTdfMTcwMTM2MTI5Ny5qcGVnIiwiZWRpdHMiOlt7InJlc2l6ZSI6eyJ3aWR0aCI6MTI4LCJoZWlnaHQiOjEyOH19LHsiZm9ybWF0Ijp7InR5cGUiOiJhdmlmIn19XX0=",
-    "status": 200,
-    "content_type": "image/avif",
-    "length": 0
-  },
-  {
-    "url": "https://www.siriusxm.com/imgo/eyJrZXkiOiJhZW0vMTUvMTU0MzY0ZWEwOWM0NWU5ODBkYmQ0M2RkYjU5NWIyMzlfMTY5OTM2NjY4MC5qcGVnIiwiZWRpdHMiOlt7InJlc2l6ZSI6eyJ3aWR0aCI6MTI4LCJoZWlnaHQiOjEyOH19LHsiZm9ybWF0Ijp7InR5cGUiOiJhdmlmIn19XX0=",
-    "status": 200,
-    "content_type": "image/avif",
-    "length": 0
-  },
-  {
-    "url": "https://www.siriusxm.com/imgo/eyJrZXkiOiJjb250ZW50L2RhbS9zeG0tY29tL2NhbXBhaWducy9ob2xpZGF5cy93aW50ZXIvaG9saWRheS0yMDI2L0VudGl0eS1HZW5lcmljSG9saWRheS0xeDEtQ0VDTS00NzM5OC12MS5qcGciLCJlZGl0cyI6W3sicmVzaXplIjp7IndpZHRoIjo0NTAsImhlaWdodCI6NDUwfX0seyJmb3JtYXQiOnsidHlwZSI6ImF2aWYifX1dfQ==",
-    "status": 200,
-    "content_type": "image/avif",
-    "length": 0
-  },
-  {
-    "url": "https://www.siriusxm.com/imgo/eyJrZXkiOiJhZW0vNWMvNWM2MmFjNDFmNDg2Yzc0OGE2YzU1MmI1Yzk0ZmQxMjFfMTczOTIwMzIxNy5wbmciLCJlZGl0cyI6W3sicmVzaXplIjp7IndpZHRoIjoxMjgsImhlaWdodCI6MTI4fX0seyJmb3JtYXQiOnsidHlwZSI6ImF2aWYifX1dfQ==",
-    "status": 200,
-    "content_type": "image/avif",
-    "length": 0
-  },
-  {
-    "url": "https://www.siriusxm.com/imgo/eyJrZXkiOiJhZW0vMGMvMGMzZjM0ZjgyZDdlYzk5MGM1ZGVkZDE1MGM1OWIzNmRfMTcxOTUwMzE2OS5qcGVnIiwiZWRpdHMiOlt7InJlc2l6ZSI6eyJ3aWR0aCI6MTI4LCJoZWlnaHQiOjEyOH19LHsiZm9ybWF0Ijp7InR5cGUiOiJhdmlmIn19XX0=",
-    "status": 200,
-    "content_type": "image/avif",
-    "length": 0
-  },
-  {
-    "url": "https://www.siriusxm.com/imgo/eyJrZXkiOiJhZW0vNGUvNGU2YjViNDQ0NmU1YjBhZTRhOTI5NTQ4MjYyMTk1MDVfMTcyNDg4MTg1MS5qcGVnIiwiZWRpdHMiOlt7InJlc2l6ZSI6eyJ3aWR0aCI6MTI4LCJoZWlnaHQiOjEyOH19LHsiZm9ybWF0Ijp7InR5cGUiOiJhdmlmIn19XX0=",
-    "status": 200,
-    "content_type": "image/avif",
-    "length": 0
-  },
-  {
-    "url": "https://www.siriusxm.com/imgo/eyJrZXkiOiJpZi82Ni82NjliNjZmNzM0MWIzYzYyYTI2MDk1YTk3ZmQ5OGI2MV8xNzgzMTEyNzI4LmpwZyIsImVkaXRzIjpbeyJyZXNpemUiOnsid2lkdGgiOjEyOCwiaGVpZ2h0IjoxMjh9fSx7ImZvcm1hdCI6eyJ0eXBlIjoiYXZpZiJ9fV19",
-    "status": 200,
-    "content_type": "image/avif",
-    "length": 0
-  },
-  {
-    "url": "https://www.siriusxm.com/imgo/eyJrZXkiOiJjb250ZW50L2RhbS9zeG0tY29tL3Byb2dyYW1taW5nLWNvbnRlbnQvcG9kY2FzdC9yb3R0ZW4vcm90dGVuLmpwZyIsImVkaXRzIjpbeyJyZXNpemUiOnsid2lkdGgiOjEyOCwiaGVpZ2h0IjoxMjh9fSx7ImZvcm1hdCI6eyJ0eXBlIjoiYXZpZiJ9fV19",
-    "status": 200,
-    "content_type": "image/avif",
-    "length": 0
-  },
-  {
-    "url": "https://www.siriusxm.com/imgo/eyJrZXkiOiJpZi82Mi82MjNlOGIwNDQ3YjIzMDJjOWU4ZTUxZWE2YzMwMDI0MF8xNzgyMDU0MTQ0LnBuZyIsImVkaXRzIjpbeyJyZXNpemUiOnsid2lkdGgiOjEyOCwiaGVpZ2h0IjoxMjh9fSx7ImZvcm1hdCI6eyJ0eXBlIjoiYXZpZiJ9fV19",
-    "status": 200,
-    "content_type": "image/avif",
-    "length": 0
-  },
-  {
-    "url": "https://www.siriusxm.com/imgo/eyJrZXkiOiJjb250ZW50L2RhbS9zeG0tY29tL3Byb2dyYW1taW5nLWNvbnRlbnQvcG9kY2FzdC9jYWxsLWhlci1kYWRkeS9DYWxsSGVyRGFkeVBvZGNhc3RGUE8uanBlZyIsImVkaXRzIjpbeyJyZXNpemUiOnsid2lkdGgiOjEyOCwiaGVpZ2h0IjoxMjh9fSx7ImZvcm1hdCI6eyJ0eXBlIjoiYXZpZiJ9fV19",
-    "status": 200,
-    "content_type": "image/avif",
-    "length": 0
-  },
-  {
-    "url": "https://www.googletagmanager.com/a?id=DC-9170879&v=3&t=t&pid=1616069864&gtm=45fe6c71h2v9181637395za200zb869737875zd869737875xf1&cv=2&rv=6c71&tc=7&x=2&tag_exp=115616985~115938465~115938469~117628655~119404696~120213116~120385423~123322203~123785232~124324574~124324582~124664543&es=1&e=*&eid=43&u=AgAAAIAAAAAAACAAAAAAAABY&ut=AgAAgAAB&h=Ag&z=0",
-    "status": 200,
-    "content_type": "text/html",
-    "length": 0
-  },
-  {
-    "url": "https://googleads.g.doubleclick.net/pagead/viewthroughconversion/1066622487/?random=1796768077122&cv=11&fst=1796768077122&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6c71h2v873651601za208zb869737875zd869737875xecxf1&gcd=13n3n3n3n5l1&dma=0&tag_exp=115938465~115938468~117628655~120213116~120385422~123322203~124324574~124324582~124334914&u_w=1280&u_h=720&url=https%3A%2F%2Fwww.siriusxm.com%2Fsports%2Fnfl&rcb=1&frm=0&tiba=NFL%20Games%20Today%3A%20Live%20Radio%20Play-by-Play%20%26%20Schedule%20%7C%20SiriusXM&did=dYWJhMj&gdid=dYWJhMj&hn=www.googleadservices.com&rdp=0&npa=0&pscdl=noapi&auid=2084851847.1796768074&uaa=x86&uab=64&uafvl=HeadlessChrome%3B153.0.8010.12%7CNot_A%2520Brand%3B8.0.0.0%7CChromium%3B153.0.8010.12&uamb=0&uam=&uap=Windows&uapv=10.0&uaw=0&_tu=AAI&data=event%3Dgtag.config&ept=9&rfmt=3&fmt=4",
-    "status": 200,
-    "content_type": "text/javascript; charset=UTF-8",
-    "length": 6706
-  },
-  {
-    "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-GCXHT89C8T&gtm=45be6c71h2v873651601za208zb869737875zd869737875xf1&_p=1796768072863&gcd=13l3l3l3l1l1&npa=0&dma=0&gdid=dYWJhMj&_eu=AAACAAQ&cid=1991137500.1796768074&frm=0&ngs=1&pscdl=noapi&rcb=1&sr=1280x720&uaa=x86&uab=64&uafvl=HeadlessChrome%3B153.0.8010.12%7CNot_A%2520Brand%3B8.0.0.0%7CChromium%3B153.0.8010.12&uam=&uamb=0&uap=Windows&uapv=10.0&uaw=0&ul=en-us&_s=3&tag_exp=115938465~115938468~117628655~120213116~120385422~123322203~124324574~124324582~124334914&sid=1796768074&sct=1&seg=1&dl=https%3A%2F%2Fwww.siriusxm.com%2Fsports%2Fnfl&dt=NFL%20Games%20Today%3A%20Live%20Radio%20Play-by-Play%20%26%20Schedule%20%7C%20SiriusXM&_tu=AAI&en=page_view&_ee=1&_et=1527&tfd=5409",
+    "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-GCXHT89C8T&gtm=45be6c81v873651601za208zb869737875zd869737875xf1&_p=1796865520805&gcd=13l3l3l3l1l1&npa=0&dma=0&gdid=dYWJhMj&_eu=AAACAAQ&cid=1080446410.1796865522&frm=0&ngs=1&pscdl=noapi&rcb=0&sr=1280x720&uaa=x86&uab=64&uafvl=HeadlessChrome%3B153.0.8010.12%7CNot_A%2520Brand%3B8.0.0.0%7CChromium%3B153.0.8010.12&uam=&uamb=0&uap=Windows&uapv=10.0&uaw=0&ul=en-us&_s=3&tag_exp=115938466~115938468~120213116~120385423~123322203~124706729~124706737~124896444&sid=1796865522&sct=1&seg=1&dl=https%3A%2F%2Fwww.siriusxm.com%2Fsports%2Fnfl&dt=NFL%20Games%20Today%3A%20Live%20Radio%20Play-by-Play%20%26%20Schedule%20%7C%20SiriusXM&_tu=AAI&en=page_view&_ee=1&_et=1349&tfd=5600",
     "status": 204,
     "content_type": "text/plain",
     "length": 0
   },
   {
-    "url": "https://www.google.com/rmkt/collect/1066622487/?random=1796768077122&cv=11&fst=1796768077122&fmt=8&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6c71h2v873651601za208zb869737875zd869737875xecxf1&gcd=13n3n3n3n5l1&dma=0&tag_exp=115938465~115938468~117628655~120213116~120385422~123322203~124324574~124324582~124334914&u_w=1280&u_h=720&url=https%3A%2F%2Fwww.siriusxm.com%2Fsports%2Fnfl&rcb=1&frm=0&tiba=NFL%20Games%20Today%3A%20Live%20Radio%20Play-by-Play%20%26%20Schedule%20%7C%20SiriusXM&did=dYWJhMj&gdid=dYWJhMj&hn=www.googleadservices.com&rdp=0&npa=0&pscdl=noapi&auid=2084851847.1796768074&uaa=x86&uab=64&uafvl=HeadlessChrome%3B153.0.8010.12%7CNot_A%2520Brand%3B8.0.0.0%7CChromium%3B153.0.8010.12&uamb=0&uam=&uap=Windows&uapv=10.0&uaw=0&_tu=AAI&data=event%3Dgtag.config&ept=68&gcp=5",
+    "url": "https://www.googletagmanager.com/a?id=AW-808791726&v=3&t=t&pid=1290167895&gtm=45be6c81v895058477za200zb869737875zd869737875xf1&cv=4&rv=6c81&tc=20&tag_exp=115938466~115938468~119404697~120213116~120385422~123322203~124706729~124706737~124896446&es=1&e=*&eid=43&u=AgAAAIAAAAAAACAAAAAAAABY&ut=AgAAgA&h=Ag&z=0",
+    "status": 200,
+    "content_type": "text/html",
+    "length": 0
+  },
+  {
+    "url": "https://www.google.com/ccm/collect?rcb=0&frm=0&apvc=0&auid=1281010684.1796865522&dt=NFL%20Games%20Today%3A%20Live%20Radio%20Play-by-Play%20%26%20Schedule%20%7C%20SiriusXM&tid=AW-1066622487&en=page_view&dl=https%3A%2F%2Fwww.siriusxm.com%2Fsports%2Fnfl&scrsrc=www.googletagmanager.com&rnd=1421649518.1796865522&navt=n&npa=0&did=dYWJhMj&gdid=dYWJhMj&_tu=AAI&gtm=45be6c81v873651601za208zb869737875zd869737875xecxf1&gcs=G111&gcd=13n3n3n3n5l1&dma=0&tag_exp=115938466~115938468~120213116~120385423~123322203~124706729~124706737~124896444&tft=1796865525173&tfd=5611&tids=AW-1066622487&fmt=8",
     "status": 200,
     "content_type": null,
     "length": 0
   },
   {
-    "url": "https://www.google.com/ccm/collect?rcb=1&frm=0&apvc=0&auid=2084851847.1796768074&dt=NFL%20Games%20Today%3A%20Live%20Radio%20Play-by-Play%20%26%20Schedule%20%7C%20SiriusXM&tid=AW-1066622487&en=page_view&dl=https%3A%2F%2Fwww.siriusxm.com%2Fsports%2Fnfl&scrsrc=www.googletagmanager.com&rnd=248050699.1796768074&navt=n&npa=0&did=dYWJhMj&gdid=dYWJhMj&_tu=AAI&gtm=45be6c71h2v873651601za208zb869737875zd869737875xecxf1&gcs=G111&gcd=13n3n3n3n5l1&dma=0&tag_exp=115938465~115938468~117628655~120213116~120385422~123322203~124324574~124324582~124334914&tft=1796768077169&tfd=5421&tids=AW-1066622487&fmt=8",
+    "url": "https://googleads.g.doubleclick.net/pagead/viewthroughconversion/1066622487/?random=1796865525139&cv=11&fst=1796865525139&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6c81v873651601za208zb869737875zd869737875xecxf1&gcd=13n3n3n3n5l1&dma=0&tag_exp=115938466~115938468~120213116~120385423~123322203~124706729~124706737~124896444&u_w=1280&u_h=720&url=https%3A%2F%2Fwww.siriusxm.com%2Fsports%2Fnfl&rcb=0&frm=0&tiba=NFL%20Games%20Today%3A%20Live%20Radio%20Play-by-Play%20%26%20Schedule%20%7C%20SiriusXM&did=dYWJhMj&gdid=dYWJhMj&hn=www.googleadservices.com&rdp=0&npa=0&pscdl=noapi&auid=1281010684.1796865522&uaa=x86&uab=64&uafvl=HeadlessChrome%3B153.0.8010.12%7CNot_A%2520Brand%3B8.0.0.0%7CChromium%3B153.0.8010.12&uamb=0&uam=&uap=Windows&uapv=10.0&uaw=0&_tu=AAI&data=event%3Dgtag.config&ept=9&rfmt=3&fmt=4",
     "status": 200,
-    "content_type": null,
-    "length": 0
+    "content_type": "text/javascript; charset=UTF-8",
+    "length": 6693
   },
   {
-    "url": "https://www.google.com/pagead/1p-user-list/1066622487/?random=1796768077122&cv=11&fst=1796767200000&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6c71h2v873651601za208zb869737875zd869737875xecxf1&gcd=13n3n3n3n5l1&dma=0&tag_exp=115938465~115938468~117628655~120213116~120385422~123322203~124324574~124324582~124334914&u_w=1280&u_h=720&url=https%3A%2F%2Fwww.siriusxm.com%2Fsports%2Fnfl&rcb=1&frm=0&tiba=NFL%20Games%20Today%3A%20Live%20Radio%20Play-by-Play%20%26%20Schedule%20%7C%20SiriusXM&did=dYWJhMj&gdid=dYWJhMj&hn=www.googleadservices.com&rdp=0&npa=0&pscdl=noapi&auid=2084851847.1796768074&uaa=x86&uab=64&uafvl=HeadlessChrome%3B153.0.8010.12%7CNot_A%2520Brand%3B8.0.0.0%7CChromium%3B153.0.8010.12&uamb=0&uam=&uap=Windows&uapv=10.0&uaw=0&_tu=AAI&data=event%3Dgtag.config&ept=9&rfmt=3&fmt=3&is_vtc=1&cid=CAQS4gEAogo4daeGpqtFdY-UrsNp123OWQHyv2-MzcUGW9vgH0KR1mt2aQLcZOAh_gVhVZrkjwBS0xX4wD4JTmLfit69Tnx7seQ7AawcJuGepR7A1IHJ7Al2bmUZs5rqezctejFrQuvyxQmCIGnD89W_k_YSFkJAp137bZVAvO8x6VwnOVSmrIRqW3BdQOT_sYPJjfxWQ4TJLcxsZ0hxpBK45RLkM_pn2l3txRkGfH50SDDHHQof6opn1gL7Y_46w-kDqA9OTQOI3L6OFgKlcpfj9_w_gHU_CZEG2tJEQgtudU3somxC&random=1759214020&rmt_tld=0&ipr=y",
+    "url": "https://www.google.com/pagead/1p-user-list/1066622487/?random=1796865525139&cv=11&fst=1796864400000&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6c81v873651601za208zb869737875zd869737875xecxf1&gcd=13n3n3n3n5l1&dma=0&tag_exp=115938466~115938468~120213116~120385423~123322203~124706729~124706737~124896444&u_w=1280&u_h=720&url=https%3A%2F%2Fwww.siriusxm.com%2Fsports%2Fnfl&rcb=0&frm=0&tiba=NFL%20Games%20Today%3A%20Live%20Radio%20Play-by-Play%20%26%20Schedule%20%7C%20SiriusXM&did=dYWJhMj&gdid=dYWJhMj&hn=www.googleadservices.com&rdp=0&npa=0&pscdl=noapi&auid=1281010684.1796865522&uaa=x86&uab=64&uafvl=HeadlessChrome%3B153.0.8010.12%7CNot_A%2520Brand%3B8.0.0.0%7CChromium%3B153.0.8010.12&uamb=0&uam=&uap=Windows&uapv=10.0&uaw=0&_tu=AAI&data=event%3Dgtag.config&ept=9&rfmt=3&fmt=3&is_vtc=1&cid=CAQS4gEAogo4dRR0CzDgbhmOQZRqV-n51YJyvZjvh5x2QhkSKQDnUss07P9rX1Jige4sgyicYKP3ZIDQmXAB9dGiSsKhdJ-PK2Iv82ax1bJpkqzz_YEXTI-pXvzUIg6jRipQC1_0xC5vye_xV8ylAUW9efE6axR6fCfwYaDfQqqx7q_TIgoFKvul76qo9AAlaN7WG1SkuC715_1joqFARQoc9UHztnIktwumqwVSKm0KmMNHt8H6UW7Ql1uvqVPS34HBhgw5ihfbGodyucryY8VJTV00BzWStBt44MWXKDbaWOAYmNtb&random=407138472&rmt_tld=0&ipr=y",
     "status": 200,
     "content_type": "image/gif",
     "length": 0
   },
   {
-    "url": "https://browser-intake-datadoghq.com/api/v2/rum?ddsource=browser&ddtags=sdk_version%3A5.35.1%2Capi%3Afetch%2Cenv%3Aproddelv%2Cservice%3Asxm-cecm-web-www%2Cversion%3Arelease%2FMX_6800&dd-api-key=pub2efebd86de973d3161e20023ac07e68a&dd-evp-origin-version=5.35.1&dd-evp-origin=browser&dd-request-id=4eedc93f-4847-4ef5-9fa4-6a67d17e4da5&batch_time=1796768077250",
-    "status": 202,
-    "content_type": "application/json",
-    "length": 53
-  },
-  {
-    "url": "https://browser-intake-datadoghq.com/api/v2/rum?ddsource=browser&ddtags=sdk_version%3A5.35.1%2Capi%3Afetch%2Cenv%3Aproddelv%2Cservice%3Asxm-cecm-web-www%2Cversion%3Arelease%2FMX_6800&dd-api-key=pub2efebd86de973d3161e20023ac07e68a&dd-evp-origin-version=5.35.1&dd-evp-origin=browser&dd-request-id=c18ce919-cca1-4671-9070-fa931c6b4dc8&batch_time=1796768077247",
-    "status": 202,
-    "content_type": "application/json",
-    "length": 53
-  },
-  {
-    "url": "https://browser-intake-datadoghq.com/api/v2/rum?ddsource=browser&ddtags=sdk_version%3A5.35.1%2Capi%3Afetch%2Cenv%3Aproddelv%2Cservice%3Asxm-cecm-web-www%2Cversion%3Arelease%2FMX_6800&dd-api-key=pub2efebd86de973d3161e20023ac07e68a&dd-evp-origin-version=5.35.1&dd-evp-origin=browser&dd-request-id=8b0402ce-6dd4-4705-ac92-5097443f17a4&batch_time=1796768077248",
-    "status": 202,
-    "content_type": "application/json",
-    "length": 53
-  },
-  {
-    "url": "https://ingest.quantummetric.com/horizon/siriusxm?T=B&u=https%3A%2F%2Fwww.siriusxm.com%2Fsports%2Fnfl&t=1796768073450&v=1796768076958&H=4a81186ba3502569645b0299&s=d2178f07a66747adae656122c9b66221&P=2&N=2&S=1640&b=268799&z=1",
+    "url": "https://ingest.quantummetric.com/horizon/siriusxm?T=B&u=https%3A%2F%2Fwww.siriusxm.com%2Fsports%2Fnfl&t=1796865521264&v=1796865524771&H=f1fd196b47b82d8273b8aabc&s=5fb8dea0f7224b39bad77077cc3e1376&N=2&Q=2&S=1787&b=13994&z=1",
     "status": 200,
     "content_type": "application/json",
     "length": 0
   },
   {
-    "url": "https://ingest.quantummetric.com/horizon/siriusxm?T=B&u=https%3A%2F%2Fwww.siriusxm.com%2Fsports%2Fnfl&t=1796768073450&v=1796768076959&H=4a81186ba3502569645b0299&s=d2178f07a66747adae656122c9b66221&N=2&Q=2&S=96120&b=146664&z=1",
+    "url": "https://ingest.quantummetric.com/horizon/siriusxm?T=B&u=https%3A%2F%2Fwww.siriusxm.com%2Fsports%2Fnfl&t=1796865521264&v=1796865524771&H=f1fd196b47b82d8273b8aabc&s=5fb8dea0f7224b39bad77077cc3e1376&P=2&N=2&S=849&b=64967&z=1",
     "status": 200,
     "content_type": "application/json",
     "length": 0
   },
   {
-    "url": "https://www.googletagmanager.com/a?id=DC-9170879&v=3&t=t&pid=1616069864&gtm=45fe6c71h2v9181637395za200zb869737875zd869737875xf1&cv=2&rv=6c71&tc=7&x=2&tag_exp=115616985~115938465~115938469~117628655~119404696~120213116~120385423~123322203~123785232~124324574~124324582~124664543&es=1&e=gtag.config&eid=48&u=AgAAAIAAAAAAACAAAAAAAABY&ut=AgAAgAAB&h=Ag&z=0",
+    "url": "https://www.googletagmanager.com/a?id=AW-808791726&v=3&t=t&pid=1290167895&gtm=45be6c81v895058477za200zb869737875zd869737875xf1&cv=4&rv=6c81&tc=20&tag_exp=115938466~115938468~119404697~120213116~120385422~123322203~124706729~124706737~124896446&es=1&e=gtag.config&eid=48&u=AgAAAIAAAAAAACAAAAAAAABY&ut=AgAAgA&h=Ag&z=0",
     "status": 200,
     "content_type": "text/html",
+    "length": 0
+  },
+  {
+    "url": "https://analytics.twitter.com/i/adsct?bci=4&cv=100%261&dv=UTC%26en-US%26Google%20Inc.%26Linux%20x86_64%26255%261280%26720%262%2624%261280%26720%260%26na%261&eci=2&event_id=a0971075-f790-4c63-830a-b0b6610be5f2&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Dec%2010%20-%2016%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=cf6bba7f-ad5e-4c53-8034-24112cb4f199&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_ch_pv=10.0&tw_document_href=https%3A%2F%2Fwww.siriusxm.com%2Fsports%2Fnfl&tw_engaged_ms=5414&tw_iframe_status=0&tw_pid_src=1&tw_session_count=1&tw_session_id=1796865521087-782415780&twpid=tw.1796865521087.269270908411532810&txn_id=o37dn&type=javascript&version=2.4.14",
+    "status": 200,
+    "content_type": "image/gif;charset=utf-8",
+    "length": 0
+  },
+  {
+    "url": "https://t.co/i/adsct?bci=4&cv=100%261&dv=UTC%26en-US%26Google%20Inc.%26Linux%20x86_64%26255%261280%26720%262%2624%261280%26720%260%26na%261&eci=2&event_id=a0971075-f790-4c63-830a-b0b6610be5f2&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Dec%2010%20-%2016%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=cf6bba7f-ad5e-4c53-8034-24112cb4f199&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_ch_pv=10.0&tw_document_href=https%3A%2F%2Fwww.siriusxm.com%2Fsports%2Fnfl&tw_engaged_ms=5414&tw_iframe_status=0&tw_pid_src=1&tw_session_count=1&tw_session_id=1796865521087-782415780&twpid=tw.1796865521087.269270908411532810&txn_id=o37dn&type=javascript&version=2.4.14",
+    "status": 200,
+    "content_type": "image/gif;charset=utf-8",
     "length": 0
   },
   {
@@ -1800,39 +1674,33 @@
     "length": 0
   },
   {
-    "url": "https://analytics.twitter.com/i/adsct?bci=4&cv=100%261&dv=UTC%26en-US%26Google%20Inc.%26Linux%20x86_64%26255%261280%26720%262%2624%261280%26720%260%26na%261&eci=2&event_id=fb7eff0e-a930-4521-ab89-8c6eb4e1b188&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Dec%2010%20-%2016%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=254847de-8e74-498a-9b17-051331687210&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_ch_pv=10.0&tw_document_href=https%3A%2F%2Fwww.siriusxm.com%2Fsports%2Fnfl&tw_engaged_ms=5424&tw_iframe_status=0&tw_pid_src=1&tw_session_count=1&tw_session_id=1796768073099-845758882&twpid=tw.1796768073098.31903677413373702&txn_id=o37dn&type=javascript&version=2.4.12",
+    "url": "https://smetrics.siriusxm.com/b/ss/sxmr.prod/1/JS-2.27.0-LGU4/s65387542416078?AQB=1&ndh=1&pf=1&t=10%2F11%2F2026%201%3A18%3A46%204%200&mid=65651512232895209158617361684503817963&aamlh=9&ce=UTF-8&pageName=www%3Asports%3Anfl&g=https%3A%2F%2Fwww.siriusxm.com%2Fsports%2Fnfl&cc=USD&events=event3&c6=www%3Asports%3Anfl&c7=filter%20games%20by%20date&c8=www%3Asports%3Anfl%20%7C%20filter%20games%20by%20date&c9=contextualComponent&c10=www%3Asports%3Anfl%20%7C%20filter%20games%20by%20date%20%7C%20contextualComponent&v10=www%3Asports%3Anfl&pe=lnk_o&pev2=filter%20games%20by%20date&s=1280x720&c=24&j=1.6&v=N&k=Y&bw=1280&bh=720&mcorgid=AA6F3BC75245B3970A490D4D%40AdobeOrg&lrt=100&AQE=1",
     "status": 200,
     "content_type": "image/gif;charset=utf-8",
     "length": 0
   },
   {
-    "url": "https://smetrics.siriusxm.com/b/ss/sxmr.prod/1/JS-2.27.0-LGU4/s74065362955913?AQB=1&ndh=1&pf=1&t=8%2F11%2F2026%2022%3A14%3A38%202%200&mid=57754738738535870844131611710079870846&aamlh=7&ce=UTF-8&pageName=www%3Asports%3Anfl&g=https%3A%2F%2Fwww.siriusxm.com%2Fsports%2Fnfl&cc=USD&events=event3&c6=www%3Asports%3Anfl&c7=filter%20games%20by%20date&c8=www%3Asports%3Anfl%20%7C%20filter%20games%20by%20date&c9=contextualComponent&c10=www%3Asports%3Anfl%20%7C%20filter%20games%20by%20date%20%7C%20contextualComponent&v10=www%3Asports%3Anfl&pe=lnk_o&pev2=filter%20games%20by%20date&s=1280x720&c=24&j=1.6&v=N&k=Y&bw=1280&bh=720&mcorgid=AA6F3BC75245B3970A490D4D%40AdobeOrg&lrt=176&AQE=1",
-    "status": 200,
-    "content_type": "image/gif;charset=utf-8",
-    "length": 0
-  },
-  {
-    "url": "https://t.co/i/adsct?bci=4&cv=100%261&dv=UTC%26en-US%26Google%20Inc.%26Linux%20x86_64%26255%261280%26720%262%2624%261280%26720%260%26na%261&eci=2&event_id=fb7eff0e-a930-4521-ab89-8c6eb4e1b188&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Dec%2010%20-%2016%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=254847de-8e74-498a-9b17-051331687210&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_ch_pv=10.0&tw_document_href=https%3A%2F%2Fwww.siriusxm.com%2Fsports%2Fnfl&tw_engaged_ms=5424&tw_iframe_status=0&tw_pid_src=1&tw_session_count=1&tw_session_id=1796768073099-845758882&twpid=tw.1796768073098.31903677413373702&txn_id=o37dn&type=javascript&version=2.4.12",
-    "status": 200,
-    "content_type": "image/gif;charset=utf-8",
-    "length": 0
-  },
-  {
-    "url": "https://siriusxmradioinc.us-6.evergage.com/api2/event/prod_us?event=eyJpbnRlcmFjdGlvbiI6eyJuYW1lIjoiU2FsZXNmbG93IERhdGEgQ2FwdHVyZSJ9LCJ1c2VyIjp7ImF0dHJpYnV0ZXMiOnt9LCJpZGVudGl0aWVzIjp7fSwiYW5vbnltb3VzSWQiOiI0MzZkZDIxYWE3M2ZiMzNmIn0sInNvdXJjZSI6eyJwYWdlVHlwZSI6IkxlYWd1ZSBQYWdlIiwidXJsIjoiaHR0cHM6Ly93d3cuc2lyaXVzeG0uY29tL3Nwb3J0cy9uZmwiLCJ1cmxSZWZlcnJlciI6IiIsImNoYW5uZWwiOiJXZWIiLCJiZWFjb25WZXJzaW9uIjoxNiwiY29uZmlnVmVyc2lvbiI6IjQwMCIsImNvbnRlbnRab25lcyI6W119LCJjb25zZW50cyI6W10sImFjY291bnQiOnt9LCJwZXJmb3JtYW5jZSI6eyJzZGtQYXJzZVRpbWUiOjMsInNka0xvYWRUaW1lIjo1NX0sIl90b29sc0V2ZW50TGlua0lkIjoiMzkzMzE2NTQ4NzgyMjM0MSIsImV4cGxhaW4iOnRydWV9",
+    "url": "https://siriusxmradioinc.us-6.evergage.com/api2/event/prod_us?event=eyJpbnRlcmFjdGlvbiI6eyJuYW1lIjoiU2FsZXNmbG93IERhdGEgQ2FwdHVyZSJ9LCJ1c2VyIjp7ImF0dHJpYnV0ZXMiOnt9LCJpZGVudGl0aWVzIjp7fSwiYW5vbnltb3VzSWQiOiI0NzlhMzM0NThlOTMxNTJhIn0sInNvdXJjZSI6eyJwYWdlVHlwZSI6IkxlYWd1ZSBQYWdlIiwidXJsIjoiaHR0cHM6Ly93d3cuc2lyaXVzeG0uY29tL3Nwb3J0cy9uZmwiLCJ1cmxSZWZlcnJlciI6IiIsImNoYW5uZWwiOiJXZWIiLCJiZWFjb25WZXJzaW9uIjoxNiwiY29uZmlnVmVyc2lvbiI6IjQwMCIsImNvbnRlbnRab25lcyI6W119LCJjb25zZW50cyI6W10sImFjY291bnQiOnt9LCJwZXJmb3JtYW5jZSI6eyJzZGtQYXJzZVRpbWUiOjgsInNka0xvYWRUaW1lIjoxMTl9LCJfdG9vbHNFdmVudExpbmtJZCI6IjcyODQ2NDIxMzQwMzY5OTYiLCJleHBsYWluIjp0cnVlfQ%3D%3D",
     "status": 200,
     "content_type": "application/json;charset=UTF-8",
     "length": 137
   },
   {
-    "url": "https://browser-intake-datadoghq.com/api/v2/rum?ddsource=browser&ddtags=sdk_version%3A5.35.1%2Capi%3Afetch%2Cenv%3Aproddelv%2Cservice%3Asxm-cecm-web-www%2Cversion%3Arelease%2FMX_6800&dd-api-key=pub2efebd86de973d3161e20023ac07e68a&dd-evp-origin-version=5.35.1&dd-evp-origin=browser&dd-request-id=19c40573-9ca8-447d-8e54-9d4d2d7280c6&batch_time=1796768078764",
-    "status": 202,
-    "content_type": "application/json",
-    "length": 53
-  },
-  {
-    "url": "https://www.googletagmanager.com/a?id=DC-9170879&v=3&t=t&pid=1616069864&gtm=45fe6c71h2v9181637395za200zb869737875zd869737875xf1&cv=2&rv=6c71&tc=7&x=2&tag_exp=115616985~115938465~115938469~117628655~119404696~120213116~120385423~123322203~123785232~124324574~124324582~124664543&es=1&e=*&eid=49&u=AgAAAIAAAAAAACAAAAAAAABY&ut=AgAAgAAB&h=Ag&epr=1DC.1DC&z=0",
+    "url": "https://www.googletagmanager.com/a?id=AW-808791726&v=3&t=t&pid=1290167895&gtm=45be6c81v895058477za200zb869737875zd869737875xf1&cv=4&rv=6c81&tc=20&tag_exp=115938466~115938468~119404697~120213116~120385422~123322203~124706729~124706737~124896446&es=1&e=*&eid=49&u=AgAAAIAAAAAAACAAAAAAAABY&ut=AgAAgA&h=Ag&epr=1AW.1AW.1AW.1AW&z=0",
     "status": 200,
     "content_type": "text/html",
+    "length": 0
+  },
+  {
+    "url": "https://t.co/i/adsct?bci=4&cv=100%261&dv=UTC%26en-US%26Google%20Inc.%26Linux%20x86_64%26255%261280%26720%262%2624%261280%26720%260%26na%261&eci=2&event_id=d2dd5872-3e7c-4067-baf8-3eb9afe87687&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Dec%2010%20-%2016%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=cf6bba7f-ad5e-4c53-8034-24112cb4f199&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_ch_pv=10.0&tw_document_href=https%3A%2F%2Fwww.siriusxm.com%2Fsports%2Fnfl&tw_engaged_ms=6810&tw_iframe_status=0&tw_pid_src=1&tw_session_count=1&tw_session_id=1796865521087-782415780&twpid=tw.1796865521087.269270908411532810&txn_id=o37dn&type=javascript&version=2.4.14",
+    "status": 200,
+    "content_type": "image/gif;charset=utf-8",
+    "length": 0
+  },
+  {
+    "url": "https://analytics.twitter.com/i/adsct?bci=4&cv=100%261&dv=UTC%26en-US%26Google%20Inc.%26Linux%20x86_64%26255%261280%26720%262%2624%261280%26720%260%26na%261&eci=2&event_id=d2dd5872-3e7c-4067-baf8-3eb9afe87687&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Dec%2010%20-%2016%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=cf6bba7f-ad5e-4c53-8034-24112cb4f199&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_ch_pv=10.0&tw_document_href=https%3A%2F%2Fwww.siriusxm.com%2Fsports%2Fnfl&tw_engaged_ms=6810&tw_iframe_status=0&tw_pid_src=1&tw_session_count=1&tw_session_id=1796865521087-782415780&twpid=tw.1796865521087.269270908411532810&txn_id=o37dn&type=javascript&version=2.4.14",
+    "status": 200,
+    "content_type": "image/gif;charset=utf-8",
     "length": 0
   },
   {
@@ -1842,39 +1710,39 @@
     "length": 0
   },
   {
-    "url": "https://analytics.twitter.com/i/adsct?bci=4&cv=100%261&dv=UTC%26en-US%26Google%20Inc.%26Linux%20x86_64%26255%261280%26720%262%2624%261280%26720%260%26na%261&eci=2&event_id=594b5eb8-66b1-49e8-80fe-4dc7059574ed&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Dec%2010%20-%2016%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=254847de-8e74-498a-9b17-051331687210&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_ch_pv=10.0&tw_document_href=https%3A%2F%2Fwww.siriusxm.com%2Fsports%2Fnfl&tw_engaged_ms=6773&tw_iframe_status=0&tw_pid_src=1&tw_session_count=1&tw_session_id=1796768073099-845758882&twpid=tw.1796768073098.31903677413373702&txn_id=o37dn&type=javascript&version=2.4.12",
+    "url": "https://smetrics.siriusxm.com/b/ss/sxmr.prod/1/JS-2.27.0-LGU4/s63147341688822?AQB=1&ndh=1&pf=1&t=10%2F11%2F2026%201%3A18%3A47%204%200&mid=65651512232895209158617361684503817963&aamlh=9&ce=UTF-8&pageName=www%3Asports%3Anfl&g=https%3A%2F%2Fwww.siriusxm.com%2Fsports%2Fnfl&cc=USD&events=event3&c6=www%3Asports%3Anfl&c7=filter%20games%20by%20date&c8=www%3Asports%3Anfl%20%7C%20filter%20games%20by%20date&c9=contextualComponent&c10=www%3Asports%3Anfl%20%7C%20filter%20games%20by%20date%20%7C%20contextualComponent&v10=www%3Asports%3Anfl&pe=lnk_o&pev2=filter%20games%20by%20date&s=1280x720&c=24&j=1.6&v=N&k=Y&bw=1280&bh=720&mcorgid=AA6F3BC75245B3970A490D4D%40AdobeOrg&lrt=59&AQE=1",
     "status": 200,
     "content_type": "image/gif;charset=utf-8",
     "length": 0
   },
   {
-    "url": "https://smetrics.siriusxm.com/b/ss/sxmr.prod/1/JS-2.27.0-LGU4/s76596863972445?AQB=1&ndh=1&pf=1&t=8%2F11%2F2026%2022%3A14%3A39%202%200&mid=57754738738535870844131611710079870846&aamlh=7&ce=UTF-8&pageName=www%3Asports%3Anfl&g=https%3A%2F%2Fwww.siriusxm.com%2Fsports%2Fnfl&cc=USD&events=event3&c6=www%3Asports%3Anfl&c7=filter%20games%20by%20date&c8=www%3Asports%3Anfl%20%7C%20filter%20games%20by%20date&c9=contextualComponent&c10=www%3Asports%3Anfl%20%7C%20filter%20games%20by%20date%20%7C%20contextualComponent&v10=www%3Asports%3Anfl&pe=lnk_o&pev2=filter%20games%20by%20date&s=1280x720&c=24&j=1.6&v=N&k=Y&bw=1280&bh=720&mcorgid=AA6F3BC75245B3970A490D4D%40AdobeOrg&lrt=35&AQE=1",
-    "status": 200,
-    "content_type": "image/gif;charset=utf-8",
-    "length": 0
-  },
-  {
-    "url": "https://t.co/i/adsct?bci=4&cv=100%261&dv=UTC%26en-US%26Google%20Inc.%26Linux%20x86_64%26255%261280%26720%262%2624%261280%26720%260%26na%261&eci=2&event_id=594b5eb8-66b1-49e8-80fe-4dc7059574ed&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Dec%2010%20-%2016%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=254847de-8e74-498a-9b17-051331687210&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_ch_pv=10.0&tw_document_href=https%3A%2F%2Fwww.siriusxm.com%2Fsports%2Fnfl&tw_engaged_ms=6773&tw_iframe_status=0&tw_pid_src=1&tw_session_count=1&tw_session_id=1796768073099-845758882&twpid=tw.1796768073098.31903677413373702&txn_id=o37dn&type=javascript&version=2.4.12",
-    "status": 200,
-    "content_type": "image/gif;charset=utf-8",
-    "length": 0
-  },
-  {
-    "url": "https://www.googletagmanager.com/a?id=DC-9170879&v=3&t=t&pid=1616069864&gtm=45fe6c71h2v9181637395za200zb869737875zd869737875xf1&cv=2&rv=6c71&tc=7&x=2&tag_exp=115616985~115938465~115938469~117628655~119404696~120213116~120385423~123322203~123785232~124324574~124324582~124664543&es=1&e=*&eid=50&u=AgAAAIAAAAAAACAAAAAAAABY&ut=AgAAgAAB&h=Ag&epr=1DC.1DC&z=0",
+    "url": "https://www.googletagmanager.com/a?id=AW-808791726&v=3&t=t&pid=1290167895&gtm=45be6c81v895058477za200zb869737875zd869737875xf1&cv=4&rv=6c81&tc=20&tag_exp=115938466~115938468~119404697~120213116~120385422~123322203~124706729~124706737~124896446&es=1&e=*&eid=50&u=AgAAAIAAAAAAACAAAAAAAABY&ut=AgAAgA&h=Ag&epr=1AW.1AW.1AW.1AW&z=0",
     "status": 200,
     "content_type": "text/html",
     "length": 0
   },
   {
-    "url": "https://ingest.quantummetric.com/horizon/siriusxm?T=B&u=https%3A%2F%2Fwww.siriusxm.com%2Fsports%2Fnfl&t=1796768073450&v=1796768080461&H=4a81186ba3502569645b0299&s=d2178f07a66747adae656122c9b66221&P=3&N=3&S=270439&b=25915&z=1",
+    "url": "https://ingest.quantummetric.com/horizon/siriusxm?T=B&u=https%3A%2F%2Fwww.siriusxm.com%2Fsports%2Fnfl&t=1796865521264&v=1796865528277&H=f1fd196b47b82d8273b8aabc&s=5fb8dea0f7224b39bad77077cc3e1376&P=3&N=3&S=65816&b=9611&z=1",
     "status": 200,
     "content_type": "application/json",
     "length": 0
   },
   {
-    "url": "https://ingest.quantummetric.com/horizon/siriusxm?T=B&u=https%3A%2F%2Fwww.siriusxm.com%2Fsports%2Fnfl&t=1796768073450&v=1796768080461&H=4a81186ba3502569645b0299&s=d2178f07a66747adae656122c9b66221&N=3&Q=2&S=242784&b=19965&z=1",
+    "url": "https://ingest.quantummetric.com/horizon/siriusxm?T=B&u=https%3A%2F%2Fwww.siriusxm.com%2Fsports%2Fnfl&t=1796865521264&v=1796865528278&H=f1fd196b47b82d8273b8aabc&s=5fb8dea0f7224b39bad77077cc3e1376&N=3&Q=2&S=15781&b=3724&z=1",
     "status": 200,
     "content_type": "application/json",
+    "length": 0
+  },
+  {
+    "url": "https://t.co/i/adsct?bci=4&cv=100%261&dv=UTC%26en-US%26Google%20Inc.%26Linux%20x86_64%26255%261280%26720%262%2624%261280%26720%260%26na%261&eci=2&event_id=501bd01a-e5de-4aca-84e1-715e428f85cb&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Dec%2010%20-%2016%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=cf6bba7f-ad5e-4c53-8034-24112cb4f199&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_ch_pv=10.0&tw_document_href=https%3A%2F%2Fwww.siriusxm.com%2Fsports%2Fnfl&tw_engaged_ms=8204&tw_iframe_status=0&tw_pid_src=1&tw_session_count=1&tw_session_id=1796865521087-782415780&twpid=tw.1796865521087.269270908411532810&txn_id=o37dn&type=javascript&version=2.4.14",
+    "status": 200,
+    "content_type": "image/gif;charset=utf-8",
+    "length": 0
+  },
+  {
+    "url": "https://analytics.twitter.com/i/adsct?bci=4&cv=100%261&dv=UTC%26en-US%26Google%20Inc.%26Linux%20x86_64%26255%261280%26720%262%2624%261280%26720%260%26na%261&eci=2&event_id=501bd01a-e5de-4aca-84e1-715e428f85cb&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Dec%2010%20-%2016%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=cf6bba7f-ad5e-4c53-8034-24112cb4f199&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_ch_pv=10.0&tw_document_href=https%3A%2F%2Fwww.siriusxm.com%2Fsports%2Fnfl&tw_engaged_ms=8204&tw_iframe_status=0&tw_pid_src=1&tw_session_count=1&tw_session_id=1796865521087-782415780&twpid=tw.1796865521087.269270908411532810&txn_id=o37dn&type=javascript&version=2.4.14",
+    "status": 200,
+    "content_type": "image/gif;charset=utf-8",
     "length": 0
   },
   {
@@ -1884,37 +1752,19 @@
     "length": 0
   },
   {
-    "url": "https://smetrics.siriusxm.com/b/ss/sxmr.prod/1/JS-2.27.0-LGU4/s7474757235103?AQB=1&ndh=1&pf=1&t=8%2F11%2F2026%2022%3A14%3A41%202%200&mid=57754738738535870844131611710079870846&aamlh=7&ce=UTF-8&pageName=www%3Asports%3Anfl&g=https%3A%2F%2Fwww.siriusxm.com%2Fsports%2Fnfl&cc=USD&events=event3&c6=www%3Asports%3Anfl&c7=filter%20games%20by%20date&c8=www%3Asports%3Anfl%20%7C%20filter%20games%20by%20date&c9=contextualComponent&c10=www%3Asports%3Anfl%20%7C%20filter%20games%20by%20date%20%7C%20contextualComponent&v10=www%3Asports%3Anfl&pe=lnk_o&pev2=filter%20games%20by%20date&s=1280x720&c=24&j=1.6&v=N&k=Y&bw=1280&bh=720&mcorgid=AA6F3BC75245B3970A490D4D%40AdobeOrg&lrt=33&AQE=1",
+    "url": "https://smetrics.siriusxm.com/b/ss/sxmr.prod/1/JS-2.27.0-LGU4/s68349509021793?AQB=1&ndh=1&pf=1&t=10%2F11%2F2026%201%3A18%3A49%204%200&mid=65651512232895209158617361684503817963&aamlh=9&ce=UTF-8&pageName=www%3Asports%3Anfl&g=https%3A%2F%2Fwww.siriusxm.com%2Fsports%2Fnfl&cc=USD&events=event3&c6=www%3Asports%3Anfl&c7=filter%20games%20by%20date&c8=www%3Asports%3Anfl%20%7C%20filter%20games%20by%20date&c9=contextualComponent&c10=www%3Asports%3Anfl%20%7C%20filter%20games%20by%20date%20%7C%20contextualComponent&v10=www%3Asports%3Anfl&pe=lnk_o&pev2=filter%20games%20by%20date&s=1280x720&c=24&j=1.6&v=N&k=Y&bw=1280&bh=720&mcorgid=AA6F3BC75245B3970A490D4D%40AdobeOrg&lrt=59&AQE=1",
     "status": 200,
     "content_type": "image/gif;charset=utf-8",
     "length": 0
   },
   {
-    "url": "https://t.co/i/adsct?bci=4&cv=100%261&dv=UTC%26en-US%26Google%20Inc.%26Linux%20x86_64%26255%261280%26720%262%2624%261280%26720%260%26na%261&eci=2&event_id=363a1095-c013-43d3-8ab1-47cdbd5e447d&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Dec%2010%20-%2016%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=254847de-8e74-498a-9b17-051331687210&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_ch_pv=10.0&tw_document_href=https%3A%2F%2Fwww.siriusxm.com%2Fsports%2Fnfl&tw_engaged_ms=8125&tw_iframe_status=0&tw_pid_src=1&tw_session_count=1&tw_session_id=1796768073099-845758882&twpid=tw.1796768073098.31903677413373702&txn_id=o37dn&type=javascript&version=2.4.12",
-    "status": 200,
-    "content_type": "image/gif;charset=utf-8",
-    "length": 0
-  },
-  {
-    "url": "https://analytics.twitter.com/i/adsct?bci=4&cv=100%261&dv=UTC%26en-US%26Google%20Inc.%26Linux%20x86_64%26255%261280%26720%262%2624%261280%26720%260%26na%261&eci=2&event_id=363a1095-c013-43d3-8ab1-47cdbd5e447d&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Dec%2010%20-%2016%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=254847de-8e74-498a-9b17-051331687210&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_ch_pv=10.0&tw_document_href=https%3A%2F%2Fwww.siriusxm.com%2Fsports%2Fnfl&tw_engaged_ms=8125&tw_iframe_status=0&tw_pid_src=1&tw_session_count=1&tw_session_id=1796768073099-845758882&twpid=tw.1796768073098.31903677413373702&txn_id=o37dn&type=javascript&version=2.4.12",
-    "status": 200,
-    "content_type": "image/gif;charset=utf-8",
-    "length": 0
-  },
-  {
-    "url": "https://browser-intake-datadoghq.com/api/v2/rum?ddsource=browser&ddtags=sdk_version%3A5.35.1%2Capi%3Afetch%2Cenv%3Aproddelv%2Cservice%3Asxm-cecm-web-www%2Cversion%3Arelease%2FMX_6800&dd-api-key=pub2efebd86de973d3161e20023ac07e68a&dd-evp-origin-version=5.35.1&dd-evp-origin=browser&dd-request-id=dc1af54a-64f6-4dae-856b-daeaba3789c6&batch_time=1796768081329",
-    "status": 202,
-    "content_type": "application/json",
-    "length": 53
-  },
-  {
-    "url": "https://www.googletagmanager.com/a?id=DC-9170879&v=3&t=t&pid=1616069864&gtm=45fe6c71h2v9181637395za200zb869737875zd869737875xf1&cv=2&rv=6c71&tc=7&x=2&tag_exp=115616985~115938465~115938469~117628655~119404696~120213116~120385423~123322203~123785232~124324574~124324582~124664543&es=1&e=*&eid=51&u=AgAAAIAAAAAAACAAAAAAAABY&ut=AgAAgAAB&h=Ag&epr=1DC.1DC&z=0",
+    "url": "https://www.googletagmanager.com/a?id=AW-808791726&v=3&t=t&pid=1290167895&gtm=45be6c81v895058477za200zb869737875zd869737875xf1&cv=4&rv=6c81&tc=20&tag_exp=115938466~115938468~119404697~120213116~120385422~123322203~124706729~124706737~124896446&es=1&e=*&eid=51&u=AgAAAIAAAAAAACAAAAAAAABY&ut=AgAAgA&h=Ag&epr=1AW.1AW.1AW.1AW&z=0",
     "status": 200,
     "content_type": "text/html",
     "length": 0
   },
   {
-    "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-GCXHT89C8T&gtm=45be6c71h2v873651601za208zb869737875zd869737875xf1&_p=1796768072863&gcs=G111&gcd=13n3n3n3n5l1&npa=0&dma=0&gdid=dYWJhMj&_eu=AAACAAQ&cid=1991137500.1796768074&frm=0&ngs=1&pscdl=noapi&rcb=1&sr=1280x720&uaa=x86&uab=64&uafvl=HeadlessChrome%3B153.0.8010.12%7CNot_A%2520Brand%3B8.0.0.0%7CChromium%3B153.0.8010.12&uam=&uamb=0&uap=Windows&uapv=10.0&uaw=0&ul=en-us&_s=4&tag_exp=115938465~115938468~117628655~120213116~120385422~123322203~124324574~124324582~124334914&sid=1796768074&sct=1&seg=1&dl=https%3A%2F%2Fwww.siriusxm.com%2Fsports%2Fnfl&dt=NFL%20Games%20Today%3A%20Live%20Radio%20Play-by-Play%20%26%20Schedule%20%7C%20SiriusXM&_tu=AAI&en=page_view&_ee=1&_et=1260&tfd=10410",
+    "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-GCXHT89C8T&gtm=45be6c81v873651601za208zb869737875zd869737875xf1&_p=1796865520805&gcs=G111&gcd=13n3n3n3n5l1&npa=0&dma=0&gdid=dYWJhMj&_eu=AAACAAQ&cid=1080446410.1796865522&frm=0&ngs=1&pscdl=noapi&rcb=0&sr=1280x720&uaa=x86&uab=64&uafvl=HeadlessChrome%3B153.0.8010.12%7CNot_A%2520Brand%3B8.0.0.0%7CChromium%3B153.0.8010.12&uam=&uamb=0&uap=Windows&uapv=10.0&uaw=0&ul=en-us&_s=4&tag_exp=115938466~115938468~120213116~120385423~123322203~124706729~124706737~124896444&sid=1796865522&sct=1&seg=1&dl=https%3A%2F%2Fwww.siriusxm.com%2Fsports%2Fnfl&dt=NFL%20Games%20Today%3A%20Live%20Radio%20Play-by-Play%20%26%20Schedule%20%7C%20SiriusXM&_tu=AAI&en=page_view&_ee=1&_et=1409&tfd=10601",
     "status": 204,
     "content_type": "text/plain",
     "length": 0
