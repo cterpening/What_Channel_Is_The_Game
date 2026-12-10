@@ -8,7 +8,7 @@ _All times ET_
 
 ### Saturday December 12th
 
-| Date | Away | Home | Kick (ET) | TV | Venue | SiriusXM | Spread | Total |
+| Date | Away | Home | Kick (ET) | TV | Venue | SiriusXM Radio | Spread | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 12/12/2026 | Navy | Army | 3:00 PM | CBS | MetLife Stadium, East Rutherford, NJ | Away 83 / 84 |  |  |
 
@@ -18,13 +18,13 @@ _All times ET_
 
 ### Thursday December 10th
 
-| Date | Away | Home | Kick (ET) | TV | Venue | SiriusXM | Spread | Total |
+| Date | Away | Home | Kick (ET) | TV | Venue | SiriusXM Radio | Spread | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 12/10/2026 | Minnesota Vikings | New England Patriots | 8:15 PM | Prime Video | Gillette Stadium, Foxborough, MA | Home 192 / 88; Away 193 / 88 |  |  |
 
 ### Sunday December 13th
 
-| Date | Away | Home | Kick (ET) | TV | Venue | SiriusXM | Spread | Total |
+| Date | Away | Home | Kick (ET) | TV | Venue | SiriusXM Radio | Spread | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 12/13/2026 | Kansas City Chiefs | Cincinnati Bengals | 1:00 PM | Fox | Paycor Stadium, Cincinnati, OH | Home 200 / 97; Away 269 / 97 |  |  |
 | 12/13/2026 | Atlanta Falcons | Cleveland Browns | 1:00 PM | CBS | Huntington Bank Field, Cleveland, OH | Home 196; Away 264 |  |  |
@@ -42,7 +42,7 @@ _All times ET_
 
 ### Monday December 14th
 
-| Date | Away | Home | Kick (ET) | TV | Venue | SiriusXM | Spread | Total |
+| Date | Away | Home | Kick (ET) | TV | Venue | SiriusXM Radio | Spread | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 12/14/2026 | Pittsburgh Steelers | Jacksonville Jaguars | 8:15 PM | ESPN | EverBank Stadium, Jacksonville, FL | Home 192 / 88; Away 193 / 88 |  |  |
 
@@ -52,7 +52,7 @@ _All times ET_
 
 ### Wednesday December 9th
 
-| Date | Away | Home | Tip (ET) | TV | Venue | SiriusXM | Spread | Total |
+| Date | Away | Home | Tip (ET) | TV | Venue | SiriusXM Radio | Spread | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 12/9/2026 | West Virginia | Pittsburgh | 6:00 PM | ESPN2 | PPG Paints Arena, Pittsburgh, PA | Home 264; Away 263 |  |  |
 | 12/9/2026 | Michigan State | Maryland | 8:30 PM | BTN | XFINITY Center, College Park, MD | Home 257; Away 231 |  |  |
@@ -60,7 +60,7 @@ _All times ET_
 
 ### Thursday December 10th
 
-| Date | Away | Home | Tip (ET) | TV | Venue | SiriusXM | Spread | Total |
+| Date | Away | Home | Tip (ET) | TV | Venue | SiriusXM Radio | Spread | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 12/10/2026 | Lamar | Portland | 4:00 PM | ESPN+ | Chiles Center, Portland, OR |  |  |  |
 | 12/10/2026 | Bluefield | VMI | 6:00 PM | ESPN+ | Cameron Hall, Lexington, VA |  |  |  |
@@ -84,13 +84,13 @@ _All times ET_
 
 ### Friday December 11th
 
-| Date | Away | Home | Tip (ET) | TV | Venue | SiriusXM | Spread | Total |
+| Date | Away | Home | Tip (ET) | TV | Venue | SiriusXM Radio | Spread | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 12/11/2026 | Tennessee | **Purdue** | 8:00 PM | Fox | Mackey Arena, West Lafayette, IN | Home 257; Away 228 |  |  |
 
 ### Saturday December 12th
 
-| Date | Away | Home | Tip (ET) | TV | Venue | SiriusXM | Spread | Total |
+| Date | Away | Home | Tip (ET) | TV | Venue | SiriusXM Radio | Spread | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 12/12/2026 | Georgia Tech | Florida | 12:00 PM | ESPNU | Kia Center, Orlando, FL | Home 167; Away 262 |  |  |
 | 12/12/2026 | UCF | **Indiana** | 12:00 PM | FS1 | Simon Skjodt Assembly Hall, Bloomington, IN | Home 264; Away 263 |  |  |
@@ -109,7 +109,7 @@ _All times ET_
 
 ### Sunday December 13th
 
-| Date | Away | Home | Tip (ET) | TV | Venue | SiriusXM | Spread | Total |
+| Date | Away | Home | Tip (ET) | TV | Venue | SiriusXM Radio | Spread | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 12/13/2026 | Western Carolina | Virginia | 12:00 PM | CW | John Paul Jones Arena, Charlottesville, VA | Home 258 |  |  |
 | 12/13/2026 | USC | Texas Tech | 2:00 PM | ESPN2 | Ariat Arena, Fort Worth, TX | Home 237; Away 233 |  |  |
@@ -118,7 +118,7 @@ _All times ET_
 
 ### Monday December 14th
 
-| Date | Away | Home | Tip (ET) | TV | Venue | SiriusXM | Spread | Total |
+| Date | Away | Home | Tip (ET) | TV | Venue | SiriusXM Radio | Spread | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 12/14/2026 | Queens University | Sacred Heart | 11:00 AM | ESPN+ | William H. Pitt Center, Fairfield, CT |  |  |  |
 | 12/14/2026 | Justice | Northern Arizona | 12:00 PM | ESPN+ | Rolle Activity Center, Flagstaff, AZ |  |  |  |
@@ -139,7 +139,7 @@ _All times ET_
 
 ### Tuesday December 15th
 
-| Date | Away | Home | Tip (ET) | TV | Venue | SiriusXM | Spread | Total |
+| Date | Away | Home | Tip (ET) | TV | Venue | SiriusXM Radio | Spread | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 12/15/2026 | Campbell | Duke | 7:00 PM | ACC Network | Cameron Indoor Stadium, Durham, NC |  |  |  |
 | 12/15/2026 | Delaware State | UConn | 7:00 PM | truTV | PeoplesBank Arena, Hartford, CT |  |  |  |
@@ -154,7 +154,7 @@ _All times ET_
 
 ### Thursday December 10th
 
-| Date | Away | Home | Tip (ET) | TV | Venue | SiriusXM | Spread | Total |
+| Date | Away | Home | Tip (ET) | TV | Venue | SiriusXM Radio | Spread | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 12/10/2026 | New York Knicks | Charlotte Hornets | 7:00 PM |  | Spectrum Center, Charlotte, NC | Home 86; Away ONLINE |  |  |
 | 12/10/2026 | Chicago Bulls | Orlando Magic | 7:00 PM |  | Kia Center, Orlando, FL | Home 217; Away 96 |  |  |
@@ -172,13 +172,13 @@ _All times ET_
 
 ### Friday December 11th
 
-| Date | Away | Home | Tip (ET) | TV | Venue | SiriusXM | Spread | Total |
+| Date | Away | Home | Tip (ET) | TV | Venue | SiriusXM Radio | Spread | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 12/11/2026 | San Antonio Spurs | Boston Celtics | 8:00 PM | Prime Video | Hinkle Fieldhouse, Indianapolis, IN | Home 86 / 80; Away 81 / 80 |  |  |
 
 ### Saturday December 12th
 
-| Date | Away | Home | Tip (ET) | TV | Venue | SiriusXM | Spread | Total |
+| Date | Away | Home | Tip (ET) | TV | Venue | SiriusXM Radio | Spread | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 12/12/2026 | Milwaukee Bucks | Memphis Grizzlies | 5:00 PM | Bucks App, MyMi, NBA TV | FedExForum, Memphis, TN | Home 86; Away ONLINE |  |  |
 | 12/12/2026 | Charlotte Hornets | Washington Wizards | 7:00 PM | MNMT | Capital One Arena, Washington, DC | Home 217; Away ONLINE |  |  |
@@ -191,7 +191,7 @@ _All times ET_
 
 ### Sunday December 13th
 
-| Date | Away | Home | Tip (ET) | TV | Venue | SiriusXM | Spread | Total |
+| Date | Away | Home | Tip (ET) | TV | Venue | SiriusXM Radio | Spread | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 12/13/2026 | Boston Celtics | Brooklyn Nets | 3:00 PM | DAZN (YES) | Barclays Center, Brooklyn, NY | Home 217; Away ONLINE |  |  |
 | 12/13/2026 | Toronto Raptors | Oklahoma City Thunder | 3:30 PM | KSBI, Thunder App | Paycom Center, Oklahoma City, OK | Home 86; Away 160 |  |  |
@@ -202,7 +202,7 @@ _All times ET_
 
 ### Monday December 14th
 
-| Date | Away | Home | Tip (ET) | TV | Venue | SiriusXM | Spread | Total |
+| Date | Away | Home | Tip (ET) | TV | Venue | SiriusXM Radio | Spread | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 12/14/2026 | Toronto Raptors | Charlotte Hornets | 7:00 PM |  | Spectrum Center, Charlotte, NC | Home 160; Away ONLINE |  |  |
 | 12/14/2026 | Brooklyn Nets | Detroit Pistons | 7:00 PM | DAZN (YES) | Little Caesars Arena, Detroit, MI | Home 218; Away 94 |  |  |
@@ -218,7 +218,7 @@ _All times ET_
 
 ### Tuesday December 15th
 
-| Date | Away | Home | Tip (ET) | TV | Venue | SiriusXM | Spread | Total |
+| Date | Away | Home | Tip (ET) | TV | Venue | SiriusXM Radio | Spread | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 12/15/2026 | San Antonio Spurs | Cleveland Cavaliers | 8:00 PM | NBC | Rocket Arena, Cleveland, OH |  |  |  |
 | 12/15/2026 | Denver Nuggets | Portland Trail Blazers | 11:00 PM | NBC | Moda Center, Portland, OR |  |  |  |
@@ -229,7 +229,7 @@ _All times ET_
 
 ### Saturday December 12th
 
-| Date | Away | Home | Match Time (ET) | TV | Venue | SiriusXM | Spread | Total |
+| Date | Away | Home | Match Time (ET) | TV | Venue | SiriusXM Radio | Spread | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 12/12/2026 | Charlotte FC | New England Revolution | 6:30 PM | Apple TV | Gillette Stadium, Foxborough, Massachusetts | Home 188 |  |  |
 | 12/12/2026 | St. Louis CITY SC | Vancouver Whitecaps | 9:00 PM | Apple TV | BC Place, Vancouver | Home 188 |  |  |
@@ -240,7 +240,7 @@ _All times ET_
 
 ### Saturday December 12th
 
-| Date | Away | Home | Match Time (ET) | TV | Venue | SiriusXM | Spread | Total |
+| Date | Away | Home | Match Time (ET) | TV | Venue | SiriusXM Radio | Spread | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 12/12/2026 | Brentford | Fulham | 10:00 AM | Peacock | Craven Cottage, London |  |  |  |
 | 12/12/2026 | Newcastle United | Ipswich Town | 10:00 AM | Peacock | Portman Road, Ipswich |  |  |  |
@@ -249,7 +249,7 @@ _All times ET_
 
 ### Sunday December 13th
 
-| Date | Away | Home | Match Time (ET) | TV | Venue | SiriusXM | Spread | Total |
+| Date | Away | Home | Match Time (ET) | TV | Venue | SiriusXM Radio | Spread | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 12/13/2026 | AFC Bournemouth | Arsenal | 9:00 AM | Peacock | Emirates Stadium, London | Home 188; Away 188 |  |  |
 | 12/13/2026 | Everton | Brighton & Hove Albion | 9:00 AM | USA Net | American Express Stadium, Falmer |  |  |  |
@@ -259,7 +259,7 @@ _All times ET_
 
 ### Monday December 14th
 
-| Date | Away | Home | Match Time (ET) | TV | Venue | SiriusXM | Spread | Total |
+| Date | Away | Home | Match Time (ET) | TV | Venue | SiriusXM Radio | Spread | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 12/14/2026 | Tottenham Hotspur | Hull City | 3:00 PM | USA Net, Universo | The MKM Stadium, Hull | Home 188; Away 188 |  |  |
 
@@ -269,12 +269,12 @@ _All times ET_
 
 ### Wednesday December 9th
 
-| Date | Away | Home | Match Time (ET) | TV | Venue | SiriusXM | Spread | Total |
+| Date | Away | Home | Match Time (ET) | TV | Venue | SiriusXM Radio | Spread | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 12/9/2026 | Panama | Peru | 6:00 PM |  | Estadio Inca Garcilaso de la Vega, Cusco |  |  |  |
 
 ### Sunday December 13th
 
-| Date | Away | Home | Match Time (ET) | TV | Venue | SiriusXM | Spread | Total |
+| Date | Away | Home | Match Time (ET) | TV | Venue | SiriusXM Radio | Spread | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 12/13/2026 | Jamaica | United States | 3:30 PM | TNT | Chase Stadium, Fort Lauderdale, Florida |  |  |  |
