@@ -1,16 +1,10 @@
 # Sports Schedules
 
-_Last updated: 2026-12-16 00:01 EST_
+_Last updated: 2026-12-17 12:23 EST_
 
 ## College Football — Upcoming Week
 2026-12-13 to 2027-01-27  
 _All times ET_  
-
-### Wednesday December 16th
-
-| Date | Away | Home | Kick (ET) | TV | Venue | SiriusXM Radio | Spread | Total |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 12/16/2026 | South Alabama | Fresno State | 7:30 PM | CBSSN | Hiram Bithorn Stadium, San Juan | Home 84; Away 84 |  |  |
 
 ### Friday December 18th
 
@@ -177,17 +171,8 @@ _All times ET_
 | 12/21/2026 | New England Patriots | Kansas City Chiefs | 8:15 PM | ABC, ESPN, ESPN/ABC | Arrowhead Stadium, Kansas City, MO | Home 192 / 88; Away 193 / 88 |  |  |
 
 ## College Basketball — Upcoming Week
-2026-12-16 to 2026-12-22  
+2026-12-17 to 2026-12-23  
 _All times ET_  
-
-### Wednesday December 16th
-
-| Date | Away | Home | Tip (ET) | TV | Venue | SiriusXM Radio | Spread | Total |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 12/16/2026 | Alcorn State | Miami | 7:00 PM | ACCNX | Watsco Center, Coral Gables, FL | Home 167 |  |  |
-| 12/16/2026 | Northern Arizona | West Virginia | 7:00 PM | ESPN+ | Hope Coliseum, Morgantown, WV | Home 268 |  |  |
-| 12/16/2026 | Morehead State | Tennessee | 8:00 PM | SEC Network | Food City Center, Knoxville, TN | Home 229 |  |  |
-| 12/16/2026 | Memphis | Texas | 9:00 PM | ESPN2 | Moody Center, Austin, TX | Home 228 |  |  |
 
 ### Thursday December 17th
 
@@ -258,27 +243,16 @@ _All times ET_
 | 12/22/2026 | La Salle | BYU | 9:00 PM | ESPN+ | Marriott Center, Provo, UT |  |  |  |
 | 12/22/2026 | Western Michigan | USC | 10:00 PM | BTN | Galen Center, Los Angeles, CA |  |  |  |
 
-## NBA — Upcoming Week
-2026-12-16 to 2026-12-22  
-_All times ET_  
-
-### Wednesday December 16th
+### Wednesday December 23rd
 
 | Date | Away | Home | Tip (ET) | TV | Venue | SiriusXM Radio | Spread | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 12/16/2026 | Washington Wizards | Boston Celtics | 7:00 PM | ESPN, MNMT | TD Garden, Boston, MA | Home 86; Away ONLINE |  |  |
-| 12/16/2026 | LA Clippers | Charlotte Hornets | 7:00 PM | ClipperVision | Spectrum Center, Charlotte, NC | Home 219 |  |  |
-| 12/16/2026 | Phoenix Suns | Detroit Pistons | 7:00 PM | Arizona's Family 3TV, Suns Live | Little Caesars Arena, Detroit, MI | Home 218; Away ONLINE |  |  |
-| 12/16/2026 | Golden State Warriors | **Indiana Pacers** | 7:00 PM | DAZN IND | Gainbridge Fieldhouse, Indianapolis, IN | Home 217; Away 171 |  |  |
-| 12/16/2026 | Cleveland Cavaliers | Orlando Magic | 7:00 PM | DAZN CLE | Kia Center, Orlando, FL | Home 220; Away ONLINE |  |  |
-| 12/16/2026 | Dallas Mavericks | Brooklyn Nets | 7:30 PM | DAZN (YES), KFAA-TV, MavsTV | Barclays Center, Brooklyn, NY | Home 221; Away ONLINE |  |  |
-| 12/16/2026 | San Antonio Spurs | Toronto Raptors | 7:30 PM | DAZN SAS | Scotiabank Arena, Toronto, ON | Home 160; Away ONLINE |  |  |
-| 12/16/2026 | Utah Jazz | Chicago Bulls | 8:00 PM | Jazz+, KJZZ-TV | United Center, Chicago, IL | Home 222; Away ONLINE |  |  |
-| 12/16/2026 | Miami Heat | Memphis Grizzlies | 8:00 PM |  | FedExForum, Memphis, TN | Home 250; Away ONLINE |  |  |
-| 12/16/2026 | New York Knicks | New Orleans Pelicans | 8:00 PM | GCSEN, Pelicans.com | Smoothie King Center, New Orleans, LA | Home 83; Away ONLINE |  |  |
-| 12/16/2026 | Sacramento Kings | Oklahoma City Thunder | 8:00 PM | KSBI, Thunder App | Paycom Center, Oklahoma City, OK | Home 248; Away ONLINE |  |  |
-| 12/16/2026 | Milwaukee Bucks | Houston Rockets | 8:30 PM | Bucks App, MyMi | Toyota Center (Houston), Houston, TX | Home 249; Away ONLINE |  |  |
-| 12/16/2026 | Los Angeles Lakers | Minnesota Timberwolves | 9:30 PM | DAZN MIN, ESPN, Spectrum Sports Net, Spectrum Sports Net + | Target Center, Minneapolis, MN | Home 86; Away 95 |  |  |
+| 12/23/2026 | Georgetown | UConn | 3:00 PM | NBCSN | PeoplesBank Arena, Hartford, CT |  |  |  |
+| 12/23/2026 | St. John's | Seton Hall | 8:00 PM | FS1 | Prudential Center, Newark, NJ |  |  |  |
+
+## NBA — Upcoming Week
+2026-12-17 to 2026-12-23  
+_All times ET_  
 
 ### Thursday December 17th
 
@@ -352,18 +326,38 @@ _All times ET_
 | 12/22/2026 | Detroit Pistons | Oklahoma City Thunder | 8:00 PM | KSBI, NBC, Thunder App | Paycom Center, Oklahoma City, OK |  |  |  |
 | 12/22/2026 | Dallas Mavericks | Golden State Warriors | 10:30 PM | KFAA-TV, MavsTV, NBC | Chase Center, San Francisco, CA |  |  |  |
 
+### Wednesday December 23rd
+
+| Date | Away | Home | Tip (ET) | TV | Venue | SiriusXM Radio | Spread | Total |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 12/23/2026 | Detroit Pistons | Atlanta Hawks | 7:00 PM |  | State Farm Arena, Atlanta, GA |  |  |  |
+| 12/23/2026 | Charlotte Hornets | Orlando Magic | 7:00 PM |  | Kia Center, Orlando, FL |  |  |  |
+| 12/23/2026 | Cleveland Cavaliers | Washington Wizards | 7:00 PM | MNMT | Capital One Arena, Washington, DC |  |  |  |
+| 12/23/2026 | Portland Trail Blazers | Boston Celtics | 7:30 PM | BlazerVision | TD Garden, Boston, MA |  |  |  |
+| 12/23/2026 | San Antonio Spurs | Brooklyn Nets | 7:30 PM | DAZN (YES) | Barclays Center, Brooklyn, NY |  |  |  |
+| 12/23/2026 | Chicago Bulls | Miami Heat | 7:30 PM |  | Kaseya Center, Miami, FL |  |  |  |
+| 12/23/2026 | Utah Jazz | New York Knicks | 7:30 PM | Jazz+, KJZZ-TV | Madison Square Garden, New York, NY |  |  |  |
+| 12/23/2026 | Houston Rockets | Philadelphia 76ers | 7:30 PM | Prime Video | Xfinity Mobile Arena, Philadelphia, PA |  |  |  |
+| 12/23/2026 | Toronto Raptors | Memphis Grizzlies | 8:00 PM |  | FedExForum, Memphis, TN |  |  |  |
+| 12/23/2026 | Minnesota Timberwolves | Milwaukee Bucks | 8:00 PM | Bucks App, DAZN MIN, MyMi | Fiserv Forum, Milwaukee, WI |  |  |  |
+| 12/23/2026 | Oklahoma City Thunder | New Orleans Pelicans | 8:00 PM | GCSEN, KSBI, Pelicans.com, Thunder App | Smoothie King Center, New Orleans, LA |  |  |  |
+| 12/23/2026 | **Indiana Pacers** | Phoenix Suns | 9:00 PM | Arizona's Family 3TV, Arizona's Family CBS5, DAZN IND, KPHE, KPHO, Suns Live | Mortgage Matchup Center, Phoenix, AZ |  |  |  |
+| 12/23/2026 | Denver Nuggets | Los Angeles Lakers | 10:00 PM | Prime Video, Spectrum Sports Net, Spectrum Sports Net + | crypto.com Arena, Los Angeles, CA |  |  |  |
+| 12/23/2026 | Dallas Mavericks | Sacramento Kings | 10:00 PM | KFAA-TV, MavsTV | Golden 1 Center, Sacramento, CA |  |  |  |
+| 12/23/2026 | Golden State Warriors | LA Clippers | 10:30 PM | ClipperVision | Intuit Dome, Inglewood, CA |  |  |  |
+
 ## MLS — Upcoming Week
-2026-12-16 to 2026-12-22  
+2026-12-17 to 2026-12-23  
 _All times ET_  
 
 ### Friday December 18th
 
 | Date | Away | Home | Match Time (ET) | TV | Venue | SiriusXM Radio | Spread | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 12/18/2026 | New England Revolution | Vancouver Whitecaps | 9:00 PM | Apple TV, FOX Deportes, Fox | BC Place, Vancouver | Home 188; Away 188 |  |  |
+| 12/18/2026 | New England Revolution | Vancouver Whitecaps | 9:00 PM | Apple TV, Fox | BC Place, Vancouver | Home 188; Away 188 |  |  |
 
 ## Premier League — Upcoming Week
-2026-12-16 to 2026-12-22  
+2026-12-17 to 2026-12-23  
 _All times ET_  
 
 ### Saturday December 19th
