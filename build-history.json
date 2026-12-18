@@ -2,21 +2,6 @@
   "schema_version": 1,
   "builds": [
     {
-      "generated_at": "2026-11-13T17:34:11Z",
-      "total_games": 207,
-      "sports": {
-        "cfb": 59,
-        "epl": 0,
-        "fifa_friendly": 38,
-        "fifa_world": 0,
-        "mlb": 0,
-        "mls": 2,
-        "nba": 52,
-        "ncaab": 43,
-        "nfl": 13
-      }
-    },
-    {
       "generated_at": "2026-11-14T16:26:11Z",
       "total_games": 187,
       "sports": {
@@ -449,6 +434,21 @@
         "nba": 57,
         "ncaab": 41,
         "nfl": 16
+      }
+    },
+    {
+      "generated_at": "2026-12-18T16:46:30Z",
+      "total_games": 162,
+      "sports": {
+        "cfb": 44,
+        "epl": 10,
+        "fifa_friendly": 0,
+        "fifa_world": 0,
+        "mlb": 0,
+        "mls": 1,
+        "nba": 54,
+        "ncaab": 38,
+        "nfl": 15
       }
     }
   ]
