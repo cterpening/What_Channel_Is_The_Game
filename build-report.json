@@ -1,11 +1,10 @@
 {
   "schema_version": 3,
-  "generated_at": "2026-12-21T10:47:03Z",
+  "generated_at": "2026-12-22T14:58:55Z",
   "sports": {
     "cfb": {
-      "games": 38,
+      "games": 36,
       "games_by_date": {
-        "2026-12-21": 2,
         "2026-12-22": 3,
         "2026-12-23": 4,
         "2026-12-24": 2,
@@ -20,21 +19,20 @@
         "2027-01-15": 1,
         "2027-01-25": 1
       },
-      "sxm_games": 34,
-      "tv_games": 38,
-      "venue_games": 38,
+      "sxm_games": 32,
+      "tv_games": 36,
+      "venue_games": 36,
       "odds_games": 0
     },
     "epl": {
-      "games": 11,
+      "games": 10,
       "games_by_date": {
-        "2026-12-21": 1,
         "2026-12-26": 7,
         "2026-12-27": 3
       },
-      "sxm_games": 1,
-      "tv_games": 1,
-      "venue_games": 11,
+      "sxm_games": 6,
+      "tv_games": 0,
+      "venue_games": 10,
       "odds_games": 0
     },
     "fifa_friendly": {
@@ -72,43 +70,47 @@
       "odds_games": 0
     },
     "nba": {
-      "games": 53,
+      "games": 47,
       "games_by_date": {
-        "2026-12-21": 10,
         "2026-12-22": 3,
         "2026-12-23": 15,
         "2026-12-25": 5,
         "2026-12-26": 8,
-        "2026-12-27": 12
+        "2026-12-27": 12,
+        "2026-12-28": 4
       },
-      "sxm_games": 53,
-      "tv_games": 53,
-      "venue_games": 53,
+      "sxm_games": 47,
+      "tv_games": 47,
+      "venue_games": 47,
       "odds_games": 0
     },
     "ncaab": {
-      "games": 23,
+      "games": 19,
       "games_by_date": {
-        "2026-12-21": 9,
         "2026-12-22": 8,
         "2026-12-23": 2,
-        "2026-12-27": 4
+        "2026-12-27": 4,
+        "2026-12-28": 5
       },
-      "sxm_games": 18,
-      "tv_games": 22,
-      "venue_games": 23,
+      "sxm_games": 15,
+      "tv_games": 18,
+      "venue_games": 19,
       "odds_games": 0
     },
     "nfl": {
-      "games": 1,
+      "games": 16,
       "games_by_date": {
-        "2026-12-21": 1
+        "2026-12-24": 1,
+        "2026-12-25": 3,
+        "2026-12-26": 2,
+        "2026-12-27": 9,
+        "2026-12-28": 1
       },
-      "sxm_games": 1,
-      "tv_games": 1,
-      "venue_games": 1,
+      "sxm_games": 16,
+      "tv_games": 16,
+      "venue_games": 16,
       "odds_games": 0
     }
   },
-  "total_games": 127
+  "total_games": 129
 }
