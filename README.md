@@ -1,19 +1,10 @@
 # Sports Schedules
 
-_Last updated: 2026-12-23 10:11 EST_
+_Last updated: 2026-12-24 09:50 EST_
 
 ## College Football — Upcoming Week
 2026-12-13 to 2027-01-27  
 _All times ET_  
-
-### Wednesday December 23rd
-
-| Date | Away | Home | Kick (ET) | TV | Venue | SiriusXM Radio | Spread | Total |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 12/23/2026 | Louisiana | Jacksonville State | 2:00 PM | ESPN | Caesars Superdome, New Orleans, LA | Home 84 |  |  |
-| 12/23/2026 | UTSA | Air Force | 5:30 PM | ESPN | Amon G. Carter Stadium, Fort Worth, TX | Home 84; Away 84 |  |  |
-| 12/23/2026 | Stanford | Oregon State | 7:30 PM | CW | Snapdragon Stadium, San Diego, CA | Home 81; Away 258 / 81 |  |  |
-| 12/23/2026 | Liberty | New Mexico | 9:00 PM | ESPN | Ford Center At The Star, Frisco, TX | Home 84; Away 84 |  |  |
 
 ### Thursday December 24th
 
@@ -145,15 +136,8 @@ _All times ET_
 | 12/28/2026 | New York Giants | Detroit Lions | 8:15 PM | ABC, ESPN, ESPN/ABC | Ford Field, Detroit, MI | Home 192 / 88; Away 193 / 88 |  |  |
 
 ## College Basketball — Upcoming Week
-2026-12-23 to 2026-12-29  
+2026-12-24 to 2026-12-30  
 _All times ET_  
-
-### Wednesday December 23rd
-
-| Date | Away | Home | Tip (ET) | TV | Venue | SiriusXM Radio | Spread | Total |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 12/23/2026 | Georgetown | UConn | 3:00 PM | NBCSN | PeoplesBank Arena, Hartford, CT | Home 248; Away 261 |  |  |
-| 12/23/2026 | St. John's | Seton Hall | 8:00 PM | FS1 | Prudential Center, Newark, NJ | Home 268; Away 248 |  |  |
 
 ### Sunday December 27th
 
@@ -192,29 +176,18 @@ _All times ET_
 | 12/29/2026 | Pacific | Utah State | 9:00 PM | YouTube | Dee Glen Smith Spectrum, Logan, UT | Home 250 |  |  |
 | 12/29/2026 | San Diego State | UCLA | 10:00 PM | FS1 | Pauley Pavilion, Los Angeles, CA | Home 85; Away 264 |  |  |
 
-## NBA — Upcoming Week
-2026-12-23 to 2026-12-29  
-_All times ET_  
-
-### Wednesday December 23rd
+### Wednesday December 30th
 
 | Date | Away | Home | Tip (ET) | TV | Venue | SiriusXM Radio | Spread | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 12/23/2026 | Detroit Pistons | Atlanta Hawks | 7:00 PM | NBA League Pass | State Farm Arena, Atlanta, GA | Home 217; Away 170 |  |  |
-| 12/23/2026 | Charlotte Hornets | Orlando Magic | 7:00 PM | NBA League Pass | Kia Center, Orlando, FL | Home 218; Away ONLINE |  |  |
-| 12/23/2026 | Cleveland Cavaliers | Washington Wizards | 7:00 PM | MNMT, NBA League Pass | Capital One Arena, Washington, DC | Home 219; Away ONLINE |  |  |
-| 12/23/2026 | Portland Trail Blazers | Boston Celtics | 7:30 PM | BlazerVision, NBA League Pass | TD Garden, Boston, MA | Home 220; Away ONLINE |  |  |
-| 12/23/2026 | San Antonio Spurs | Brooklyn Nets | 7:30 PM | DAZN (YES), NBA League Pass | Barclays Center, Brooklyn, NY | Home 221; Away ONLINE |  |  |
-| 12/23/2026 | Chicago Bulls | Miami Heat | 7:30 PM | NBA League Pass | Kaseya Center, Miami, FL | Home 167; Away 96 |  |  |
-| 12/23/2026 | Utah Jazz | New York Knicks | 7:30 PM | Jazz+, KJZZ-TV, NBA League Pass | Madison Square Garden, New York, NY | Home 222; Away ONLINE |  |  |
-| 12/23/2026 | Houston Rockets | Philadelphia 76ers | 7:30 PM | Prime Video | Xfinity Mobile Arena, Philadelphia, PA | Home 249; Away 86 |  |  |
-| 12/23/2026 | Toronto Raptors | Memphis Grizzlies | 8:00 PM | NBA League Pass | FedExForum, Memphis, TN | Home 160; Away ONLINE |  |  |
-| 12/23/2026 | Minnesota Timberwolves | Milwaukee Bucks | 8:00 PM | Bucks App, DAZN MIN, MyMi, NBA League Pass | Fiserv Forum, Milwaukee, WI | Home 247; Away ONLINE |  |  |
-| 12/23/2026 | Oklahoma City Thunder | New Orleans Pelicans | 8:00 PM | GCSEN, KSBI, NBA League Pass, Pelicans.com, Thunder App | Smoothie King Center, New Orleans, LA | Home 83; Away ONLINE |  |  |
-| 12/23/2026 | **Indiana Pacers** | Phoenix Suns | 9:00 PM | Arizona's Family 3TV, Arizona's Family CBS5, DAZN IND, KPHE, KPHO, NBA League Pass, Suns Live | Mortgage Matchup Center, Phoenix, AZ | Home 85; Away ONLINE |  |  |
-| 12/23/2026 | Denver Nuggets | Los Angeles Lakers | 10:00 PM | Prime Video, Spectrum Sports Net, Spectrum Sports Net + | crypto.com Arena, Los Angeles, CA | Home 86 / 218; Away ONLINE |  |  |
-| 12/23/2026 | Dallas Mavericks | Sacramento Kings | 10:00 PM | KFAA-TV, MavsTV, NBA League Pass | Golden 1 Center, Sacramento, CA | Home 217; Away 99 |  |  |
-| 12/23/2026 | Golden State Warriors | LA Clippers | 10:30 PM | ClipperVision, NBA League Pass | Intuit Dome, Inglewood, CA | Away 171 |  |  |
+| 12/30/2026 | New Haven | Nebraska | 2:00 PM | BTN | Pinnacle Bank Arena, Lincoln, NE | Home 231 |  |  |
+| 12/30/2026 | St. John's | Providence | 6:00 PM | FS1 | Amica Mutual Pavilion, Providence, RI | Home 266; Away 247 |  |  |
+| 12/30/2026 | USC | **Purdue** | 6:00 PM | BTN | Mackey Arena, West Lafayette, IN | Home 265; Away 231 |  |  |
+| 12/30/2026 | Duke | Georgia Tech | 7:30 PM | ESPN | McCamish Pavilion, Atlanta, GA | Home 263 |  |  |
+
+## NBA — Upcoming Week
+2026-12-24 to 2026-12-30  
+_All times ET_  
 
 ### Friday December 25th
 
@@ -254,7 +227,7 @@ _All times ET_
 | 12/27/2026 | **Indiana Pacers** | Denver Nuggets | 8:00 PM | DAZN IND, NBA League Pass | Ball Arena, Denver, CO | Home 222; Away ONLINE |  |  |
 | 12/27/2026 | Minnesota Timberwolves | Golden State Warriors | 8:30 PM | DAZN MIN, NBA League Pass | Chase Center, San Francisco, CA | Home 247; Away ONLINE |  |  |
 | 12/27/2026 | Philadelphia 76ers | LA Clippers | 9:00 PM | ClipperVision, NBA League Pass | Intuit Dome, Inglewood, CA | Away ONLINE |  |  |
-| 12/27/2026 | Memphis Grizzlies | Los Angeles Lakers | 9:00 PM | DAZN MEM, NBA TV, Spectrum Sports Net, Spectrum Sports Net + | crypto.com Arena, Los Angeles, CA | Home 217 / 86; Away ONLINE |  |  |
+| 12/27/2026 | Memphis Grizzlies | Los Angeles Lakers | 9:00 PM | DAZN MEM, NBA TV, Spectrum Sports Net, Spectrum Sports Net + | crypto.com Arena, Los Angeles, CA | Home 86 / 217; Away ONLINE |  |  |
 
 ### Monday December 28th
 
@@ -279,8 +252,19 @@ _All times ET_
 | 12/29/2026 | Philadelphia 76ers | Sacramento Kings | 10:00 PM | NBA League Pass | Golden 1 Center, Sacramento, CA | Home 217; Away ONLINE |  |  |
 | 12/29/2026 | Houston Rockets | Los Angeles Lakers | 10:30 PM | NBC, Spectrum Sports Net, Spectrum Sports Net + | crypto.com Arena, Los Angeles, CA | Home 86; Away ONLINE |  |  |
 
+### Wednesday December 30th
+
+| Date | Away | Home | Tip (ET) | TV | Venue | SiriusXM Radio | Spread | Total |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 12/30/2026 | New Orleans Pelicans | Detroit Pistons | 7:00 PM | GCSEN, NBA League Pass, Pelicans.com | Little Caesars Arena, Detroit, MI | Home 86; Away ONLINE |  |  |
+| 12/30/2026 | Washington Wizards | Toronto Raptors | 7:30 PM | MNMT, NBA TV | Scotiabank Arena, Toronto, ON | Home 160; Away ONLINE |  |  |
+| 12/30/2026 | Boston Celtics | Chicago Bulls | 8:00 PM | NBA League Pass | United Center, Chicago, IL | Home 218; Away ONLINE |  |  |
+| 12/30/2026 | Philadelphia 76ers | Phoenix Suns | 9:00 PM | Arizona's Family 3TV, NBA League Pass, Suns Live | Mortgage Matchup Center, Phoenix, AZ | Home 219; Away ONLINE |  |  |
+| 12/30/2026 | New York Knicks | Utah Jazz | 9:00 PM | Jazz+, KJZZ-TV, NBA League Pass | Delta Center, Salt Lake City, UT | Home 220; Away ONLINE |  |  |
+| 12/30/2026 | Houston Rockets | Golden State Warriors | 10:00 PM | NBA TV | Chase Center, San Francisco, CA | Home 86; Away ONLINE |  |  |
+
 ## Premier League — Upcoming Week
-2026-12-23 to 2026-12-29  
+2026-12-24 to 2026-12-30  
 _All times ET_  
 
 ### Saturday December 26th
@@ -311,8 +295,20 @@ _All times ET_
 | 12/29/2026 | Brighton & Hove Albion | Tottenham Hotspur | 2:30 PM | Peacock | Tottenham Hotspur Stadium, London | Home 247; Away 247 |  |  |
 | 12/29/2026 | Manchester City | Everton | 3:15 PM | USA Net, Universo | Hill Dickinson Stadium, Liverpool | Home 188; Away 188 |  |  |
 
+### Wednesday December 30th
+
+| Date | Away | Home | Match Time (ET) | TV | Venue | SiriusXM Radio | Spread | Total |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 12/30/2026 | Brentford | Coventry City | 2:30 PM | Peacock | Coventry Building Society Arena, Coventry |  |  |  |
+| 12/30/2026 | AFC Bournemouth | Crystal Palace | 2:30 PM | Peacock | Selhurst Park, London |  |  |  |
+| 12/30/2026 | Arsenal | Fulham | 2:30 PM |  | Craven Cottage, London | Home 249; Away 249 |  |  |
+| 12/30/2026 | Sunderland | Manchester United | 2:30 PM |  | Old Trafford, Manchester | Home 248; Away 248 |  |  |
+| 12/30/2026 | Nottingham Forest | Newcastle United | 2:30 PM |  | St. James' Park, Newcastle-upon-Tyne |  |  |  |
+| 12/30/2026 | Liverpool | Aston Villa | 3:15 PM |  | Villa Park, Birmingham | Home 188; Away 188 |  |  |
+| 12/30/2026 | Chelsea | Ipswich Town | 3:15 PM |  | Portman Road, Ipswich | Home 250; Away 250 |  |  |
+
 ## FIFA International Friendlies — Upcoming Week
-2026-12-23 to 2026-12-29  
+2026-12-24 to 2026-12-30  
 _All times ET_  
 
 ### Sunday December 27th
