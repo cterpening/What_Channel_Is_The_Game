@@ -1,17 +1,10 @@
 # Sports Schedules
 
-_Last updated: 2026-12-24 09:50 EST_
+_Last updated: 2026-12-25 09:44 EST_
 
 ## College Football — Upcoming Week
 2026-12-13 to 2027-01-27  
 _All times ET_  
-
-### Thursday December 24th
-
-| Date | Away | Home | Kick (ET) | TV | Venue | SiriusXM Radio | Spread | Total |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 12/24/2026 | Wyoming | Tulane | 2:30 PM | ESPN | University Stadium (NM), Albuquerque, NM | Away 84 |  |  |
-| 12/24/2026 | San Diego State | UNLV | 7:00 PM | ESPN | Clarence T.C. Ching Athletics Complex, Honolulu, HI | Home 84; Away 84 |  |  |
 
 ### Saturday December 26th
 
@@ -94,12 +87,6 @@ _All times ET_
 2026-12-23 to 2026-12-29  
 _All times ET_  
 
-### Thursday December 24th
-
-| Date | Away | Home | Kick (ET) | TV | Venue | SiriusXM Radio | Spread | Total |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 12/24/2026 | Houston Texans | Philadelphia Eagles | 8:15 PM | Prime Video | Lincoln Financial Field, Philadelphia, PA | Home 192 / 88; Away 193 / 88 |  |  |
-
 ### Friday December 25th
 
 | Date | Away | Home | Kick (ET) | TV | Venue | SiriusXM Radio | Spread | Total |
@@ -136,7 +123,7 @@ _All times ET_
 | 12/28/2026 | New York Giants | Detroit Lions | 8:15 PM | ABC, ESPN, ESPN/ABC | Ford Field, Detroit, MI | Home 192 / 88; Away 193 / 88 |  |  |
 
 ## College Basketball — Upcoming Week
-2026-12-24 to 2026-12-30  
+2026-12-25 to 2026-12-31  
 _All times ET_  
 
 ### Sunday December 27th
@@ -185,8 +172,14 @@ _All times ET_
 | 12/30/2026 | USC | **Purdue** | 6:00 PM | BTN | Mackey Arena, West Lafayette, IN | Home 265; Away 231 |  |  |
 | 12/30/2026 | Duke | Georgia Tech | 7:30 PM | ESPN | McCamish Pavilion, Atlanta, GA | Home 263 |  |  |
 
+### Thursday December 31st
+
+| Date | Away | Home | Tip (ET) | TV | Venue | SiriusXM Radio | Spread | Total |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 12/31/2026 | UConn | Butler | 7:00 PM | FS1 | Hinkle Fieldhouse, Indianapolis, IN | Home 266; Away 247 |  |  |
+
 ## NBA — Upcoming Week
-2026-12-24 to 2026-12-30  
+2026-12-25 to 2026-12-31  
 _All times ET_  
 
 ### Friday December 25th
@@ -263,8 +256,22 @@ _All times ET_
 | 12/30/2026 | New York Knicks | Utah Jazz | 9:00 PM | Jazz+, KJZZ-TV, NBA League Pass | Delta Center, Salt Lake City, UT | Home 220; Away ONLINE |  |  |
 | 12/30/2026 | Houston Rockets | Golden State Warriors | 10:00 PM | NBA TV | Chase Center, San Francisco, CA | Home 86; Away ONLINE |  |  |
 
+### Thursday December 31st
+
+| Date | Away | Home | Tip (ET) | TV | Venue | SiriusXM Radio | Spread | Total |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 12/31/2026 | San Antonio Spurs | Charlotte Hornets | 1:00 PM | DAZN SAS, NBA TV | Spectrum Center, Charlotte, NC | Home 86; Away ONLINE |  |  |
+| 12/31/2026 | Milwaukee Bucks | Atlanta Hawks | 3:00 PM | Bucks App, MyMi, NBA League Pass | State Farm Arena, Atlanta, GA | Home 217; Away ONLINE |  |  |
+| 12/31/2026 | LA Clippers | Cleveland Cavaliers | 3:00 PM | ClipperVision, DAZN CLE, NBA League Pass | Rocket Arena, Cleveland, OH | Home 218 |  |  |
+| 12/31/2026 | Orlando Magic | **Indiana Pacers** | 3:00 PM | NBA League Pass | Gainbridge Fieldhouse, Indianapolis, IN | Home 219; Away ONLINE |  |  |
+| 12/31/2026 | Denver Nuggets | Minnesota Timberwolves | 4:00 PM | Prime Video | Target Center, Minneapolis, MN | Home 86; Away ONLINE |  |  |
+| 12/31/2026 | Brooklyn Nets | Sacramento Kings | 6:00 PM | DAZN (YES), NBA League Pass | Golden 1 Center, Sacramento, CA | Home 217; Away 94 |  |  |
+| 12/31/2026 | Los Angeles Lakers | New Orleans Pelicans | 8:00 PM | GCSEN, NBA League Pass, Pelicans.com, Spectrum Sports Net, Spectrum Sports Net + | Smoothie King Center, New Orleans, LA | Home 218; Away 95 |  |  |
+| 12/31/2026 | Miami Heat | Oklahoma City Thunder | 8:00 PM | KSBI, NBA League Pass, Thunder App | Paycom Center, Oklahoma City, OK | Home 219; Away ONLINE |  |  |
+| 12/31/2026 | New York Knicks | Phoenix Suns | 9:00 PM | Arizona's Family 3TV, NBA TV, Suns Live | Mortgage Matchup Center, Phoenix, AZ | Home 86; Away ONLINE |  |  |
+
 ## Premier League — Upcoming Week
-2026-12-24 to 2026-12-30  
+2026-12-25 to 2026-12-31  
 _All times ET_  
 
 ### Saturday December 26th
@@ -308,7 +315,7 @@ _All times ET_
 | 12/30/2026 | Chelsea | Ipswich Town | 3:15 PM |  | Portman Road, Ipswich | Home 250; Away 250 |  |  |
 
 ## FIFA International Friendlies — Upcoming Week
-2026-12-24 to 2026-12-30  
+2026-12-25 to 2026-12-31  
 _All times ET_  
 
 ### Sunday December 27th
